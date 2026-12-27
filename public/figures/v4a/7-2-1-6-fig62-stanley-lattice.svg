@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 670 480" width="670" height="480" role="img" aria-labelledby="title desc">
+  <title id="title">图 62　4 阶斯坦利栅格</title>
+  <desc id="desc">十四个四结点森林，由前序结点深度标记。21 条边表示覆盖关系。</desc>
+  <style>
+    :root { --ink:#232832; --wire:#454c57; --paper:#fff }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink:#eef0f5; --wire:#c0c5cf; --paper:#1b1b1f }
+    }
+    .edges { fill:none; stroke:var(--wire); stroke-width:1.5 }
+    .node rect { fill:var(--paper); stroke:var(--ink); stroke-width:1.45 }
+    .node text { font:21.5px "Times New Roman",serif; text-anchor:middle; font-variant-numeric:tabular-nums; fill:var(--ink) }
+    @media (max-width: 475px) { .node { transform:scale(1.22) } .edges { stroke-width:2.15 } }
+    @media (max-width: 375px) { .node { transform:scale(1.42) } .edges { stroke-width:2.55 } }
+    @media (max-width: 320px) { .node { transform:scale(1.56) } .edges { stroke-width:2.75 } }
+  </style>
+  <g class="edges">
+    <path d="M335 450L204 380" data-edge="0000 0001"/>
+    <path d="M335 450L335 380" data-edge="0000 0010"/>
+    <path d="M335 450L466 380" data-edge="0000 0100"/>
+    <path d="M204 380L204 310" data-edge="0001 0011"/>
+    <path d="M204 380L335 310" data-edge="0001 0101"/>
+    <path d="M335 380L204 310" data-edge="0010 0011"/>
+    <path d="M335 380L466 310" data-edge="0010 0110"/>
+    <path d="M204 310L73 240" data-edge="0011 0012"/>
+    <path d="M204 310L335 240" data-edge="0011 0111"/>
+    <path d="M73 240L204 170" data-edge="0012 0112"/>
+    <path d="M466 380L335 310" data-edge="0100 0101"/>
+    <path d="M466 380L466 310" data-edge="0100 0110"/>
+    <path d="M335 310L335 240" data-edge="0101 0111"/>
+    <path d="M466 310L335 240" data-edge="0110 0111"/>
+    <path d="M466 310L597 240" data-edge="0110 0120"/>
+    <path d="M335 240L204 170" data-edge="0111 0112"/>
+    <path d="M335 240L466 170" data-edge="0111 0121"/>
+    <path d="M204 170L335 100" data-edge="0112 0122"/>
+    <path d="M597 240L466 170" data-edge="0120 0121"/>
+    <path d="M466 170L335 100" data-edge="0121 0122"/>
+    <path d="M335 100L335 30" data-edge="0122 0123"/>
+  </g>
+  <g transform="translate(335 30)"><g class="node"><rect x="-28" y="-14" width="56" height="28" rx="14"/><text y="7">0123</text></g></g>
+  <g transform="translate(335 100)"><g class="node"><rect x="-28" y="-14" width="56" height="28" rx="14"/><text y="7">0122</text></g></g>
+  <g transform="translate(204 170)"><g class="node"><rect x="-28" y="-14" width="56" height="28" rx="14"/><text y="7">0112</text></g></g>
+  <g transform="translate(466 170)"><g class="node"><rect x="-28" y="-14" width="56" height="28" rx="14"/><text y="7">0121</text></g></g>
+  <g transform="translate(73 240)"><g class="node"><rect x="-28" y="-14" width="56" height="28" rx="14"/><text y="7">0012</text></g></g>
+  <g transform="translate(335 240)"><g class="node"><rect x="-28" y="-14" width="56" height="28" rx="14"/><text y="7">0111</text></g></g>
+  <g transform="translate(597 240)"><g class="node"><rect x="-28" y="-14" width="56" height="28" rx="14"/><text y="7">0120</text></g></g>
+  <g transform="translate(204 310)"><g class="node"><rect x="-28" y="-14" width="56" height="28" rx="14"/><text y="7">0011</text></g></g>
+  <g transform="translate(335 310)"><g class="node"><rect x="-28" y="-14" width="56" height="28" rx="14"/><text y="7">0101</text></g></g>
+  <g transform="translate(466 310)"><g class="node"><rect x="-28" y="-14" width="56" height="28" rx="14"/><text y="7">0110</text></g></g>
+  <g transform="translate(204 380)"><g class="node"><rect x="-28" y="-14" width="56" height="28" rx="14"/><text y="7">0001</text></g></g>
+  <g transform="translate(335 380)"><g class="node"><rect x="-28" y="-14" width="56" height="28" rx="14"/><text y="7">0010</text></g></g>
+  <g transform="translate(466 380)"><g class="node"><rect x="-28" y="-14" width="56" height="28" rx="14"/><text y="7">0100</text></g></g>
+  <g transform="translate(335 450)"><g class="node"><rect x="-28" y="-14" width="56" height="28" rx="14"/><text y="7">0000</text></g></g>
+</svg>

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 644 396" width="690" height="424" role="img" aria-label="图 26 三重链接树。左下为第一个孩子，右下为右兄弟，右上为双亲。">
+  <style>
+    :root { --ink: #1e293b; --muted: #475569; --shade: #dbe5f1; --bg: #fff; --highlight: #18537d; }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e6edf3; --muted: #b3c0ce; --shade: #34485e; --bg: #1b1b1f; --highlight: #94cbff; }
+    }
+    text { fill: var(--ink); font-family: "Times New Roman", "Microsoft YaHei", serif; text-anchor: middle; dominant-baseline: central; font-size: 16px; }
+    .word { font-family: "Cascadia Mono", Consolas, monospace; font-size: 14px; }
+    .cn { font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; font-size: 14px; }
+    .root { fill: var(--highlight); font-weight: bold; }
+    .edge { fill: none; stroke: var(--muted); stroke-width: 1.25; stroke-linejoin: round; stroke-linecap: round; }
+    .node { fill: var(--bg); stroke: var(--ink); stroke-width: 1.4; }
+    .pt { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 9 10" markerWidth="9" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.6 8 5 1 8.4" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <rect x="24" y="6" width="154" height="46" class="node"/>
+  <path d="M24 29H178 M101 6V52" class="edge"/>
+  <text x="62" y="18" class="word">INFO</text>
+  <text x="139" y="18" class="word">PARENT</text>
+  <text x="62" y="40" class="word">LCHILD</text>
+  <text x="139" y="40" class="word">RLINK</text>
+  <rect x="61" y="86" width="68" height="44" class="node"/>
+  <path d="M95 86v44 M61 108h68" class="edge"/>
+  <text x="78" y="97" font-style="italic">A</text>
+  <circle cx="112" cy="97" r="3.1" class="pt"/>
+  <circle cx="112" cy="119" r="3.1" class="pt"/>
+  <circle cx="78" cy="119" r="3.1" class="pt"/>
+  <rect x="61" y="200" width="68" height="44" class="node"/>
+  <path d="M95 200v44 M61 222h68" class="edge"/>
+  <text x="78" y="211" font-style="italic">B</text>
+  <circle cx="112" cy="211" r="3.1" class="pt"/>
+  <circle cx="112" cy="233" r="3.1" class="pt"/>
+  <circle cx="78" cy="233" r="3.1" class="pt"/>
+  <rect x="182" y="200" width="68" height="44" class="node"/>
+  <path d="M216 200v44 M182 222h68" class="edge"/>
+  <text x="199" y="211" font-style="italic">C</text>
+  <circle cx="233" cy="211" r="3.1" class="pt"/>
+  <circle cx="233" cy="233" r="3.1" class="pt"/>
+  <circle cx="199" cy="233" r="3.1" class="pt"/>
+  <rect x="182" y="314" width="68" height="44" class="node"/>
+  <path d="M216 314v44 M182 336h68" class="edge"/>
+  <text x="199" y="325" font-style="italic">K</text>
+  <circle cx="233" cy="325" r="3.1" class="pt"/>
+  <circle cx="233" cy="347" r="3.1" class="pt"/>
+  <circle cx="199" cy="347" r="3.1" class="pt"/>
+  <rect x="310" y="86" width="68" height="44" class="node"/>
+  <path d="M344 86v44 M310 108h68" class="edge"/>
+  <text x="327" y="97" font-style="italic">D</text>
+  <circle cx="361" cy="97" r="3.1" class="pt"/>
+  <circle cx="361" cy="119" r="3.1" class="pt"/>
+  <circle cx="327" cy="119" r="3.1" class="pt"/>
+  <rect x="310" y="200" width="68" height="44" class="node"/>
+  <path d="M344 200v44 M310 222h68" class="edge"/>
+  <text x="327" y="211" font-style="italic">E</text>
+  <circle cx="361" cy="211" r="3.1" class="pt"/>
+  <circle cx="361" cy="233" r="3.1" class="pt"/>
+  <circle cx="327" cy="233" r="3.1" class="pt"/>
+  <rect x="432" y="200" width="68" height="44" class="node"/>
+  <path d="M466 200v44 M432 222h68" class="edge"/>
+  <text x="449" y="211" font-style="italic">F</text>
+  <circle cx="483" cy="211" r="3.1" class="pt"/>
+  <circle cx="483" cy="233" r="3.1" class="pt"/>
+  <circle cx="449" cy="233" r="3.1" class="pt"/>
+  <rect x="554" y="200" width="68" height="44" class="node"/>
+  <path d="M588 200v44 M554 222h68" class="edge"/>
+  <text x="571" y="211" font-style="italic">G</text>
+  <circle cx="605" cy="211" r="3.1" class="pt"/>
+  <circle cx="605" cy="233" r="3.1" class="pt"/>
+  <circle cx="571" cy="233" r="3.1" class="pt"/>
+  <rect x="310" y="314" width="68" height="44" class="node"/>
+  <path d="M344 314v44 M310 336h68" class="edge"/>
+  <text x="327" y="325" font-style="italic">H</text>
+  <circle cx="361" cy="325" r="3.1" class="pt"/>
+  <circle cx="361" cy="347" r="3.1" class="pt"/>
+  <circle cx="327" cy="347" r="3.1" class="pt"/>
+  <rect x="432" y="314" width="68" height="44" class="node"/>
+  <path d="M466 314v44 M432 336h68" class="edge"/>
+  <text x="449" y="325" font-style="italic">J</text>
+  <circle cx="483" cy="325" r="3.1" class="pt"/>
+  <circle cx="483" cy="347" r="3.1" class="pt"/>
+  <circle cx="449" cy="347" r="3.1" class="pt"/>
+  <path d="M78 119V197" class="edge" marker-end="url(#arr)"/>
+  <path d="M112 119H307" class="edge" marker-end="url(#arr)"/>
+  <path d="M112 97v-25m-8 0h16m-13 -4h10m-7 -4h4" class="edge"/>
+  <path d="M78 233v25m-8 0h16m-13 4h10m-7 4h4" class="edge"/>
+  <path d="M112 233H179" class="edge" marker-end="url(#arr)"/>
+  <path d="M112 211 C112 169 89 170 89 133" class="edge" marker-end="url(#arr)"/>
+  <path d="M199 233V311" class="edge" marker-end="url(#arr)"/>
+  <path d="M233 233v25m-8 0h16m-13 4h10m-7 4h4" class="edge"/>
+  <path d="M233 211 C233 144 111 198 101 133" class="edge" marker-end="url(#arr)"/>
+  <path d="M199 347v25m-8 0h16m-13 4h10m-7 4h4" class="edge"/>
+  <path d="M233 347v25m-8 0h16m-13 4h10m-7 4h4" class="edge"/>
+  <path d="M233 325 C233 283 216 284 216 247" class="edge" marker-end="url(#arr)"/>
+  <path d="M327 119V197" class="edge" marker-end="url(#arr)"/>
+  <path d="M361 119v25m-8 0h16m-13 4h10m-7 4h4" class="edge"/>
+  <path d="M361 97v-25m-8 0h16m-13 -4h10m-7 -4h4" class="edge"/>
+  <path d="M327 233V311" class="edge" marker-end="url(#arr)"/>
+  <path d="M361 233H429" class="edge" marker-end="url(#arr)"/>
+  <path d="M361 211 C361 169 337 170 337 133" class="edge" marker-end="url(#arr)"/>
+  <path d="M449 233V311" class="edge" marker-end="url(#arr)"/>
+  <path d="M483 233H551" class="edge" marker-end="url(#arr)"/>
+  <path d="M483 211 C483 144 357 198 347 133" class="edge" marker-end="url(#arr)"/>
+  <path d="M571 233v25m-8 0h16m-13 4h10m-7 4h4" class="edge"/>
+  <path d="M605 233v25m-8 0h16m-13 4h10m-7 4h4" class="edge"/>
+  <path d="M605 211 C605 114 388 196 372 133" class="edge" marker-end="url(#arr)"/>
+  <path d="M327 347v25m-8 0h16m-13 4h10m-7 4h4" class="edge"/>
+  <path d="M361 347v25m-8 0h16m-13 4h10m-7 4h4" class="edge"/>
+  <path d="M361 325 C361 283 344 284 344 247" class="edge" marker-end="url(#arr)"/>
+  <path d="M449 347v25m-8 0h16m-13 4h10m-7 4h4" class="edge"/>
+  <path d="M483 347v25m-8 0h16m-13 4h10m-7 4h4" class="edge"/>
+  <path d="M483 325 C483 283 466 284 466 247" class="edge" marker-end="url(#arr)"/>
+</svg>

@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 680" width="680" height="680" role="img" aria-label="图 22 第 2 章的结构">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #475569;
+      --shade: #e2e8f0;
+      --shade-soft: #f1f5f9;
+      --shade-strong: #94a3b8;
+      --bg: #ffffff;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #2d3748;
+        --shade-soft: #21262d;
+        --shade-strong: #64748b;
+        --bg: #161b22;
+        --accent: #60a5fa;
+        --accent-soft: #1e3a5f;
+      }
+    }
+    .ink { stroke: var(--ink); fill: none; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.15; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.45; }
+    .bold { stroke: var(--ink); fill: none; stroke-width: 2.0; }
+    .dash { stroke: var(--ink); fill: none; stroke-width: 1.15; stroke-dasharray: 5,3.5; }
+    .muted-line { stroke: var(--muted); fill: none; stroke-width: 1.05; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .sh { stroke: var(--ink); fill: var(--shade); stroke-width: 1.15; }
+    .sh-soft { stroke: var(--ink); fill: var(--shade-soft); stroke-width: 1.15; }
+    .sh-nb { stroke: none; fill: var(--shade); }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .txt-m { fill: var(--muted); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .serif { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .mono { fill: var(--ink); font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Consolas', monospace; }
+    .dot { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-rev" viewBox="0 0 10 10" refX="1.8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9,1.5 L1.5,5 L9,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-solid" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0.5,1.2 L8.8,5 L0.5,8.8 L2.6,5 Z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arr-solid-rev" viewBox="0 0 10 10" refX="2.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,1.2 L1.2,5 L9.5,8.8 L7.4,5 Z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+<path d="M 104.0,341.0 C 123.8,341.0 123.8,28.0 148.0,28.0" class="thin"/>
+<path d="M 104.0,341.0 C 123.8,341.0 123.8,148.0 148.0,148.0" class="thin"/>
+<path d="M 104.0,341.0 C 123.8,341.0 123.8,426.0 148.0,426.0" class="thin"/>
+<path d="M 104.0,341.0 C 123.8,341.0 123.8,588.0 148.0,588.0" class="thin"/>
+<path d="M 104.0,341.0 C 123.8,341.0 123.8,622.0 148.0,622.0" class="thin"/>
+<path d="M 104.0,341.0 C 123.8,341.0 123.8,656.0 148.0,656.0" class="thin"/>
+<path d="M 244.0,148.0 C 262.9,148.0 262.9,67.0 286.0,67.0" class="thin"/>
+<path d="M 244.0,148.0 C 262.9,148.0 262.9,106.0 286.0,106.0" class="thin"/>
+<path d="M 244.0,148.0 C 262.9,148.0 262.9,140.0 286.0,140.0" class="thin"/>
+<path d="M 244.0,148.0 C 262.9,148.0 262.9,174.0 286.0,174.0" class="thin"/>
+<path d="M 244.0,148.0 C 262.9,148.0 262.9,208.0 286.0,208.0" class="thin"/>
+<path d="M 244.0,148.0 C 262.9,148.0 262.9,242.0 286.0,242.0" class="thin"/>
+<path d="M 216.0,426.0 C 241.2,426.0 241.2,286.0 272.0,286.0" class="thin"/>
+<path d="M 216.0,426.0 C 241.2,426.0 241.2,322.0 272.0,322.0" class="thin"/>
+<path d="M 216.0,426.0 C 241.2,426.0 241.2,358.0 272.0,358.0" class="thin"/>
+<path d="M 216.0,426.0 C 241.2,426.0 241.2,454.0 272.0,454.0" class="thin"/>
+<path d="M 216.0,426.0 C 241.2,426.0 241.2,550.0 272.0,550.0" class="thin"/>
+<path d="M 438.0,454.0 C 462.3,454.0 462.3,379.0 492.0,379.0" class="thin"/>
+<path d="M 438.0,454.0 C 462.3,454.0 462.3,411.0 492.0,411.0" class="thin"/>
+<path d="M 438.0,454.0 C 462.3,454.0 462.3,443.0 492.0,443.0" class="thin"/>
+<path d="M 438.0,454.0 C 462.3,454.0 462.3,475.0 492.0,475.0" class="thin"/>
+<path d="M 438.0,454.0 C 462.3,454.0 462.3,507.0 492.0,507.0" class="thin"/>
+<path d="M 438.0,454.0 C 462.3,454.0 462.3,539.0 492.0,539.0" class="thin"/>
+<rect x="18" y="326" width="86" height="30" class="box"/>
+<text x="26.0" y="341.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2 信息结构</text>
+<rect x="148" y="14" width="112" height="28" class="box"/>
+<text x="156.0" y="28.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.1 引言</text>
+<rect x="148" y="134" width="96" height="28" class="box"/>
+<text x="156.0" y="148.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.2 线性表</text>
+<rect x="148" y="412" width="68" height="28" class="box"/>
+<text x="156.0" y="426.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.3 树</text>
+<rect x="148" y="574" width="118" height="28" class="box"/>
+<text x="156.0" y="588.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.4 多链结构</text>
+<rect x="148" y="608" width="128" height="28" class="box"/>
+<text x="156.0" y="622.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.5 动态存储分配</text>
+<rect x="148" y="642" width="118" height="28" class="box"/>
+<text x="156.0" y="656.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.6 历史与文献</text>
+<rect x="286" y="48" width="156" height="38" class="box"/>
+<text x="294.0" y="59.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.2.1 栈、队列</text>
+<text x="294.0" y="75.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">和双端队列</text>
+<rect x="286" y="92" width="156" height="28" class="box"/>
+<text x="294.0" y="106.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.2.2 顺序分配</text>
+<rect x="286" y="126" width="156" height="28" class="box"/>
+<text x="294.0" y="140.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.2.3 链接分配</text>
+<rect x="286" y="160" width="156" height="28" class="box"/>
+<text x="294.0" y="174.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.2.4 循环链表</text>
+<rect x="286" y="194" width="156" height="28" class="box"/>
+<text x="294.0" y="208.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.2.5 双链表</text>
+<rect x="286" y="228" width="156" height="28" class="box"/>
+<text x="294.0" y="242.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.2.6 数组与正交表</text>
+<rect x="272" y="272" width="166" height="28" class="box"/>
+<text x="280.0" y="286.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.3.1 遍历二叉树</text>
+<rect x="272" y="308" width="166" height="28" class="box"/>
+<text x="280.0" y="322.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.3.2 树的二叉树表示</text>
+<rect x="272" y="344" width="166" height="28" class="box"/>
+<text x="280.0" y="358.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.3.3 树的其他表示</text>
+<rect x="272" y="434" width="166" height="40" class="box"/>
+<text x="280.0" y="446.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.3.4 树的基本</text>
+<text x="280.0" y="462.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">数学性质</text>
+<rect x="272" y="536" width="166" height="28" class="box"/>
+<text x="280.0" y="550.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.3.5 表和垃圾回收</text>
+<rect x="492" y="366" width="168" height="26" class="box"/>
+<text x="500.0" y="379.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.3.4.1 自由树</text>
+<rect x="492" y="398" width="168" height="26" class="box"/>
+<text x="500.0" y="411.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.3.4.2 定向树</text>
+<rect x="492" y="430" width="168" height="26" class="box"/>
+<text x="500.0" y="443.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.3.4.3 无限性引理</text>
+<rect x="492" y="462" width="168" height="26" class="box"/>
+<text x="500.0" y="475.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.3.4.4 树的枚举</text>
+<rect x="492" y="494" width="168" height="26" class="box"/>
+<text x="500.0" y="507.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.3.4.5 路径长度</text>
+<rect x="492" y="526" width="168" height="26" class="box"/>
+<text x="500.0" y="539.0" text-anchor="start" dominant-baseline="central" class="txt" font-size="12.0">2.3.4.6 历史和参考文献</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="0 0 40 40" role="img" aria-label="先右后下的两段箭头">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style><rect width="40" height="40" fill="none" /><defs><marker id="arrow" markerWidth="6" markerHeight="6" refX="5.7" refY="3" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L6 3L0 6Z" fill="var(--fg)" /></marker></defs>
+<path d="M6 8L30 8" fill="none" stroke="var(--fg)" stroke-width="2" marker-end="url(#arrow)" />
+<path d="M30 8L30 33" fill="none" stroke="var(--fg)" stroke-width="2" marker-end="url(#arrow)" />
+</svg>

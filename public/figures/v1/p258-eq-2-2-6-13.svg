@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 212" width="680" height="212" role="img" aria-label="式 (13) 矩阵主元步前后的元素变换">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #475569;
+      --shade: #e2e8f0;
+      --shade-soft: #f1f5f9;
+      --shade-strong: #94a3b8;
+      --bg: #ffffff;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #2d3748;
+        --shade-soft: #21262d;
+        --shade-strong: #64748b;
+        --bg: #161b22;
+        --accent: #60a5fa;
+        --accent-soft: #1e3a5f;
+      }
+    }
+    .ink { stroke: var(--ink); fill: none; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.15; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.45; }
+    .bold { stroke: var(--ink); fill: none; stroke-width: 2.0; }
+    .dash { stroke: var(--ink); fill: none; stroke-width: 1.15; stroke-dasharray: 5,3.5; }
+    .muted-line { stroke: var(--muted); fill: none; stroke-width: 1.05; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .sh { stroke: var(--ink); fill: var(--shade); stroke-width: 1.15; }
+    .sh-soft { stroke: var(--ink); fill: var(--shade-soft); stroke-width: 1.15; }
+    .sh-nb { stroke: none; fill: var(--shade); }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .txt-m { fill: var(--muted); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .serif { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .mono { fill: var(--ink); font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Consolas', monospace; }
+    .dot { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-rev" viewBox="0 0 10 10" refX="1.8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9,1.5 L1.5,5 L9,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-solid" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0.5,1.2 L8.8,5 L0.5,8.8 L2.6,5 Z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arr-solid-rev" viewBox="0 0 10 10" refX="2.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,1.2 L1.2,5 L9.5,8.8 L7.4,5 Z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+<text x="206.0" y="22.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="14.0" font-weight="600">主元步之前</text>
+<text x="474.0" y="22.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="14.0" font-weight="600">主元步之后</text>
+<text x="178.0" y="60.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">主元列</text>
+<text x="244.0" y="60.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">其他列</text>
+<text x="428.0" y="60.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">主元列</text>
+<text x="516.0" y="60.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">其他列</text>
+<text x="92.0" y="114.0" text-anchor="end" dominant-baseline="central" class="txt" font-size="12.5">主元行</text>
+<text x="92.0" y="166.0" text-anchor="end" dominant-baseline="central" class="txt" font-size="12.5">其他行</text>
+<path d="M 120.0,76.0 Q 108.0,138.0 120.0,200.0" class="med"/>
+<path d="M 290.0,76.0 Q 302.0,138.0 290.0,200.0" class="med"/>
+<text x="178.0" y="86.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋮</text>
+<text x="244.0" y="86.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋮</text>
+<text x="142.0" y="114.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋯</text>
+<text x="178.0" y="114.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">a</text>
+<text x="211.0" y="114.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋯</text>
+<text x="244.0" y="114.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">b</text>
+<text x="276.0" y="114.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋯</text>
+<text x="178.0" y="140.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋮</text>
+<text x="244.0" y="140.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋮</text>
+<text x="142.0" y="166.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋯</text>
+<text x="178.0" y="166.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">c</text>
+<text x="211.0" y="166.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋯</text>
+<text x="244.0" y="166.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">d</text>
+<text x="276.0" y="166.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋯</text>
+<text x="178.0" y="190.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋮</text>
+<text x="244.0" y="190.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋮</text>
+<text x="324.0" y="142.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="18.0">,</text>
+<path d="M 356.0,76.0 Q 344.0,138.0 356.0,200.0" class="med"/>
+<path d="M 590.0,76.0 Q 602.0,138.0 590.0,200.0" class="med"/>
+<text x="428.0" y="86.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋮</text>
+<text x="516.0" y="86.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋮</text>
+<text x="376.0" y="114.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋯</text>
+<text x="428.0" y="114.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">1/<tspan class="math">a</tspan></text>
+<text x="470.0" y="114.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋯</text>
+<text x="516.0" y="114.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="math">b</tspan>/<tspan class="math">a</tspan></text>
+<text x="570.0" y="114.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋯</text>
+<text x="428.0" y="140.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋮</text>
+<text x="516.0" y="140.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋮</text>
+<text x="376.0" y="166.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋯</text>
+<text x="428.0" y="166.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">−<tspan class="math">c</tspan>/<tspan class="math">a</tspan></text>
+<text x="470.0" y="166.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋯</text>
+<text x="516.0" y="166.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="math">d</tspan> − <tspan class="math">bc</tspan>/<tspan class="math">a</tspan></text>
+<text x="570.0" y="166.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋯</text>
+<text x="428.0" y="190.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋮</text>
+<text x="516.0" y="190.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">⋮</text>
+<text x="662.0" y="142.0" text-anchor="end" dominant-baseline="central" class="serif" font-size="14.5">(13)</text>
+</svg>

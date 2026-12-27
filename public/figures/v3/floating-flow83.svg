@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="42 0 880 616" width="518" height="363">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+  text { font-family: 'Times New Roman', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+</style><rect width="1000" height="610" fill="none" /><defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M1 1L11 6L1 11L3.5 6Z" fill="var(--fg)" stroke="none" /></marker></defs><g fill="none" stroke="var(--fg)" stroke-width="2" marker-end="url(#a)"><path d="M195 270 V350" /><path d="M310 385 H500" /><path d="M615 140 V210" /><path d="M615 280 V350" /><path d="M615 420 V490" /><path d="M615 560 C615 593 670 598 711 598 C880 598 882 417 882 305 C882 99 845 18 710 18 C644 18 615 28 615 67" /></g><g stroke="var(--fg)" stroke-width="2" fill="var(--bg-surface)">
+<rect x="80" y="350" width="230" height="70" />
+<text x="195" y="394" font-family="serif" font-size="28" stroke="none" text-anchor="middle" fill="var(--fg)">F1. 初始化</text>
+<rect x="500" y="350" width="230" height="70" />
+<text x="615" y="394" font-family="serif" font-size="28" stroke="none" text-anchor="middle" fill="var(--fg)">F2. 合并</text>
+<rect x="500" y="490" width="230" height="70" />
+<text x="615" y="534" font-family="serif" font-size="28" stroke="none" text-anchor="middle" fill="var(--fg)">F3. I/O 完成</text>
+<rect x="500" y="70" width="230" height="70" />
+<text x="615" y="114" font-family="serif" font-size="28" stroke="none" text-anchor="middle" fill="var(--fg)">F4. 预测</text>
+<rect x="500" y="210" width="230" height="70" />
+<text x="615" y="254" font-family="serif" font-size="28" stroke="none" text-anchor="middle" fill="var(--fg)">F5. 读写</text></g></svg>

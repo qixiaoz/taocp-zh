@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 264" width="264" height="264" role="img" aria-label="图 18 习题 23 矩阵对应的字谜图">
+  <style>
+    :root { --ink: #1a1a1a; }
+    @media (prefers-color-scheme: dark) { :root { --ink: #e8e8e8; } }
+    .cell { stroke: var(--ink); fill: none; stroke-width: 1.4; }
+    .blk { stroke: var(--ink); fill: var(--ink); stroke-width: 1.4; }
+    .num { fill: var(--ink); font-family: "KaTeX_Main", "Times New Roman", Georgia, serif; font-size: 15px; }
+  </style>
+  <!-- 6x6 grid with 40x40 cells starting at (12, 12); 4 corner squares dropped -->
+  <!-- Row 0 (cols 1..4) -->
+  <rect x="52" y="12" width="40" height="40" class="cell"/>
+  <rect x="92" y="12" width="40" height="40" class="cell"/>
+  <rect x="132" y="12" width="40" height="40" class="cell"/>
+  <rect x="172" y="12" width="40" height="40" class="cell"/>
+  <!-- Row 1 (cols 0..5, col 2 black) -->
+  <rect x="12" y="52" width="40" height="40" class="cell"/>
+  <rect x="52" y="52" width="40" height="40" class="cell"/>
+  <rect x="92" y="52" width="40" height="40" class="blk"/>
+  <rect x="132" y="52" width="40" height="40" class="cell"/>
+  <rect x="172" y="52" width="40" height="40" class="cell"/>
+  <rect x="212" y="52" width="40" height="40" class="cell"/>
+  <!-- Row 2 (cols 0..5, col 4 black) -->
+  <rect x="12" y="92" width="40" height="40" class="cell"/>
+  <rect x="52" y="92" width="40" height="40" class="cell"/>
+  <rect x="92" y="92" width="40" height="40" class="cell"/>
+  <rect x="132" y="92" width="40" height="40" class="cell"/>
+  <rect x="172" y="92" width="40" height="40" class="blk"/>
+  <rect x="212" y="92" width="40" height="40" class="cell"/>
+  <!-- Row 3 (cols 0..5, col 1 black) -->
+  <rect x="12" y="132" width="40" height="40" class="cell"/>
+  <rect x="52" y="132" width="40" height="40" class="blk"/>
+  <rect x="92" y="132" width="40" height="40" class="cell"/>
+  <rect x="132" y="132" width="40" height="40" class="cell"/>
+  <rect x="172" y="132" width="40" height="40" class="cell"/>
+  <rect x="212" y="132" width="40" height="40" class="cell"/>
+  <!-- Row 4 (cols 0..5, col 3 black) -->
+  <rect x="12" y="172" width="40" height="40" class="cell"/>
+  <rect x="52" y="172" width="40" height="40" class="cell"/>
+  <rect x="92" y="172" width="40" height="40" class="cell"/>
+  <rect x="132" y="172" width="40" height="40" class="blk"/>
+  <rect x="172" y="172" width="40" height="40" class="cell"/>
+  <rect x="212" y="172" width="40" height="40" class="cell"/>
+  <!-- Row 5 (cols 1..4) -->
+  <rect x="52" y="212" width="40" height="40" class="cell"/>
+  <rect x="92" y="212" width="40" height="40" class="cell"/>
+  <rect x="132" y="212" width="40" height="40" class="cell"/>
+  <rect x="172" y="212" width="40" height="40" class="cell"/>
+
+  <!-- Numbers 1..14 -->
+  <g class="num">
+    <text x="56" y="27">1</text>
+    <text x="136" y="27">2</text>
+    <text x="176" y="27">3</text>
+    <text x="16" y="67">4</text>
+    <text x="136" y="67">5</text>
+    <text x="216" y="67">6</text>
+    <text x="16" y="107">7</text>
+    <text x="96" y="107">8</text>
+    <text x="96" y="147">9</text>
+    <text x="176" y="147">10</text>
+    <text x="16" y="187">11</text>
+    <text x="56" y="187">12</text>
+    <text x="176" y="187">13</text>
+    <text x="56" y="227">14</text>
+  </g>
+</svg>

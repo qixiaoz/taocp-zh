@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 190" width="680" height="175" role="img" aria-label="图 20 计算排列乘法的算法 A">
+  <style>
+    :root { color-scheme: light dark; --fg: #1f2328; --muted: #57606a; --box: #f6f8fa; --stroke: #1f2328; }
+    @media (prefers-color-scheme: dark) {
+      :root { --fg: #e6edf3; --muted: #9da7b3; --box: #161b22; --stroke: #c9d1d9; }
+    }
+    .box { fill: var(--box); stroke: var(--stroke); stroke-width: 1.5; }
+    .line { fill: none; stroke: var(--stroke); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+    .txt { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; font-size: 13.5px; fill: var(--fg); text-anchor: middle; dominant-baseline: central; }
+    .lbl { font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif; font-size: 12px; fill: var(--muted); }
+    .mono { font-family: ui-monospace, Consolas, monospace; font-size: 12.5px; }
+  </style>
+  <defs>
+    <marker id="arr20" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="var(--stroke)" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
+  </defs>
+
+  <!-- Entry arrow into A1 -->
+  <line class="line" x1="80" y1="36" x2="80" y2="73" marker-end="url(#arr20)" />
+
+  <!-- A1 -->
+  <rect class="box" x="16" y="76" width="128" height="40" rx="4" />
+  <text class="txt" x="80" y="96">A1. 第一遍扫描</text>
+
+  <!-- A1 -> A2 -->
+  <line class="line" x1="144" y1="96" x2="177" y2="96" marker-end="url(#arr20)" />
+
+  <!-- A2 -->
+  <rect class="box" x="180" y="76" width="112" height="40" rx="4" />
+  <text class="txt" x="236" y="96">A2. 开始循环</text>
+
+  <!-- A2 -> Done (down) -->
+  <line class="line" x1="210" y1="116" x2="210" y2="168" marker-end="url(#arr20)" />
+  <text class="lbl" x="200" y="148" text-anchor="end">完成</text>
+
+  <!-- A2 -> A3 -->
+  <path class="line" d="M 292,96 L 376,96 Q 396,96 396,76 L 396,75" marker-end="url(#arr20)" />
+
+  <!-- A3 -->
+  <rect class="box" x="320" y="32" width="152" height="40" rx="4" />
+  <text class="txt" x="396" y="52">A3. 置 <tspan class="mono">CURRENT</tspan></text>
+
+  <!-- A3 -> A4 -->
+  <line class="line" x1="472" y1="52" x2="517" y2="52" marker-end="url(#arr20)" />
+
+  <!-- A4 -->
+  <rect class="box" x="520" y="32" width="184" height="40" rx="4" />
+  <text class="txt" x="612" y="52">A4. 扫描输入式</text>
+
+  <!-- A4 -> A3 (matched loop on top) -->
+  <path class="line" d="M 612,32 L 612,26 Q 612,12 596,12 L 412,12 Q 396,12 396,26 L 396,29" marker-end="url(#arr20)" />
+  <text class="lbl" x="622" y="19">找到 <tspan class="mono">CURRENT</tspan></text>
+
+  <!-- A4 -> A5 (End reached) -->
+  <line class="line" x1="612" y1="72" x2="612" y2="127" marker-end="url(#arr20)" />
+  <text class="lbl" x="622" y="103">到达末端</text>
+
+  <!-- A5 (decision stadium) -->
+  <rect class="box" x="512" y="130" width="212" height="42" rx="21" />
+  <text class="txt" x="618" y="151">A5. <tspan class="mono">CURRENT = START</tspan>？</text>
+
+  <!-- A5 -> A4 (No) -->
+  <path class="line" d="M 556,130 L 556,75" marker-end="url(#arr20)" />
+  <text class="lbl" x="548" y="108" text-anchor="end">否</text>
+
+  <!-- A5 -> A6 (Yes) -->
+  <line class="line" x1="512" y1="151" x2="463" y2="151" marker-end="url(#arr20)" />
+  <text class="lbl" x="488" y="168" text-anchor="middle">是</text>
+
+  <!-- A6 -->
+  <rect class="box" x="320" y="131" width="140" height="40" rx="4" />
+  <text class="txt" x="390" y="151">A6. 完成循环</text>
+
+  <!-- A6 -> A2 -->
+  <path class="line" d="M 320,151 L 276,151 Q 256,151 256,131 L 256,119" marker-end="url(#arr20)" />
+</svg>

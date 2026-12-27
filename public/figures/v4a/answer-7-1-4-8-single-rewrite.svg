@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" width="268" height="134" role="img" aria-label="题8：单结点替换">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style><rect width="400" height="200" fill="none" /><g font-family="serif" font-size="20" text-anchor="middle" fill="var(--fg)" stroke="var(--fg)" stroke-width="1.2">
+<path d="M65,42 L35,107" fill="none" stroke-dasharray="3 3" />
+<path d="M65,42 L95,107" fill="none" />
+<circle cx="65" cy="42" r="13" fill="var(--bg-surface)" />
+<text x="65" y="49" stroke="none">k</text>
+<rect x="20" y="97" width="30" height="24" fill="var(--bg-surface)" stroke="none" />
+<text x="35" y="114" stroke="none" font-style="italic">α</text>
+<rect x="80" y="97" width="30" height="24" fill="var(--bg-surface)" stroke="none" />
+<text x="95" y="114" stroke="none" font-style="italic">α′</text>
+<text x="165" y="98" stroke="none" font-size="30">→</text>
+<path d="M245,103 L245,168" fill="none" stroke-dasharray="3 3" />
+<path d="M245,103 L335,168" fill="none" />
+<path d="M335,103 L335,168" fill="none" stroke-dasharray="3 3" />
+<path d="M335,103 L245,168" fill="none" />
+<circle cx="245" cy="103" r="13" fill="var(--bg-surface)" />
+<text x="245" y="110" stroke="none">k</text>
+<circle cx="335" cy="103" r="13" fill="var(--bg-surface)" />
+<text x="335" y="110" stroke="none">k</text>
+<rect x="230" y="158" width="30" height="24" fill="var(--bg-surface)" stroke="none" />
+<text x="245" y="175" stroke="none" font-style="italic">α</text>
+<rect x="320" y="158" width="30" height="24" fill="var(--bg-surface)" stroke="none" />
+<text x="335" y="175" stroke="none" font-style="italic">α′</text>
+<path d="M290,42 L245,103" fill="none" stroke-dasharray="3 3" />
+<path d="M290,42 L335,103" fill="none" />
+<rect x="263" y="29" width="54" height="26" rx="13" fill="var(--bg-surface)" />
+<text x="290" y="49" stroke="none">k−1</text>
+</g></svg>

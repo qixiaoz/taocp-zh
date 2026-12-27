@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 320" width="680" height="294" role="img" aria-label="图 14 算法 P 流程图">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="var(--ink, #1a1a1a)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <style>
+    :root { --ink: #1a1a1a; }
+    @media (prefers-color-scheme: dark) { :root { --ink: #e8e8e8; } }
+    .box { stroke: var(--ink); fill: none; stroke-width: 1.5; }
+    .ln { stroke: var(--ink); fill: none; stroke-width: 1.4; }
+    .txt { fill: var(--ink); font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 14px; text-anchor: middle; dominant-baseline: central; }
+    .lbl { fill: var(--ink); font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; }
+  </style>
+
+  <!-- Row 1: P1, P8 -->
+  <rect x="24" y="42" width="136" height="38" class="box"/>
+  <text x="92" y="61" class="txt">P1. 开始建表</text>
+
+  <rect x="556" y="42" width="160" height="38" class="box"/>
+  <text x="636" y="61" class="txt">P8. 推进 K</text>
+
+  <!-- Row 2: P2, P7 (pill), P6 (pill) -->
+  <rect x="24" y="114" width="136" height="38" class="box"/>
+  <text x="92" y="133" class="txt">P2. N 是素数</text>
+
+  <rect x="272" y="114" width="184" height="38" rx="19" ry="19" class="box"/>
+  <text x="364" y="133" class="txt">P7. PRIME[K] 足够大？</text>
+
+  <rect x="556" y="114" width="160" height="38" rx="19" ry="19" class="box"/>
+  <text x="636" y="133" class="txt">P6. PRIME[K] \ N？</text>
+
+  <!-- Row 3: P3 (pill), P4, P5 -->
+  <rect x="24" y="186" width="136" height="38" rx="19" ry="19" class="box"/>
+  <text x="92" y="205" class="txt">P3. 找到 500 个？</text>
+
+  <rect x="272" y="186" width="184" height="38" class="box"/>
+  <text x="364" y="205" class="txt">P4. 推进 N</text>
+
+  <rect x="556" y="186" width="160" height="38" class="box"/>
+  <text x="636" y="205" class="txt">P5. K ← 2</text>
+
+  <!-- Row 4: P9, P10, P11 -->
+  <rect x="24" y="258" width="136" height="38" class="box"/>
+  <text x="92" y="277" class="txt">P9. 打印标题</text>
+
+  <rect x="272" y="258" width="184" height="38" class="box"/>
+  <text x="364" y="277" class="txt">P10. 建立行数据</text>
+
+  <rect x="556" y="258" width="160" height="38" class="box"/>
+  <text x="636" y="277" class="txt">P11. 打印行</text>
+
+  <!-- Arrows -->
+  <g class="ln" marker-end="url(#a)">
+    <!-- Entry -> P1 -> P2 -> P3 -> P9 -->
+    <line x1="92" y1="8" x2="92" y2="40"/>
+    <line x1="92" y1="80" x2="92" y2="112"/>
+    <line x1="92" y1="152" x2="92" y2="184"/>
+    <line x1="92" y1="224" x2="92" y2="256"/>
+    <!-- P3 (No) -> P4 -> P5 -> P6 -->
+    <line x1="160" y1="205" x2="270" y2="205"/>
+    <line x1="456" y1="205" x2="554" y2="205"/>
+    <line x1="636" y1="186" x2="636" y2="154"/>
+    <!-- P6 (No) -> P7 (Yes) -> P2 -->
+    <line x1="556" y1="133" x2="458" y2="133"/>
+    <line x1="272" y1="133" x2="162" y2="133"/>
+    <!-- P6 (Yes) -> P4 -->
+    <line x1="566" y1="148" x2="458" y2="188"/>
+    <!-- P7 (No) -> P8 -> P6 -->
+    <path d="M 364 114 C 364 68, 430 61, 554 61"/>
+    <line x1="636" y1="80" x2="636" y2="112"/>
+    <!-- P9 -> P10 -> P11 -->
+    <line x1="160" y1="277" x2="270" y2="277"/>
+    <line x1="456" y1="277" x2="554" y2="277"/>
+    <!-- P11 loop back -> P10 -->
+    <path d="M 636 258 C 636 238, 624 238, 596 238 L 384 238 C 368 238, 364 242, 364 256"/>
+    <!-- P11 -> Done -->
+    <line x1="636" y1="296" x2="636" y2="316"/>
+  </g>
+
+  <!-- Branch labels -->
+  <text x="166" y="198" class="lbl">否</text>
+  <text x="100" y="242" class="lbl">是</text>
+  <text x="530" y="126" class="lbl">否</text>
+  <text x="524" y="178" class="lbl">是</text>
+  <text x="242" y="126" class="lbl">是</text>
+  <text x="342" y="102" class="lbl">否</text>
+  <text x="646" y="312" class="lbl">结束</text>
+</svg>

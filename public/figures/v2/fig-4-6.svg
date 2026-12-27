@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="65 0 700 220" width="508" height="160" role="img" aria-labelledby="title desc">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style><title id="title">估商长除布局</title><desc id="desc">图6：q在被除数右上，左边n位除数，右边n加1位被除数，下面标记qv和余数r的长度。</desc><rect width="780" height="220" fill="none" /><defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M1 1L9 5L1 9" fill="none" stroke="var(--fg)" /></marker></defs><g fill="none" stroke="var(--fg)" stroke-width="1.2"><path stroke-linejoin="round" d="M740 55H345Q358 71 345 89M350 148H740" /><path d="M350 113H521M577 113H740" marker-start="url(#arr)" marker-end="url(#arr)" /><path d="M415 184H552M590 184H740" marker-start="url(#arr)" marker-end="url(#arr)" /></g><g fill="var(--fg)" font-family="Times New Roman,serif" font-size="29" font-style="italic"><text x="720" y="37">q</text><text x="90" y="85">v<tspan font-size="19" baseline-shift="sub">n−1</tspan></text><text x="205" y="85">…</text><text x="260" y="85">v<tspan font-size="19" baseline-shift="sub">1</tspan></text><text x="305" y="85">v<tspan font-size="19" baseline-shift="sub">0</tspan></text><text x="370" y="85">u<tspan font-size="19" baseline-shift="sub">n</tspan></text><text x="445" y="85">u<tspan font-size="19" baseline-shift="sub">n−1</tspan></text><text x="565" y="85">…</text><text x="650" y="85">u<tspan font-size="19" baseline-shift="sub">1</tspan></text><text x="700" y="85">u<tspan font-size="19" baseline-shift="sub">0</tspan></text><text x="535" y="122">qv</text><text x="565" y="192">r</text></g></svg>

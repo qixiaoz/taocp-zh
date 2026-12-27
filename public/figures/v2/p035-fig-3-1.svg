@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 412" width="113" height="260" role="img" aria-labelledby="title desc">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style>
+<title id="title">图1：四位二进制字的相继内容</title>
+<desc id="desc">1011, 0101, 1010, 0111, 1110, 1111, 1101, 1001, 0001, 0010, 0100, 1000, 0011, 0110, 1100, 1011</desc>
+<rect width="180" height="412" fill="none" />
+<g fill="var(--fg)" font-family="monospace" font-size="23" text-anchor="middle">
+<text x="90" y="28">1011</text>
+<text x="90" y="52">0101</text>
+<text x="90" y="76">1010</text>
+<text x="90" y="100">0111</text>
+<text x="90" y="124">1110</text>
+<text x="90" y="148">1111</text>
+<text x="90" y="172">1101</text>
+<text x="90" y="196">1001</text>
+<text x="90" y="220">0001</text>
+<text x="90" y="244">0010</text>
+<text x="90" y="268">0100</text>
+<text x="90" y="292">1000</text>
+<text x="90" y="316">0011</text>
+<text x="90" y="340">0110</text>
+<text x="90" y="364">1100</text>
+<text x="90" y="388">1011</text>
+</g>
+</svg>

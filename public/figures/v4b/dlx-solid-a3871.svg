@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="131" viewBox="0 0 44 40">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+    --accent-1: #806a00;
+    --accent-2: #ffea80;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #e4e9f0;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    --accent-1: #a88822;
+    --accent-2: #f8df7f;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+  @media (prefers-color-scheme: dark) { path { --fg:#19212e } }
+</style>
+<g transform="scale(4)"><path fill-rule="nonzero" fill="var(--accent-1)" fill-opacity="1" d="M 6.972656 8.859375 L 10.679688 7.128906 L 10.679688 1.566406 L 6.972656 3.296875 " />
+<path fill-rule="nonzero" fill="var(--accent-2)" fill-opacity="1" d="M 6.972656 3.296875 L 10.679688 1.566406 L 5.488281 0.328125 L 1.78125 2.0625 " />
+<path fill-rule="nonzero" fill="var(--bg-surface)" fill-opacity="1" d="M 6.972656 8.859375 L 6.972656 3.296875 L 1.78125 2.0625 L 1.78125 7.625 " />
+<path fill="none" stroke-width="0.36" stroke-linecap="butt" stroke-linejoin="round" stroke="var(--fg)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00065625 0.001605 L 3.707687 1.732074 L 3.707687 7.294574 L 0.00065625 5.564105 Z M 0.00065625 0.001605 " transform="matrix(1, 0, 0, -1, 6.972, 8.86098)" />
+<path fill="none" stroke-width="0.36" stroke-linecap="butt" stroke-linejoin="round" stroke="var(--fg)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00065625 0.001105 L 3.707687 1.731574 L -1.483719 2.965949 L -5.19075 1.23548 Z M 0.00065625 0.001105 " transform="matrix(1, 0, 0, -1, 6.972, 3.29798)" />
+<path fill="none" stroke-width="0.36" stroke-linecap="butt" stroke-linejoin="round" stroke="var(--fg)" stroke-opacity="1" stroke-miterlimit="10" d="M 0.00065625 0.001605 L 0.00065625 5.564105 L -5.19075 6.79848 L -5.19075 1.23598 Z M 0.00065625 0.001605 " transform="matrix(1, 0, 0, -1, 6.972, 8.86098)" />
+</g></svg>

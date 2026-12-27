@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 260" width="592" height="151" role="img" aria-labelledby="title desc">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style>
+<title id="title">图7 锯齿函数((x))</title><desc id="desc">周期为1的锯齿函数；在每两个相邻整数之间从负二分之一上升到正二分之一，在每个整数处函数值为零。保留原图五段完整斜线、两端部分斜线、六个零值实点、两条虚线和坐标轴。</desc>
+<rect width="1020" height="260" fill="none" />
+<g fill="none" stroke="var(--fg)"><path d="M40 130H940M440 10V250" stroke-width="1.2" /><path d="M40 40H940M40 220H940" stroke-dasharray="1 5" stroke-width="1.2" />
+<path d="M40 160L140 40M140 220L290 40M290 220L440 40M440 220L590 40M590 220L740 40M740 220L890 40M890 220L940 160" stroke-width="2" /></g>
+<g fill="var(--fg)"><circle cx="140" cy="130" r="3.6" /><circle cx="290" cy="130" r="3.6" /><circle cx="440" cy="130" r="3.6" /><circle cx="590" cy="130" r="3.6" /><circle cx="740" cy="130" r="3.6" /><circle cx="890" cy="130" r="3.6" /></g>
+<g fill="var(--fg)" font-family="'Times New Roman',serif" font-size="25" text-anchor="middle"><text x="980" y="47">+½</text><text x="980" y="138">0</text><text x="980" y="227">−½</text></g></svg>

@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 270" width="710" height="282" role="img" aria-label="图 25 多重缓冲算法">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #475569;
+      --shade: #e2e8f0;
+      --shade-soft: #f1f5f9;
+      --shade-strong: #94a3b8;
+      --bg: #ffffff;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #2d3748;
+        --shade-soft: #21262d;
+        --shade-strong: #64748b;
+        --bg: #161b22;
+        --accent: #60a5fa;
+        --accent-soft: #1e3a5f;
+      }
+    }
+    .ink { stroke: var(--ink); fill: none; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.15; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.45; }
+    .bold { stroke: var(--ink); fill: none; stroke-width: 2.0; }
+    .dash { stroke: var(--ink); fill: none; stroke-width: 1.15; stroke-dasharray: 5,3.5; }
+    .muted-line { stroke: var(--muted); fill: none; stroke-width: 1.05; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .sh { stroke: var(--ink); fill: var(--shade); stroke-width: 1.15; }
+    .sh-soft { stroke: var(--ink); fill: var(--shade-soft); stroke-width: 1.15; }
+    .sh-nb { stroke: none; fill: var(--shade); }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .txt-m { fill: var(--muted); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .serif { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .mono { fill: var(--ink); font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Consolas', monospace; }
+    .dot { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-rev" viewBox="0 0 10 10" refX="1.8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9,1.5 L1.5,5 L9,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-solid" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0.5,1.2 L8.8,5 L0.5,8.8 L2.6,5 Z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arr-solid-rev" viewBox="0 0 10 10" refX="2.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,1.2 L1.2,5 L9.5,8.8 L7.4,5 Z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+<text x="68.0" y="22.0" text-anchor="middle" dominant-baseline="central" class="mono" font-size="12.0">ASSIGN</text>
+<line x1="68.0" y1="30.0" x2="68.0" y2="52.0" class="thin" marker-end="url(#arr-solid)"/>
+<rect x="19.0" y="54.0" width="98.0" height="44.0" class="box"/>
+<text x="68.0" y="67.6" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">A1.</text>
+<text x="68.0" y="84.4" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">等待 <tspan class="math">n</tspan> &lt; <tspan class="math">N</tspan></text>
+<line x1="117.0" y1="76.0" x2="152.0" y2="76.0" class="thin" marker-end="url(#arr-solid)"/>
+<rect x="154.0" y="54.0" width="148.0" height="44.0" class="box"/>
+<text x="228.0" y="67.6" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">A2.</text>
+<text x="228.0" y="84.4" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0"><tspan class="mono" font-size="11.5">CURRENT</tspan> ← <tspan class="mono" font-size="11.5">NEXTG</tspan></text>
+<line x1="302.0" y1="76.0" x2="336.0" y2="76.0" class="thin" marker-end="url(#arr-solid)"/>
+<rect x="338.0" y="54.0" width="108.0" height="44.0" class="box"/>
+<text x="392.0" y="67.6" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">A3.</text>
+<text x="392.0" y="84.4" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">推进 <tspan class="mono" font-size="11.5">NEXTG</tspan></text>
+<line x1="392.0" y1="98.0" x2="392.0" y2="124.0" class="thin" marker-end="url(#arr-solid)"/>
+<text x="612.0" y="22.0" text-anchor="middle" dominant-baseline="central" class="mono" font-size="12.0">RELEASE</text>
+<line x1="612.0" y1="30.0" x2="612.0" y2="52.0" class="thin" marker-end="url(#arr-solid)"/>
+<rect x="570.0" y="54.0" width="84.0" height="44.0" class="box"/>
+<text x="612.0" y="67.6" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">R1.</text>
+<text x="612.0" y="84.4" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">增加 <tspan class="math">n</tspan></text>
+<line x1="612.0" y1="98.0" x2="612.0" y2="124.0" class="thin" marker-end="url(#arr-solid)"/>
+<text x="164.0" y="142.0" text-anchor="middle" dominant-baseline="central" class="mono" font-size="12.0">BUFFER CONTROL</text>
+<polygon points="32.0,194.0 84.0,194.0 96.0,216.0 84.0,238.0 32.0,238.0 20.0,216.0" class="box"/>
+<text x="58.0" y="207.8" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">B1.</text>
+<text x="58.0" y="224.2" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">计算</text>
+<line x1="96.0" y1="216.0" x2="134.0" y2="216.0" class="thin" marker-end="url(#arr-solid)"/>
+<rect x="136.0" y="194.0" width="88.0" height="44.0" rx="22.0" class="sh-soft"/>
+<text x="180.0" y="216.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">B2. <tspan class="math">n</tspan><tspan class="serif"> = 0?</tspan></text>
+<path d="M 164,196.0 Q 112,150 58,193.0" class="thin" marker-end="url(#arr-solid)"/>
+<text x="101.0" y="157.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">是</text>
+<line x1="224.0" y1="216.0" x2="260.0" y2="216.0" class="thin" marker-end="url(#arr-solid)"/>
+<text x="242.0" y="203.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">否</text>
+<rect x="262.0" y="194.0" width="88.0" height="44.0" class="box"/>
+<text x="306.0" y="207.6" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">B3.</text>
+<text x="306.0" y="224.4" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">启动 I/O</text>
+<line x1="350.0" y1="216.0" x2="384.0" y2="216.0" class="thin" marker-end="url(#arr-solid)"/>
+<polygon points="396.0,194.0 448.0,194.0 460.0,216.0 448.0,238.0 396.0,238.0 384.0,216.0" class="box"/>
+<text x="422.0" y="207.8" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">B4.</text>
+<text x="422.0" y="224.2" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">计算</text>
+<line x1="460.0" y1="216.0" x2="492.0" y2="216.0" class="thin" marker-end="url(#arr-solid)"/>
+<rect x="494.0" y="190.0" width="76.0" height="52.0" class="box"/>
+<text x="532.0" y="199.9" text-anchor="middle" dominant-baseline="central" class="txt" font-size="11.5">B5.</text>
+<text x="532.0" y="216.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="11.5">推进</text>
+<text x="532.0" y="232.1" text-anchor="middle" dominant-baseline="central" class="txt" font-size="11.5"><tspan class="mono" font-size="11">NEXTR</tspan></text>
+<line x1="570.0" y1="216.0" x2="598.0" y2="216.0" class="thin" marker-end="url(#arr-solid)"/>
+<rect x="600.0" y="194.0" width="68.0" height="44.0" class="box"/>
+<text x="634.0" y="207.6" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">B6.</text>
+<text x="634.0" y="224.4" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">减少 <tspan class="math">n</tspan></text>
+<path d="M 634,194.0 Q 420,142 198,195.0" class="thin" marker-end="url(#arr-solid)"/>
+</svg>

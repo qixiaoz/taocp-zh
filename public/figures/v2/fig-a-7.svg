@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="13 13 312 310" width="246" height="244" role="img" aria-labelledby="t d">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style><title id="t">图A-7</title><desc id="d">边长10的正方形；左上到右下对角线x+y=10，上方灰区限制x和y均不小于1；左上和右下各保留一个小白三角形。</desc><rect width="350" height="310" fill="none" /><defs><pattern id="h" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="4" fill="var(--surface)" /><path d="M0 4L4 0" stroke="var(--stroke-mid)" stroke-width=".6" /></pattern></defs><path d="M82 82V60H280V258H258Z" fill="url(#h)" /><g fill="none" stroke="var(--fg)" stroke-width="1.4"><rect x="60" y="60" width="220" height="220" /><path d="M60 60L280 280M82 60V82M258 258H280" /></g><g fill="var(--fg)" font-family="Times New Roman,serif" font-size="22" text-anchor="middle"><text x="60" y="48">0</text><text x="82" y="48">1</text><text x="42" y="74">10</text><text x="44" y="282">0</text><text x="60" y="303">0</text><text x="280" y="303">10</text><text x="300" y="263">1</text><text x="300" y="285">0</text></g></svg>

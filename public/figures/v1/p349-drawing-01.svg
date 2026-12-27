@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 278" width="680" height="278" role="img" aria-label="递归表的无穷树展开">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #475569;
+      --shade: #e2e8f0;
+      --shade-soft: #f1f5f9;
+      --shade-strong: #94a3b8;
+      --bg: #ffffff;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #2d3748;
+        --shade-soft: #21262d;
+        --shade-strong: #64748b;
+        --bg: #161b22;
+        --accent: #60a5fa;
+        --accent-soft: #1e3a5f;
+      }
+    }
+    .ink { stroke: var(--ink); fill: none; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.15; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.45; }
+    .bold { stroke: var(--ink); fill: none; stroke-width: 2.0; }
+    .dash { stroke: var(--ink); fill: none; stroke-width: 1.15; stroke-dasharray: 5,3.5; }
+    .muted-line { stroke: var(--muted); fill: none; stroke-width: 1.05; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .sh { stroke: var(--ink); fill: var(--shade); stroke-width: 1.15; }
+    .sh-soft { stroke: var(--ink); fill: var(--shade-soft); stroke-width: 1.15; }
+    .sh-nb { stroke: none; fill: var(--shade); }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .txt-m { fill: var(--muted); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .serif { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .mono { fill: var(--ink); font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Consolas', monospace; }
+    .dot { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-rev" viewBox="0 0 10 10" refX="1.8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9,1.5 L1.5,5 L9,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-solid" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0.5,1.2 L8.8,5 L0.5,8.8 L2.6,5 Z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arr-solid-rev" viewBox="0 0 10 10" refX="2.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,1.2 L1.2,5 L9.5,8.8 L7.4,5 Z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+<line x1="306" y1="30" x2="100" y2="62" class="thin"/>
+<line x1="306" y1="30" x2="188" y2="62" class="thin"/>
+<line x1="306" y1="30" x2="274" y2="62" class="thin"/>
+<line x1="306" y1="30" x2="486" y2="62" class="thin"/>
+<line x1="100" y1="86" x2="32" y2="122" class="thin"/>
+<line x1="100" y1="86" x2="154" y2="122" class="thin"/>
+<line x1="274" y1="86" x2="274" y2="122" class="thin"/>
+<line x1="486" y1="86" x2="388" y2="122" class="thin"/>
+<line x1="486" y1="86" x2="432" y2="122" class="thin"/>
+<line x1="486" y1="86" x2="474" y2="122" class="thin"/>
+<line x1="486" y1="86" x2="602" y2="122" class="thin"/>
+<line x1="154" y1="146" x2="128" y2="186" class="thin"/>
+<line x1="154" y1="146" x2="180" y2="186" class="thin"/>
+<line x1="274" y1="146" x2="244" y2="186" class="thin"/>
+<line x1="274" y1="146" x2="298" y2="186" class="thin"/>
+<line x1="388" y1="146" x2="358" y2="186" class="thin"/>
+<line x1="388" y1="146" x2="414" y2="186" class="thin"/>
+<line x1="474" y1="146" x2="474" y2="186" class="thin"/>
+<line x1="602" y1="146" x2="530" y2="186" class="thin"/>
+<line x1="602" y1="146" x2="576" y2="186" class="thin"/>
+<line x1="602" y1="146" x2="618" y2="186" class="thin"/>
+<line x1="602" y1="146" x2="656" y2="186" class="thin"/>
+<line x1="128" y1="210" x2="108" y2="250" class="thin"/>
+<line x1="128" y1="210" x2="121" y2="250" class="thin"/>
+<line x1="128" y1="210" x2="135" y2="250" class="thin"/>
+<line x1="128" y1="210" x2="148" y2="250" class="thin"/>
+<line x1="180" y1="210" x2="168" y2="250" class="thin"/>
+<line x1="180" y1="210" x2="192" y2="250" class="thin"/>
+<line x1="298" y1="210" x2="286" y2="250" class="thin"/>
+<line x1="298" y1="210" x2="310" y2="250" class="thin"/>
+<line x1="414" y1="210" x2="402" y2="250" class="thin"/>
+<line x1="414" y1="210" x2="426" y2="250" class="thin"/>
+<line x1="474" y1="210" x2="464" y2="250" class="thin"/>
+<line x1="474" y1="210" x2="484" y2="250" class="thin"/>
+<line x1="530" y1="210" x2="518" y2="250" class="thin"/>
+<line x1="530" y1="210" x2="542" y2="250" class="thin"/>
+<line x1="618" y1="210" x2="618" y2="250" class="thin"/>
+<line x1="656" y1="210" x2="640" y2="250" class="thin"/>
+<line x1="656" y1="210" x2="651" y2="250" class="thin"/>
+<line x1="656" y1="210" x2="661" y2="250" class="thin"/>
+<line x1="656" y1="210" x2="672" y2="250" class="thin"/>
+<text x="306.0" y="20.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="17.0">*</text>
+<text x="100.0" y="74.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">a</tspan><tspan class="serif">*</tspan></text>
+<text x="188.0" y="74.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">b</tspan></text>
+<text x="274.0" y="74.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">c</tspan><tspan class="serif">*</tspan></text>
+<text x="486.0" y="74.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">e</tspan><tspan class="serif">*</tspan></text>
+<text x="32.0" y="134.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">f</tspan><tspan class="serif">*</tspan></text>
+<text x="154.0" y="134.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">g</tspan><tspan class="serif">*</tspan></text>
+<text x="274.0" y="134.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">d</tspan><tspan class="serif">*</tspan></text>
+<text x="388.0" y="134.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">a</tspan><tspan class="serif">*</tspan></text>
+<text x="432.0" y="134.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">b</tspan></text>
+<text x="474.0" y="134.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">c</tspan><tspan class="serif">*</tspan></text>
+<text x="602.0" y="134.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">e</tspan><tspan class="serif">*</tspan></text>
+<text x="128.0" y="198.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">h</tspan><tspan class="serif">*</tspan></text>
+<text x="180.0" y="198.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">j</tspan><tspan class="serif">*</tspan></text>
+<text x="244.0" y="198.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">f</tspan><tspan class="serif">*</tspan></text>
+<text x="298.0" y="198.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">g</tspan><tspan class="serif">*</tspan></text>
+<text x="358.0" y="198.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">f</tspan><tspan class="serif">*</tspan></text>
+<text x="414.0" y="198.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">g</tspan><tspan class="serif">*</tspan></text>
+<text x="474.0" y="198.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">d</tspan><tspan class="serif">*</tspan></text>
+<text x="530.0" y="198.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">a</tspan><tspan class="serif">*</tspan></text>
+<text x="576.0" y="198.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">b</tspan></text>
+<text x="618.0" y="198.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">c</tspan><tspan class="serif">*</tspan></text>
+<text x="656.0" y="198.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">e</tspan><tspan class="serif">*</tspan></text>
+</svg>

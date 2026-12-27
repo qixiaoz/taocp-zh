@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 720" width="593" height="475" role="img">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style><title>图61 循环不可逆存储器的原设备图</title><desc>单向转动的环形记录介质，左写头、右读头，开关与寄存器R的两条定向通路；保存R1、R2、Ri−1、Ri、RN−1、RN原标签。</desc><defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 1 L9 5 L0 9" fill="none" stroke="var(--fg)" stroke-width="1.5" /></marker></defs><rect width="900" height="720" fill="none" /><circle cx="450" cy="250" r="200" fill="var(--surface)" stroke="var(--fg)" stroke-width="2" /><circle cx="450" cy="250" r="72" fill="var(--bg-surface)" />
+<path d="M450.00 50.00 L450.00 68.00" stroke="var(--fg)" stroke-width="2" />
+<path d="M518.40 62.06 L512.25 78.98" stroke="var(--fg)" stroke-width="2" />
+<path d="M578.56 96.79 L566.99 110.58" stroke="var(--fg)" stroke-width="2" />
+<path d="M623.21 150.00 L607.62 159.00" stroke="var(--fg)" stroke-width="2" />
+<path d="M646.96 215.27 L629.24 218.40" stroke="var(--fg)" stroke-width="2" />
+<path d="M646.96 284.73 L629.24 281.60" stroke="var(--fg)" stroke-width="2" />
+<path d="M623.21 350.00 L607.62 341.00" stroke="var(--fg)" stroke-width="2" />
+<path d="M578.56 403.21 L566.99 389.42" stroke="var(--fg)" stroke-width="2" />
+<path d="M518.40 437.94 L512.25 421.02" stroke="var(--fg)" stroke-width="2" />
+<path d="M450.00 450.00 L450.00 432.00" stroke="var(--fg)" stroke-width="2" />
+<path d="M381.60 437.94 L387.75 421.02" stroke="var(--fg)" stroke-width="2" />
+<path d="M321.44 403.21 L333.01 389.42" stroke="var(--fg)" stroke-width="2" />
+<path d="M276.79 350.00 L292.38 341.00" stroke="var(--fg)" stroke-width="2" />
+<path d="M253.04 284.73 L270.76 281.60" stroke="var(--fg)" stroke-width="2" />
+<path d="M253.04 215.27 L270.76 218.40" stroke="var(--fg)" stroke-width="2" />
+<path d="M276.79 150.00 L292.38 159.00" stroke="var(--fg)" stroke-width="2" />
+<path d="M321.44 96.79 L333.01 110.58" stroke="var(--fg)" stroke-width="2" />
+<path d="M381.60 62.06 L387.75 78.98" stroke="var(--fg)" stroke-width="2" />
+<path d="M260 188 A200 200 0 0 1 279 147" stroke="var(--fg)" stroke-width="18" fill="none" />
+<path d="M420 225 C465 185 510 237 480 273 C462 296 426 282 427 260" fill="none" stroke="var(--fg)" stroke-width="3" marker-end="url(#arrow)" />
+<g fill="none" stroke="var(--fg)" stroke-width="2.2"><path d="M490 447 L625 500 H520" marker-end="url(#arrow)" /><path d="M380 500 H245 L410 447" marker-end="url(#arrow)" /><path d="M380 530 H245 V620 H330" marker-end="url(#arrow)" /><path d="M570 620 H625 V530 H520" marker-end="url(#arrow)" /></g><rect x="380" y="480" width="140" height="70" fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="2" /><rect x="330" y="590" width="240" height="70" fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="2" />
+<g fill="var(--fg)" font-family="serif" font-size="32" text-anchor="middle"><text x="450" y="524">开关</text><text x="450" y="635">寄存器 <tspan font-style="italic">R</tspan></text><text x="260" y="462">写</text><text x="640" y="462">读</text>
+<text x="285" y="265" transform="rotate(0 285 265)" font-style="italic">R<tspan baseline-shift="sub" font-size="22">1</tspan></text>
+<text x="300" y="325" transform="rotate(-20 300 325)" font-style="italic">R<tspan baseline-shift="sub" font-size="22">2</tspan></text>
+<text x="414" y="395" transform="rotate(-78 414 395)" font-style="italic">R<tspan baseline-shift="sub" font-size="22">i−1</tspan></text>
+<text x="485" y="405" transform="rotate(-90 485 405)" font-style="italic">R<tspan baseline-shift="sub" font-size="22">i</tspan></text>
+<text x="344" y="148" transform="rotate(45 344 148)" font-style="italic">R<tspan baseline-shift="sub" font-size="22">N−1</tspan></text>
+<text x="383" y="116" transform="rotate(45 383 116)" font-style="italic">R<tspan baseline-shift="sub" font-size="22">N</tspan></text>
+</g></svg>

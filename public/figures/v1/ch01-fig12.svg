@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 240" width="540" height="240" role="img" aria-label="图 12 比较有限和与积分">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #475569;
+      --shade: #e2e8f0;
+      --shade-strong: #94a3b8;
+      --bg: #ffffff;
+      --yellow: #475569;
+      --red: #cbd5e1;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #2d3748;
+        --shade-strong: #64748b;
+        --bg: #161b22;
+        --yellow: #94a3b8;
+        --red: #334155;
+      }
+    }
+    .ink { stroke: var(--ink); fill: none; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.1; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.4; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .sh { stroke: var(--ink); fill: var(--shade); stroke-width: 1.1; }
+    .sh-nb { stroke: none; fill: var(--shade); }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .serif { fill: var(--ink); font-family: 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .mono { fill: var(--ink); font-family: 'JetBrains Mono', 'Consolas', 'Courier New', monospace; }
+    .dot { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-rev" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9,1.5 L1.5,5 L9,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-solid" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,1 L9,5 L0,9 L2.5,5 Z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arr-solid-rev" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M10,1 L1,5 L10,9 L7.5,5 Z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+
+<rect x="36.0" y="168.0" width="78" height="36.0" class="sh-nb"/>
+<rect x="114.0" y="116.0" width="78" height="88.0" class="sh-nb"/>
+<rect x="192.0" y="85.6" width="78" height="118.4" class="sh-nb"/>
+<rect x="270.0" y="64.0" width="78" height="140.0" class="sh-nb"/>
+<rect x="348.0" y="47.2" width="78" height="156.8" class="sh-nb"/>
+<rect x="426.0" y="33.6" width="78" height="170.4" class="sh-nb"/>
+<polyline points="36.0,168.0 39.9,164.3 43.8,160.8 47.7,157.5 51.6,154.3 55.5,151.3 59.4,148.3 63.3,145.5 67.2,142.8 71.1,140.1 75.0,137.6 78.9,135.1 82.8,132.7 86.7,130.4 90.6,128.2 94.5,126.0 98.4,123.9 102.3,121.8 106.2,119.8 110.1,117.9 114.0,116.0 117.9,114.1 121.8,112.3 125.7,110.6 129.6,108.8 133.5,107.2 137.4,105.5 141.3,103.9 145.2,102.3 149.1,100.8 153.0,99.3 156.9,97.8 160.8,96.3 164.7,94.9 168.6,93.5 172.5,92.1 176.4,90.7 180.3,89.4 184.2,88.1 188.1,86.8 192.0,85.6 195.9,84.3 199.8,83.1 203.7,81.9 207.6,80.7 211.5,79.6 215.4,78.4 219.3,77.3 223.2,76.2 227.1,75.1 231.0,74.0 234.9,72.9 238.8,71.9 242.7,70.9 246.6,69.8 250.5,68.8 254.4,67.8 258.3,66.9 262.2,65.9 266.1,64.9 270.0,64.0 273.9,63.1 277.8,62.1 281.7,61.2 285.6,60.3 289.5,59.4 293.4,58.6 297.3,57.7 301.2,56.8 305.1,56.0 309.0,55.2 312.9,54.3 316.8,53.5 320.7,52.7 324.6,51.9 328.5,51.1 332.4,50.3 336.3,49.5 340.2,48.8 344.1,48.0 348.0,47.2 351.9,46.5 355.8,45.8 359.7,45.0 363.6,44.3 367.5,43.6 371.4,42.9 375.3,42.2 379.2,41.5 383.1,40.8 387.0,40.1 390.9,39.4 394.8,38.7 398.7,38.1 402.6,37.4 406.5,36.8 410.4,36.1 414.3,35.5 418.2,34.8 422.1,34.2 426.0,33.6 429.9,32.9 433.8,32.3 437.7,31.7 441.6,31.1 445.5,30.5 449.4,29.9 453.3,29.3 457.2,28.7 461.1,28.1 465.0,27.6 468.9,27.0 472.8,26.4 476.7,25.8 480.6,25.3 484.5,24.7 488.4,24.2 492.3,23.6 496.2,23.1 500.1,22.5 504.0,22.0" class="med"/>
+<polyline points="36,168.0 36,204 504,204 504,22.0" class="med"/>
+<text x="36" y="226" class="serif" font-size="16" text-anchor="middle">1</text>
+<text x="114" y="226" class="serif" font-size="16" text-anchor="middle">2</text>
+<text x="192" y="226" class="serif" font-size="16" text-anchor="middle">3</text>
+<text x="270" y="226" class="serif" font-size="16" text-anchor="middle">4</text>
+<text x="348" y="226" class="serif" font-size="16" text-anchor="middle">5</text>
+<text x="426" y="226" class="serif" font-size="16" text-anchor="middle">6</text>
+<text x="504" y="226" class="serif" font-size="16" text-anchor="middle">7</text>
+</svg>

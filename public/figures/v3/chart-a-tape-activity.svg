@@ -1,0 +1,2488 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1290" height="2748" viewBox="0 0 1290 2748" role="img" aria-labelledby="title desc">
+<title id="title">图表 A　合并方案的磁带操作</title>
+<desc id="desc">每组自上而下为 T1 到 T6。横轴为分钟。右上斜纹为正读，右下斜纹为反读，实色为写入，点线为回卷，小圆圈为换带。各段按原印本重绘，时间边界为近似值。</desc>
+<style>
+text{font:19px 'PingFang SC','Microsoft YaHei','Noto Sans CJK SC',system-ui,sans-serif;font-variant-numeric:tabular-nums;fill:#344054}
+.title{font-size:22px;font-weight:600;fill:#172534}
+.axis{font-size:17px}
+.lane{fill:#fafbfd;stroke:#929eaf;stroke-width:.82}
+.wait{stroke:#536578;fill:none;stroke-width:3.1;stroke-linecap:round;stroke-dasharray:.3 7}
+.short{stroke:#536578;stroke-width:3.2;stroke-linecap:butt}
+.change{stroke:#693b75;fill:none;stroke-width:1.65}
+.forward{fill:#dcefeb}.up{stroke:#236e69}.back{fill:#f9e9d4}.down{stroke:#9c5422}
+.up,.down{stroke-width:2.25}
+.write{fill:#192f43}
+.grid{stroke:#6b788b;stroke-width:.84;opacity:.32}
+.end{stroke:#304a5e;stroke-width:1.5}
+@media screen and (prefers-color-scheme:dark){
+ text,.title{fill:#dce5ed}
+ .lane{fill:#222932;stroke:#748093}
+ .forward{fill:#173c3d}.up{stroke:#7edbc7}.back{fill:#493327}.down{stroke:#efbe8d}
+ .write{fill:#e3ebf3}.wait,.short{stroke:#b4c5d9}.change{stroke:#e9b5f4}
+ .grid{stroke:#adbbcf}.end{stroke:#b2c3d7}
+}
+</style>
+<defs>
+ <pattern id="fwd" width="9" height="9" patternUnits="userSpaceOnUse">
+  <rect width="9.2" height="9.2" class="forward"/><path class="up" d="M-1 10 10 -1M-1 1 1 -1M8 10 10 8"/>
+ </pattern>
+ <pattern id="back" width="9" height="9" patternUnits="userSpaceOnUse">
+  <rect width="9.2" height="9.2" class="back"/><path class="down" d="M-1 -1 10 10M-1 8 1 10M8 -1 10 1"/>
+ </pattern>
+</defs>
+<view id="plan-1" viewBox="0 0 1290 258"/>
+<view id="s1a" viewBox="68 62 600 168"/>
+<view id="s1b" viewBox="668 62 600 168"/>
+<view id="plan-2" viewBox="0 276 1290 258"/>
+<view id="s2a" viewBox="68 338 600 168"/>
+<view id="s2b" viewBox="668 338 600 168"/>
+<view id="plan-3" viewBox="0 552 1290 258"/>
+<view id="s3a" viewBox="68 614 600 168"/>
+<view id="s3b" viewBox="668 614 600 168"/>
+<view id="plan-4" viewBox="0 828 1290 258"/>
+<view id="s4a" viewBox="68 890 600 168"/>
+<view id="s4b" viewBox="668 890 600 168"/>
+<view id="plan-5" viewBox="0 1104 1290 258"/>
+<view id="s5a" viewBox="68 1166 600 168"/>
+<view id="s5b" viewBox="668 1166 600 168"/>
+<view id="plan-6" viewBox="0 1380 1290 258"/>
+<view id="s6a" viewBox="68 1442 600 168"/>
+<view id="s6b" viewBox="668 1442 600 168"/>
+<view id="plan-7" viewBox="0 1656 1290 258"/>
+<view id="s7a" viewBox="68 1718 600 168"/>
+<view id="s7b" viewBox="668 1718 600 168"/>
+<view id="plan-8" viewBox="0 1932 1290 258"/>
+<view id="s8a" viewBox="68 1994 600 168"/>
+<view id="s8b" viewBox="668 1994 600 168"/>
+<view id="plan-9" viewBox="0 2208 1290 258"/>
+<view id="s9a" viewBox="68 2270 600 168"/>
+<view id="s9b" viewBox="668 2270 600 168"/>
+<view id="plan-10" viewBox="0 2484 1290 258"/>
+<view id="s10a" viewBox="68 2546 600 168"/>
+<view id="s10b" viewBox="668 2546 600 168"/>
+<g id="scheme-1"><text x="15" y="35" class="title">1　正向读取的平衡合并</text><text x="1272" y="35" text-anchor="end">17 分 56 秒</text>
+<g id="s1-t1"><text x="56" y="82" text-anchor="end">T1</text><rect class="lane" x="68" y="62.45" width="1076" height="27.1"/>
+<rect data-op="W" x="68.256" y="62.6" width="2.579" height="26.8" class="write"/>
+<rect data-op="W" x="75.088" y="62.6" width="2.24" height="26.8" class="write"/>
+<rect data-op="W" x="81.735" y="62.6" width="2.424" height="26.8" class="write"/>
+<rect data-op="W" x="88.827" y="62.6" width="2.241" height="26.8" class="write"/>
+<rect data-op="W" x="95.704" y="62.6" width="2.567" height="26.8" class="write"/>
+<rect data-op="W" x="102.624" y="62.6" width="2.419" height="26.8" class="write"/>
+<rect data-op="W" x="109.649" y="62.6" width="2.494" height="26.8" class="write"/>
+<rect data-op="W" x="116.849" y="62.6" width="2.388" height="26.8" class="write"/>
+<rect data-op="W" x="123.851" y="62.6" width="2.506" height="26.8" class="write"/>
+<rect data-op="W" x="131.087" y="62.6" width="2.551" height="26.8" class="write"/>
+<rect data-op="W" x="138.369" y="62.6" width="2.357" height="26.8" class="write"/>
+<rect data-op="W" x="145.448" y="62.6" width="2.388" height="26.8" class="write"/>
+<rect data-op="W" x="152.497" y="62.6" width="2.42" height="26.8" class="write"/>
+<rect data-op="W" x="159.864" y="62.6" width="2.24" height="26.8" class="write"/>
+<rect data-op="W" x="166.897" y="62.6" width="2.299" height="26.8" class="write"/>
+<rect data-op="W" x="174.179" y="62.6" width="2.268" height="26.8" class="write"/>
+<rect data-op="W" x="181.173" y="62.6" width="2.136" height="26.8" class="write"/>
+<rect data-op="W" x="188.401" y="62.6" width="2.349" height="26.8" class="write"/>
+<rect data-op="W" x="195.659" y="62.6" width="2.334" height="26.8" class="write"/>
+<rect data-op="W" x="202.824" y="62.6" width="2.276" height="26.8" class="write"/>
+<rect data-op="W" x="210.005" y="62.6" width="2.299" height="26.8" class="write"/>
+<rect data-op="W" x="217.116" y="62.6" width="2.377" height="26.8" class="write"/>
+<rect data-op="W" x="224.235" y="62.6" width="2.454" height="26.8" class="write"/>
+<rect data-op="W" x="231.338" y="62.6" width="2.221" height="26.8" class="write"/>
+<rect data-op="W" x="238.588" y="62.6" width="2.202" height="26.8" class="write"/>
+<rect data-op="W" x="245.707" y="62.6" width="2.225" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.624" d="M254.074 76H274.132"/>
+<rect data-op="F" x="274.632" y="62.6" width="178.5" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.91" d="M456.712 76H474.112"/>
+<rect data-op="W" x="474.612" y="62.6" width="23.644" height="26.8" class="write"/>
+<rect data-op="W" x="498.79" y="62.6" width="19.913" height="26.8" class="write"/>
+<rect data-op="W" x="519.153" y="62.6" width="21.527" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.013" d="M544.312 76H561.971"/>
+<rect data-op="F" x="679.718" y="62.6" width="182.851" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.857" d="M865.623 76H886.496"/>
+<rect data-op="W" x="886.996" y="62.6" width="183.937" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.392" d="M1074.255 76H1143.5"/>
+</g>
+<g id="s1-t2"><text x="56" y="110" text-anchor="end">T2</text><rect class="lane" x="68" y="90.45" width="1076" height="27.1"/>
+<rect data-op="W" x="70.836" y="90.6" width="1.984" height="26.8" class="write"/>
+<rect data-op="W" x="77.328" y="90.6" width="1.952" height="26.8" class="write"/>
+<rect data-op="W" x="84.159" y="90.6" width="2.474" height="26.8" class="write"/>
+<rect data-op="W" x="91.067" y="90.6" width="2.295" height="26.8" class="write"/>
+<rect data-op="W" x="98.271" y="90.6" width="2.089" height="26.8" class="write"/>
+<rect data-op="W" x="105.043" y="90.6" width="2.225" height="26.8" class="write"/>
+<rect data-op="W" x="112.143" y="90.6" width="2.28" height="26.8" class="write"/>
+<rect data-op="W" x="119.238" y="90.6" width="2.097" height="26.8" class="write"/>
+<rect data-op="W" x="126.357" y="90.6" width="2.221" height="26.8" class="write"/>
+<rect data-op="W" x="133.638" y="90.6" width="2.291" height="26.8" class="write"/>
+<rect data-op="W" x="140.726" y="90.6" width="2.155" height="26.8" class="write"/>
+<rect data-op="W" x="147.837" y="90.6" width="2.062" height="26.8" class="write"/>
+<rect data-op="W" x="154.916" y="90.6" width="2.015" height="26.8" class="write"/>
+<rect data-op="W" x="162.105" y="90.6" width="2.07" height="26.8" class="write"/>
+<rect data-op="W" x="169.196" y="90.6" width="2.012" height="26.8" class="write"/>
+<rect data-op="W" x="176.447" y="90.6" width="1.996" height="26.8" class="write"/>
+<rect data-op="W" x="183.309" y="90.6" width="2.004" height="26.8" class="write"/>
+<rect data-op="W" x="190.75" y="90.6" width="2.124" height="26.8" class="write"/>
+<rect data-op="W" x="197.993" y="90.6" width="1.988" height="26.8" class="write"/>
+<rect data-op="W" x="205.1" y="90.6" width="2.066" height="26.8" class="write"/>
+<rect data-op="W" x="212.304" y="90.6" width="1.957" height="26.8" class="write"/>
+<rect data-op="W" x="219.493" y="90.6" width="2.081" height="26.8" class="write"/>
+<rect data-op="W" x="226.689" y="90.6" width="2.101" height="26.8" class="write"/>
+<rect data-op="W" x="233.559" y="90.6" width="1.894" height="26.8" class="write"/>
+<rect data-op="W" x="240.79" y="90.6" width="2.019" height="26.8" class="write"/>
+<rect data-op="W" x="247.932" y="90.6" width="1.921" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.624" d="M254.074 104H274.132"/>
+<rect data-op="F" x="274.632" y="90.6" width="178.5" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.91" d="M456.712 104H474.112"/>
+<rect data-op="W" x="540.68" y="90.6" width="19.944" height="26.8" class="write"/>
+<rect data-op="W" x="561.089" y="90.6" width="21.543" height="26.8" class="write"/>
+<rect data-op="W" x="583.245" y="90.6" width="20.324" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.546" d="M606.467 104H626.255"/>
+<rect data-op="F" x="679.718" y="90.6" width="182.851" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.954" d="M865.671 104H886.885"/>
+</g>
+<g id="s1-t3"><text x="56" y="138" text-anchor="end">T3</text><rect class="lane" x="68" y="118.45" width="1076" height="27.1"/>
+<rect data-op="W" x="72.82" y="118.6" width="2.268" height="26.8" class="write"/>
+<rect data-op="W" x="79.281" y="118.6" width="2.455" height="26.8" class="write"/>
+<rect data-op="W" x="86.633" y="118.6" width="2.194" height="26.8" class="write"/>
+<rect data-op="W" x="93.362" y="118.6" width="2.302" height="26.8" class="write"/>
+<rect data-op="W" x="100.36" y="118.6" width="2.264" height="26.8" class="write"/>
+<rect data-op="W" x="107.269" y="118.6" width="2.38" height="26.8" class="write"/>
+<rect data-op="W" x="114.423" y="118.6" width="2.427" height="26.8" class="write"/>
+<rect data-op="W" x="121.335" y="118.6" width="2.369" height="26.8" class="write"/>
+<rect data-op="W" x="128.577" y="118.6" width="2.33" height="26.8" class="write"/>
+<rect data-op="W" x="135.929" y="118.6" width="2.44" height="26.8" class="write"/>
+<rect data-op="W" x="142.881" y="118.6" width="2.482" height="26.8" class="write"/>
+<rect data-op="W" x="149.898" y="118.6" width="2.459" height="26.8" class="write"/>
+<rect data-op="W" x="156.931" y="118.6" width="2.334" height="26.8" class="write"/>
+<rect data-op="W" x="164.175" y="118.6" width="2.171" height="26.8" class="write"/>
+<rect data-op="W" x="171.207" y="118.6" width="2.194" height="26.8" class="write"/>
+<rect data-op="W" x="178.442" y="118.6" width="2.155" height="26.8" class="write"/>
+<rect data-op="W" x="185.312" y="118.6" width="2.163" height="26.8" class="write"/>
+<rect data-op="W" x="192.874" y="118.6" width="2.209" height="26.8" class="write"/>
+<rect data-op="W" x="199.981" y="118.6" width="2.236" height="26.8" class="write"/>
+<rect data-op="W" x="207.166" y="118.6" width="2.288" height="26.8" class="write"/>
+<rect data-op="W" x="214.261" y="118.6" width="2.49" height="26.8" class="write"/>
+<rect data-op="W" x="221.574" y="118.6" width="2.38" height="26.8" class="write"/>
+<rect data-op="W" x="228.79" y="118.6" width="2.26" height="26.8" class="write"/>
+<rect data-op="W" x="235.453" y="118.6" width="2.287" height="26.8" class="write"/>
+<rect data-op="W" x="242.809" y="118.6" width="2.361" height="26.8" class="write"/>
+<rect data-op="W" x="249.854" y="118.6" width="1.284" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.624" d="M254.074 132H274.132"/>
+<rect data-op="F" x="274.632" y="118.6" width="174.622" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.169" d="M452.963 132H471.01"/>
+<rect data-op="W" x="603.569" y="118.6" width="20.596" height="26.8" class="write"/>
+<rect data-op="W" x="624.693" y="118.6" width="17.773" height="26.8" class="write"/>
+<rect data-op="W" x="643.071" y="118.6" width="14.857" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.013" d="M661.56 132H679.218"/>
+<rect data-op="F" x="679.718" y="118.6" width="182.851" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.566" d="M865.477 132H885.334"/>
+</g>
+<g id="s1-t4"><text x="56" y="166" text-anchor="end">T4</text><rect class="lane" x="68" y="146.45" width="1076" height="27.1"/>
+<rect data-op="W" x="274.632" y="146.6" width="6.31" height="26.8" class="write"/>
+<rect data-op="W" x="281.51" y="146.6" width="6.55" height="26.8" class="write"/>
+<rect data-op="W" x="288.683" y="146.6" width="6.395" height="26.8" class="write"/>
+<rect data-op="W" x="295.606" y="146.6" width="6.675" height="26.8" class="write"/>
+<rect data-op="W" x="302.905" y="146.6" width="5.912" height="26.8" class="write"/>
+<rect data-op="W" x="309.509" y="146.6" width="6.333" height="26.8" class="write"/>
+<rect data-op="W" x="316.449" y="146.6" width="6.64" height="26.8" class="write"/>
+<rect data-op="W" x="323.728" y="146.6" width="6.416" height="26.8" class="write"/>
+<rect data-op="W" x="330.737" y="146.6" width="6.704" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.913" d="M340.522 160H361.594"/>
+<rect data-op="F" x="474.612" y="146.6" width="183.316" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.677" d="M661.392 160H678.21"/>
+<rect data-op="W" x="679.718" y="146.6" width="65.371" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.663" d="M748.046 160H768.241"/>
+<rect data-op="F" x="886.996" y="146.6" width="183.394" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.598" d="M1073.314 160H1093.282"/>
+</g>
+<g id="s1-t5"><text x="56" y="194" text-anchor="end">T5</text><rect class="lane" x="68" y="174.45" width="1076" height="27.1"/>
+<rect data-op="W" x="337.44" y="174.6" width="6.512" height="26.8" class="write"/>
+<rect data-op="W" x="344.512" y="174.6" width="6.816" height="26.8" class="write"/>
+<rect data-op="W" x="351.872" y="174.6" width="6.104" height="26.8" class="write"/>
+<rect data-op="W" x="358.55" y="174.6" width="6.537" height="26.8" class="write"/>
+<rect data-op="W" x="365.707" y="174.6" width="6.366" height="26.8" class="write"/>
+<rect data-op="W" x="372.616" y="174.6" width="6.444" height="26.8" class="write"/>
+<rect data-op="W" x="379.603" y="174.6" width="6.157" height="26.8" class="write"/>
+<rect data-op="W" x="386.466" y="174.6" width="6.537" height="26.8" class="write"/>
+<rect data-op="W" x="393.623" y="174.6" width="6.7" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.779" d="M403.337 188H423.939"/>
+<rect data-op="F" x="474.612" y="174.6" width="183.316" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.677" d="M661.392 188H678.21"/>
+<rect data-op="W" x="745.089" y="174.6" width="60.175" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.22" d="M808.999 188H827.174"/>
+<rect data-op="F" x="886.996" y="174.6" width="183.394" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.598" d="M1073.314 188H1093.282"/>
+</g>
+<g id="s1-t6"><text x="56" y="222" text-anchor="end">T6</text><rect class="lane" x="68" y="202.45" width="1076" height="27.1"/>
+<rect data-op="F" x="68" y="202.6" width="180.569" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.462" d="M251.925 216H321.9"/>
+<g data-op="C" class="change"><circle cx="326.15" cy="216" r="2.8"/><circle cx="333.65" cy="216" r="2.8"/><circle cx="341.15" cy="216" r="2.8"/><circle cx="348.65" cy="216" r="2.8"/></g>
+<rect data-op="W" x="400.323" y="202.6" width="6.716" height="26.8" class="write"/>
+<rect data-op="W" x="407.488" y="202.6" width="6.584" height="26.8" class="write"/>
+<rect data-op="W" x="414.521" y="202.6" width="6.506" height="26.8" class="write"/>
+<rect data-op="W" x="421.485" y="202.6" width="6.73" height="26.8" class="write"/>
+<rect data-op="W" x="428.681" y="202.6" width="6.631" height="26.8" class="write"/>
+<rect data-op="W" x="435.9" y="202.6" width="6.39" height="26.8" class="write"/>
+<rect data-op="W" x="442.764" y="202.6" width="5.815" height="26.8" class="write"/>
+<rect data-op="W" x="449.107" y="202.6" width="5.033" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.574" d="M457.552 216H474.112"/>
+<rect data-op="F" x="474.612" y="202.6" width="167.807" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.962" d="M646.025 216H663.555"/>
+<rect data-op="W" x="805.264" y="202.6" width="57.305" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.857" d="M865.623 216H886.496"/>
+<rect data-op="F" x="886.996" y="202.6" width="183.394" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.027" d="M1074.029 216H1091.722"/>
+</g>
+<text x="68" y="253" class="axis" text-anchor="middle">0</text>
+<path d="M68 62v168" class="grid"/>
+<path d="M128 62v168" class="grid"/>
+<text x="188" y="253" class="axis" text-anchor="middle">2</text>
+<path d="M188 62v168" class="grid"/>
+<path d="M248 62v168" class="grid"/>
+<text x="308" y="253" class="axis" text-anchor="middle">4</text>
+<path d="M308 62v168" class="grid"/>
+<path d="M368 62v168" class="grid"/>
+<text x="428" y="253" class="axis" text-anchor="middle">6</text>
+<path d="M428 62v168" class="grid"/>
+<path d="M488 62v168" class="grid"/>
+<text x="548" y="253" class="axis" text-anchor="middle">8</text>
+<path d="M548 62v168" class="grid"/>
+<path d="M608 62v168" class="grid"/>
+<text x="668" y="253" class="axis" text-anchor="middle">10</text>
+<path d="M668 62v168" class="grid"/>
+<path d="M728 62v168" class="grid"/>
+<text x="788" y="253" class="axis" text-anchor="middle">12</text>
+<path d="M788 62v168" class="grid"/>
+<path d="M848 62v168" class="grid"/>
+<text x="908" y="253" class="axis" text-anchor="middle">14</text>
+<path d="M908 62v168" class="grid"/>
+<path d="M968 62v168" class="grid"/>
+<text x="1028" y="253" class="axis" text-anchor="middle">16</text>
+<path d="M1028 62v168" class="grid"/>
+<path d="M1088 62v168" class="grid"/>
+<text x="1148" y="253" class="axis" text-anchor="middle">18</text>
+<path d="M1148 62v168" class="grid"/>
+<path d="M1208 62v168" class="grid"/>
+<text x="1268" y="253" class="axis" text-anchor="middle">20</text>
+<path d="M1268 62v168" class="grid"/>
+<path d="M1144 62v168" class="end"/></g>
+<g id="scheme-2"><text x="15" y="311" class="title">2　正向读取的多阶段合并</text><text x="1272" y="311" text-anchor="end">18 分 23 秒</text>
+<g id="s2-t1"><text x="56" y="358" text-anchor="end">T1</text><rect class="lane" x="68" y="338.45" width="1103" height="27.1"/>
+<rect data-op="W" x="68.809" y="338.6" width="2.628" height="26.8" class="write"/>
+<rect data-op="W" x="81.561" y="338.6" width="2.647" height="26.8" class="write"/>
+<rect data-op="W" x="92.642" y="338.6" width="2.187" height="26.8" class="write"/>
+<rect data-op="W" x="100.376" y="338.6" width="2.845" height="26.8" class="write"/>
+<rect data-op="W" x="113.626" y="338.6" width="2.685" height="26.8" class="write"/>
+<rect data-op="W" x="119.035" y="338.6" width="2.768" height="26.8" class="write"/>
+<rect data-op="W" x="129.782" y="338.6" width="2.444" height="26.8" class="write"/>
+<rect data-op="W" x="142.436" y="338.6" width="2.491" height="26.8" class="write"/>
+<rect data-op="W" x="155.304" y="338.6" width="3.051" height="26.8" class="write"/>
+<rect data-op="W" x="158.558" y="338.6" width="2.316" height="26.8" class="write"/>
+<rect data-op="W" x="166.179" y="338.6" width="2.639" height="26.8" class="write"/>
+<rect data-op="W" x="176.957" y="338.6" width="2.729" height="26.8" class="write"/>
+<rect data-op="W" x="187.038" y="338.6" width="2.592" height="26.8" class="write"/>
+<rect data-op="W" x="200.692" y="338.6" width="2.662" height="26.8" class="write"/>
+<rect data-op="W" x="213.587" y="338.6" width="2.69" height="26.8" class="write"/>
+<rect data-op="W" x="226.93" y="338.6" width="2.88" height="26.8" class="write"/>
+<rect data-op="W" x="239.985" y="338.6" width="2.771" height="26.8" class="write"/>
+<rect data-op="W" x="245.605" y="338.6" width="2.686" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.744" d="M254.012 352H268.498"/>
+<rect data-op="F" x="367.48" y="338.6" width="40.032" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="416.063" y="338.6" width="87.293" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="538.104" y="338.6" width="83.951" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="653.924" y="338.6" width="83.873" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="784.049" y="338.6" width="84.029" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.357" d="M871.382 352H887.4"/>
+<rect data-op="W" x="912.774" y="338.6" width="185.159" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.392" d="M1101.255 352H1170.5"/>
+</g>
+<g id="s2-t2"><text x="56" y="386" text-anchor="end">T2</text><rect class="lane" x="68" y="366.45" width="1103" height="27.1"/>
+<rect data-op="W" x="71.437" y="366.6" width="2.693" height="26.8" class="write"/>
+<rect data-op="W" x="84.208" y="366.6" width="2.919" height="26.8" class="write"/>
+<rect data-op="W" x="94.829" y="366.6" width="2.596" height="26.8" class="write"/>
+<rect data-op="W" x="103.221" y="366.6" width="2.39" height="26.8" class="write"/>
+<rect data-op="W" x="116.311" y="366.6" width="2.724" height="26.8" class="write"/>
+<rect data-op="W" x="121.803" y="366.6" width="2.686" height="26.8" class="write"/>
+<rect data-op="W" x="132.226" y="366.6" width="2.39" height="26.8" class="write"/>
+<rect data-op="W" x="144.927" y="366.6" width="2.553" height="26.8" class="write"/>
+<rect data-op="W" x="160.874" y="366.6" width="2.65" height="26.8" class="write"/>
+<rect data-op="W" x="168.818" y="366.6" width="2.759" height="26.8" class="write"/>
+<rect data-op="W" x="179.686" y="366.6" width="2.487" height="26.8" class="write"/>
+<rect data-op="W" x="189.63" y="366.6" width="2.573" height="26.8" class="write"/>
+<rect data-op="W" x="203.354" y="366.6" width="2.46" height="26.8" class="write"/>
+<rect data-op="W" x="216.277" y="366.6" width="2.549" height="26.8" class="write"/>
+<rect data-op="W" x="229.811" y="366.6" width="2.704" height="26.8" class="write"/>
+<rect data-op="W" x="242.756" y="366.6" width="2.849" height="26.8" class="write"/>
+<rect data-op="W" x="248.291" y="366.6" width="2.078" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.225" d="M253.753 380H266.941"/>
+<rect data-op="F" x="367.48" y="366.6" width="40.032" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="416.063" y="366.6" width="87.293" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="538.104" y="366.6" width="83.951" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="653.924" y="366.6" width="83.873" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.839" d="M740.842 380H755.565"/>
+<rect data-op="W" x="784.049" y="366.6" width="93.046" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.886" d="M880.663 380H912.274"/>
+<rect data-op="F" x="912.774" y="366.6" width="185.159" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.878" d="M1101.497 380H1133.072"/>
+</g>
+<g id="s2-t3"><text x="56" y="414" text-anchor="end">T3</text><rect class="lane" x="68" y="394.45" width="1103" height="27.1"/>
+<rect data-op="W" x="74.13" y="394.6" width="2.429" height="26.8" class="write"/>
+<rect data-op="W" x="87.127" y="394.6" width="2.662" height="26.8" class="write"/>
+<rect data-op="W" x="97.426" y="394.6" width="2.841" height="26.8" class="write"/>
+<rect data-op="W" x="105.611" y="394.6" width="2.619" height="26.8" class="write"/>
+<rect data-op="W" x="124.489" y="394.6" width="2.69" height="26.8" class="write"/>
+<rect data-op="W" x="134.617" y="394.6" width="2.616" height="26.8" class="write"/>
+<rect data-op="W" x="147.48" y="394.6" width="2.398" height="26.8" class="write"/>
+<rect data-op="W" x="163.524" y="394.6" width="2.655" height="26.8" class="write"/>
+<rect data-op="W" x="171.577" y="394.6" width="2.775" height="26.8" class="write"/>
+<rect data-op="W" x="182.172" y="394.6" width="2.581" height="26.8" class="write"/>
+<rect data-op="W" x="192.203" y="394.6" width="2.837" height="26.8" class="write"/>
+<rect data-op="W" x="205.814" y="394.6" width="2.425" height="26.8" class="write"/>
+<rect data-op="W" x="218.826" y="394.6" width="2.569" height="26.8" class="write"/>
+<rect data-op="W" x="232.515" y="394.6" width="2.406" height="26.8" class="write"/>
+<rect data-op="W" x="250.369" y="394.6" width="0.646" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.912" d="M254.596 408H264.839"/>
+<rect data-op="F" x="367.48" y="394.6" width="40.032" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="416.063" y="394.6" width="87.293" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="538.104" y="394.6" width="83.951" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.523" d="M625.941 408H637.101"/>
+<rect data-op="W" x="653.924" y="394.6" width="45.467" height="26.8" class="write"/>
+<rect data-op="W" x="699.927" y="394.6" width="48.131" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.748" d="M751.058 408H783.549"/>
+<rect data-op="F" x="784.049" y="394.6" width="93.046" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="912.774" y="394.6" width="185.159" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.878" d="M1101.497 408H1133.072"/>
+</g>
+<g id="s2-t4"><text x="56" y="442" text-anchor="end">T4</text><rect class="lane" x="68" y="422.45" width="1103" height="27.1"/>
+<rect data-op="W" x="76.559" y="422.6" width="2.502" height="26.8" class="write"/>
+<rect data-op="W" x="89.789" y="422.6" width="2.854" height="26.8" class="write"/>
+<rect data-op="W" x="108.231" y="422.6" width="2.814" height="26.8" class="write"/>
+<rect data-op="W" x="127.179" y="422.6" width="2.604" height="26.8" class="write"/>
+<rect data-op="W" x="137.232" y="422.6" width="2.572" height="26.8" class="write"/>
+<rect data-op="W" x="149.878" y="422.6" width="2.58" height="26.8" class="write"/>
+<rect data-op="W" x="174.353" y="422.6" width="2.604" height="26.8" class="write"/>
+<rect data-op="W" x="184.753" y="422.6" width="2.285" height="26.8" class="write"/>
+<rect data-op="W" x="195.04" y="422.6" width="2.721" height="26.8" class="write"/>
+<rect data-op="W" x="208.239" y="422.6" width="2.577" height="26.8" class="write"/>
+<rect data-op="W" x="221.395" y="422.6" width="2.401" height="26.8" class="write"/>
+<rect data-op="W" x="234.921" y="422.6" width="2.413" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.978" d="M254.129 436H262.971"/>
+<rect data-op="F" x="362.427" y="422.6" width="45.085" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="416.063" y="422.6" width="87.293" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.435" d="M506.699 436H516.227"/>
+<rect data-op="W" x="538.104" y="422.6" width="21.104" height="26.8" class="write"/>
+<rect data-op="W" x="559.892" y="422.6" width="21.337" height="26.8" class="write"/>
+<rect data-op="W" x="581.835" y="422.6" width="21.128" height="26.8" class="write"/>
+<rect data-op="W" x="603.515" y="422.6" width="18.54" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.124" d="M625.242 436H653.424"/>
+<rect data-op="F" x="653.924" y="422.6" width="94.134" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="784.049" y="422.6" width="93.046" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="912.774" y="422.6" width="185.159" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.255" d="M1101.186 436H1129.96"/>
+</g>
+<g id="s2-t5"><text x="56" y="470" text-anchor="end">T5</text><rect class="lane" x="68" y="450.45" width="1103" height="27.1"/>
+<rect data-op="W" x="79.062" y="450.6" width="2.499" height="26.8" class="write"/>
+<rect data-op="W" x="111.045" y="450.6" width="2.581" height="26.8" class="write"/>
+<rect data-op="W" x="139.805" y="450.6" width="2.632" height="26.8" class="write"/>
+<rect data-op="W" x="152.459" y="450.6" width="2.845" height="26.8" class="write"/>
+<rect data-op="W" x="197.761" y="450.6" width="2.931" height="26.8" class="write"/>
+<rect data-op="W" x="210.816" y="450.6" width="2.771" height="26.8" class="write"/>
+<rect data-op="W" x="223.796" y="450.6" width="2.97" height="26.8" class="write"/>
+<rect data-op="W" x="237.334" y="450.6" width="2.651" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 4.187" d="M253.234 464H259.39"/>
+<rect data-op="F" x="352.4" y="450.6" width="55.112" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 4.025" d="M409.65 464H415.563"/>
+<rect data-op="W" x="416.063" y="450.6" width="9.98" height="26.8" class="write"/>
+<rect data-op="W" x="426.588" y="450.6" width="10.704" height="26.8" class="write"/>
+<rect data-op="W" x="437.86" y="450.6" width="11.232" height="26.8" class="write"/>
+<rect data-op="W" x="449.62" y="450.6" width="9.942" height="26.8" class="write"/>
+<rect data-op="W" x="459.981" y="450.6" width="10.074" height="26.8" class="write"/>
+<rect data-op="W" x="470.678" y="450.6" width="10.664" height="26.8" class="write"/>
+<rect data-op="W" x="481.911" y="450.6" width="10.377" height="26.8" class="write"/>
+<rect data-op="W" x="492.894" y="450.6" width="10.463" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.699" d="M506.831 464H537.604"/>
+<rect data-op="F" x="538.104" y="450.6" width="83.951" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="653.924" y="450.6" width="94.134" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="784.049" y="450.6" width="93.046" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="912.774" y="450.6" width="185.159" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.566" d="M1101.342 464H1131.516"/>
+</g>
+<g id="s2-t6"><text x="56" y="498" text-anchor="end">T6</text><rect class="lane" x="68" y="478.45" width="1103" height="27.1"/>
+<rect data-op="F" x="68" y="478.6" width="181.459" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.381" d="M252.774 492H321.9"/>
+<g data-op="C" class="change"><circle cx="326.15" cy="492" r="2.8"/><circle cx="333.65" cy="492" r="2.8"/><circle cx="341.15" cy="492" r="2.8"/><circle cx="348.65" cy="492" r="2.8"/></g>
+<rect data-op="W" x="352.4" y="478.6" width="1.835" height="26.8" class="write"/>
+<rect data-op="W" x="354.856" y="478.6" width="1.99" height="26.8" class="write"/>
+<rect data-op="W" x="357.39" y="478.6" width="2.137" height="26.8" class="write"/>
+<rect data-op="W" x="360.111" y="478.6" width="2.068" height="26.8" class="write"/>
+<rect data-op="W" x="362.739" y="478.6" width="4.702" height="26.8" class="write"/>
+<rect data-op="W" x="368.063" y="478.6" width="12.034" height="26.8" class="write"/>
+<rect data-op="W" x="380.718" y="478.6" width="13.712" height="26.8" class="write"/>
+<rect data-op="W" x="395.036" y="478.6" width="12.476" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.083" d="M411.179 492H429.01"/>
+<rect data-op="F" x="538.104" y="478.6" width="83.951" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="653.924" y="478.6" width="94.134" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="784.049" y="478.6" width="93.046" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="912.774" y="478.6" width="185.159" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.039" d="M1101.578 492H1119.299"/>
+</g>
+<text x="68" y="529" class="axis" text-anchor="middle">0</text>
+<path d="M68 338v168" class="grid"/>
+<path d="M128 338v168" class="grid"/>
+<text x="188" y="529" class="axis" text-anchor="middle">2</text>
+<path d="M188 338v168" class="grid"/>
+<path d="M248 338v168" class="grid"/>
+<text x="308" y="529" class="axis" text-anchor="middle">4</text>
+<path d="M308 338v168" class="grid"/>
+<path d="M368 338v168" class="grid"/>
+<text x="428" y="529" class="axis" text-anchor="middle">6</text>
+<path d="M428 338v168" class="grid"/>
+<path d="M488 338v168" class="grid"/>
+<text x="548" y="529" class="axis" text-anchor="middle">8</text>
+<path d="M548 338v168" class="grid"/>
+<path d="M608 338v168" class="grid"/>
+<text x="668" y="529" class="axis" text-anchor="middle">10</text>
+<path d="M668 338v168" class="grid"/>
+<path d="M728 338v168" class="grid"/>
+<text x="788" y="529" class="axis" text-anchor="middle">12</text>
+<path d="M788 338v168" class="grid"/>
+<path d="M848 338v168" class="grid"/>
+<text x="908" y="529" class="axis" text-anchor="middle">14</text>
+<path d="M908 338v168" class="grid"/>
+<path d="M968 338v168" class="grid"/>
+<text x="1028" y="529" class="axis" text-anchor="middle">16</text>
+<path d="M1028 338v168" class="grid"/>
+<path d="M1088 338v168" class="grid"/>
+<text x="1148" y="529" class="axis" text-anchor="middle">18</text>
+<path d="M1148 338v168" class="grid"/>
+<path d="M1208 338v168" class="grid"/>
+<text x="1268" y="529" class="axis" text-anchor="middle">20</text>
+<path d="M1268 338v168" class="grid"/>
+<path d="M1171 338v168" class="end"/></g>
+<g id="scheme-3"><text x="15" y="587" class="title">3　正向读取的级联合并</text><text x="1272" y="587" text-anchor="end">18 分 47 秒</text>
+<g id="s3-t1"><text x="56" y="634" text-anchor="end">T1</text><rect class="lane" x="68" y="614.45" width="1127" height="27.1"/>
+<rect data-op="W" x="68.784" y="614.6" width="2.579" height="26.8" class="write"/>
+<rect data-op="W" x="81.637" y="614.6" width="2.664" height="26.8" class="write"/>
+<rect data-op="W" x="87.234" y="614.6" width="2.742" height="26.8" class="write"/>
+<rect data-op="W" x="95.351" y="614.6" width="2.804" height="26.8" class="write"/>
+<rect data-op="W" x="106.187" y="614.6" width="2.52" height="26.8" class="write"/>
+<rect data-op="W" x="214.643" y="614.6" width="2.237" height="26.8" class="write"/>
+<rect data-op="W" x="217.408" y="614.6" width="2.191" height="26.8" class="write"/>
+<rect data-op="W" x="220.22" y="614.6" width="2.098" height="26.8" class="write"/>
+<rect data-op="W" x="222.846" y="614.6" width="2.625" height="26.8" class="write"/>
+<rect data-op="W" x="225.907" y="614.6" width="2.168" height="26.8" class="write"/>
+<rect data-op="W" x="228.68" y="614.6" width="2.183" height="26.8" class="write"/>
+<rect data-op="W" x="231.391" y="614.6" width="2.626" height="26.8" class="write"/>
+<rect data-op="W" x="234.451" y="614.6" width="2.145" height="26.8" class="write"/>
+<rect data-op="W" x="237.217" y="614.6" width="2.19" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.741" d="M255.129 628H265.116"/>
+<rect data-op="F" x="360.938" y="614.6" width="62.484" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="453.617" y="614.6" width="72.964" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.124" d="M530.268 628H540.829"/>
+<rect data-op="W" x="541.329" y="614.6" width="13.591" height="26.8" class="write"/>
+<rect data-op="W" x="555.417" y="614.6" width="15.687" height="26.8" class="write"/>
+<rect data-op="W" x="571.616" y="614.6" width="14.08" height="26.8" class="write"/>
+<rect data-op="W" x="586.28" y="614.6" width="13.343" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.098" d="M603.297 628H621.167"/>
+<rect data-op="F" x="710.931" y="614.6" width="48.668" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="775.822" y="614.6" width="47.427" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="827.207" y="614.6" width="42.07" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="885.5" y="614.6" width="29.185" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.572" d="M917.596 628H937.472"/>
+<rect data-op="W" x="937.972" y="614.6" width="183.962" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.392" d="M1125.255 628H1194.5"/>
+</g>
+<g id="s3-t2"><text x="56" y="662" text-anchor="end">T2</text><rect class="lane" x="68" y="642.45" width="1127" height="27.1"/>
+<rect data-op="W" x="71.363" y="642.6" width="2.668" height="26.8" class="write"/>
+<rect data-op="W" x="84.301" y="642.6" width="2.933" height="26.8" class="write"/>
+<rect data-op="W" x="92.64" y="642.6" width="2.711" height="26.8" class="write"/>
+<rect data-op="W" x="103.546" y="642.6" width="2.641" height="26.8" class="write"/>
+<rect data-op="W" x="161.499" y="642.6" width="2.179" height="26.8" class="write"/>
+<rect data-op="W" x="164.33" y="642.6" width="2.098" height="26.8" class="write"/>
+<rect data-op="W" x="166.878" y="642.6" width="2.244" height="26.8" class="write"/>
+<rect data-op="W" x="169.698" y="642.6" width="2.191" height="26.8" class="write"/>
+<rect data-op="W" x="172.292" y="642.6" width="2.583" height="26.8" class="write"/>
+<rect data-op="W" x="239.407" y="642.6" width="1.973" height="26.8" class="write"/>
+<rect data-op="W" x="241.94" y="642.6" width="2.221" height="26.8" class="write"/>
+<rect data-op="W" x="244.503" y="642.6" width="1.904" height="26.8" class="write"/>
+<rect data-op="W" x="246.919" y="642.6" width="1.856" height="26.8" class="write"/>
+<rect data-op="W" x="249.211" y="642.6" width="1.119" height="26.8" class="write"/>
+<rect data-op="W" x="250.764" y="642.6" width="0.87" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.703" d="M255.11 656H265.039"/>
+<rect data-op="F" x="375.997" y="642.6" width="47.426" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="453.617" y="642.6" width="72.964" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="541.329" y="642.6" width="58.293" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.473" d="M603.484 656H614.569"/>
+<rect data-op="W" x="615.069" y="642.6" width="13.584" height="26.8" class="write"/>
+<rect data-op="W" x="629.173" y="642.6" width="13.039" height="26.8" class="write"/>
+<rect data-op="W" x="642.896" y="642.6" width="12.613" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.279" d="M659.274 656H670.068"/>
+<rect data-op="F" x="710.931" y="642.6" width="48.668" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="775.822" y="642.6" width="47.427" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="827.207" y="642.6" width="42.07" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.862" d="M873.333 656H885"/>
+<rect data-op="W" x="885.5" y="642.6" width="29.185" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.96" d="M917.79 656H926.605"/>
+<rect data-op="F" x="937.972" y="642.6" width="183.962" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 4.846" d="M1124.481 656H1131.625"/>
+</g>
+<g id="s3-t3"><text x="56" y="690" text-anchor="end">T3</text><rect class="lane" x="68" y="670.45" width="1127" height="27.1"/>
+<rect data-op="W" x="74.032" y="670.6" width="2.501" height="26.8" class="write"/>
+<rect data-op="W" x="89.976" y="670.6" width="2.664" height="26.8" class="write"/>
+<rect data-op="W" x="100.854" y="670.6" width="2.692" height="26.8" class="write"/>
+<rect data-op="W" x="130.004" y="670.6" width="2.237" height="26.8" class="write"/>
+<rect data-op="W" x="132.707" y="670.6" width="1.88" height="26.8" class="write"/>
+<rect data-op="W" x="135.021" y="670.6" width="2.245" height="26.8" class="write"/>
+<rect data-op="W" x="137.872" y="670.6" width="2.37" height="26.8" class="write"/>
+<rect data-op="W" x="174.875" y="670.6" width="2.443" height="26.8" class="write"/>
+<rect data-op="W" x="182.55" y="670.6" width="2.482" height="26.8" class="write"/>
+<rect data-op="W" x="185.56" y="670.6" width="2.121" height="26.8" class="write"/>
+<rect data-op="W" x="188.271" y="670.6" width="2.236" height="26.8" class="write"/>
+<rect data-op="W" x="190.958" y="670.6" width="2.444" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.654" d="M254.586 684H262.942"/>
+<rect data-op="F" x="352.4" y="670.6" width="71.022" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.697" d="M426.896 684H436.817"/>
+<rect data-op="W" x="453.617" y="670.6" width="13.289" height="26.8" class="write"/>
+<rect data-op="W" x="467.527" y="670.6" width="12.916" height="26.8" class="write"/>
+<rect data-op="W" x="480.971" y="670.6" width="13.832" height="26.8" class="write"/>
+<rect data-op="W" x="495.409" y="670.6" width="14.422" height="26.8" class="write"/>
+<rect data-op="W" x="510.466" y="670.6" width="16.115" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.697" d="M530.055 684H553.869"/>
+<rect data-op="F" x="710.931" y="670.6" width="48.668" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="775.822" y="670.6" width="47.427" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="827.207" y="670.6" width="42.07" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="885.5" y="670.6" width="29.185" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="937.972" y="670.6" width="183.962" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.904" d="M1125.51 684H1150.048"/>
+</g>
+<g id="s3-t4"><text x="56" y="718" text-anchor="end">T4</text><rect class="lane" x="68" y="698.45" width="1127" height="27.1"/>
+<rect data-op="W" x="76.533" y="698.6" width="2.622" height="26.8" class="write"/>
+<rect data-op="W" x="98.155" y="698.6" width="2.699" height="26.8" class="write"/>
+<rect data-op="W" x="113.392" y="698.6" width="2.808" height="26.8" class="write"/>
+<rect data-op="W" x="116.806" y="698.6" width="2.268" height="26.8" class="write"/>
+<rect data-op="W" x="119.463" y="698.6" width="2.785" height="26.8" class="write"/>
+<rect data-op="W" x="140.242" y="698.6" width="2.377" height="26.8" class="write"/>
+<rect data-op="W" x="145.338" y="698.6" width="2.454" height="26.8" class="write"/>
+<rect data-op="W" x="148.227" y="698.6" width="2.221" height="26.8" class="write"/>
+<rect data-op="W" x="151.148" y="698.6" width="2.326" height="26.8" class="write"/>
+<rect data-op="W" x="177.318" y="698.6" width="2.385" height="26.8" class="write"/>
+<rect data-op="W" x="193.402" y="698.6" width="2.936" height="26.8" class="write"/>
+<rect data-op="W" x="199.037" y="698.6" width="2.377" height="26.8" class="write"/>
+<rect data-op="W" x="201.803" y="698.6" width="2.26" height="26.8" class="write"/>
+<rect data-op="W" x="204.669" y="698.6" width="2.245" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.392" d="M255.265 712H264.728"/>
+<rect data-op="F" x="453.617" y="698.6" width="72.964" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="541.329" y="698.6" width="58.293" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="615.069" y="698.6" width="40.441" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="682.599" y="698.6" width="13.428" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.202" d="M699.753 712H710.431"/>
+<rect data-op="W" x="710.931" y="698.6" width="48.668" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.089" d="M762.769 712H778.116"/>
+<rect data-op="F" x="937.972" y="698.6" width="183.962" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.499" d="M1124.808 712H1138.681"/>
+</g>
+<g id="s3-t5"><text x="56" y="746" text-anchor="end">T5</text><rect class="lane" x="68" y="726.45" width="1127" height="27.1"/>
+<rect data-op="W" x="79.155" y="726.6" width="2.482" height="26.8" class="write"/>
+<rect data-op="W" x="108.708" y="726.6" width="1.798" height="26.8" class="write"/>
+<rect data-op="W" x="110.942" y="726.6" width="2.45" height="26.8" class="write"/>
+<rect data-op="W" x="122.248" y="726.6" width="2.195" height="26.8" class="write"/>
+<rect data-op="W" x="124.97" y="726.6" width="2.603" height="26.8" class="write"/>
+<rect data-op="W" x="128.054" y="726.6" width="1.949" height="26.8" class="write"/>
+<rect data-op="W" x="142.619" y="726.6" width="2.719" height="26.8" class="write"/>
+<rect data-op="W" x="153.475" y="726.6" width="2.334" height="26.8" class="write"/>
+<rect data-op="W" x="156.43" y="726.6" width="2.191" height="26.8" class="write"/>
+<rect data-op="W" x="159.149" y="726.6" width="2.35" height="26.8" class="write"/>
+<rect data-op="W" x="179.703" y="726.6" width="2.847" height="26.8" class="write"/>
+<rect data-op="W" x="196.338" y="726.6" width="2.699" height="26.8" class="write"/>
+<rect data-op="W" x="206.914" y="726.6" width="2.244" height="26.8" class="write"/>
+<rect data-op="W" x="209.594" y="726.6" width="2.625" height="26.8" class="write"/>
+<rect data-op="W" x="212.748" y="726.6" width="1.895" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.819" d="M255.557 740H265.66"/>
+<rect data-op="F" x="453.617" y="726.6" width="72.964" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="541.329" y="726.6" width="58.293" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="615.069" y="726.6" width="40.441" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="682.599" y="726.6" width="13.428" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="710.931" y="726.6" width="48.668" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.861" d="M763.655 740H775.322"/>
+<rect data-op="W" x="775.822" y="726.6" width="47.427" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.856" d="M826.302 740H841.067"/>
+<rect data-op="F" x="937.972" y="726.6" width="183.962" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.761" d="M1124.939 740H1139.465"/>
+</g>
+<g id="s3-t6"><text x="56" y="774" text-anchor="end">T6</text><rect class="lane" x="68" y="754.45" width="1127" height="27.1"/>
+<rect data-op="F" x="68" y="754.6" width="182.081" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.324" d="M253.368 768H321.9"/>
+<g data-op="C" class="change"><circle cx="326.15" cy="768" r="2.8"/><circle cx="333.65" cy="768" r="2.8"/><circle cx="341.15" cy="768" r="2.8"/><circle cx="348.65" cy="768" r="2.8"/></g>
+<rect data-op="W" x="352.4" y="754.6" width="2.872" height="26.8" class="write"/>
+<rect data-op="W" x="355.853" y="754.6" width="2.422" height="26.8" class="write"/>
+<rect data-op="W" x="358.881" y="754.6" width="2.593" height="26.8" class="write"/>
+<rect data-op="W" x="362.048" y="754.6" width="2.67" height="26.8" class="write"/>
+<rect data-op="W" x="365.324" y="754.6" width="5.286" height="26.8" class="write"/>
+<rect data-op="W" x="371.215" y="754.6" width="5.216" height="26.8" class="write"/>
+<rect data-op="W" x="376.975" y="754.6" width="6.83" height="26.8" class="write"/>
+<rect data-op="W" x="384.419" y="754.6" width="7.738" height="26.8" class="write"/>
+<rect data-op="W" x="392.685" y="754.6" width="8.026" height="26.8" class="write"/>
+<rect data-op="W" x="401.254" y="754.6" width="7.777" height="26.8" class="write"/>
+<rect data-op="W" x="409.559" y="754.6" width="7.623" height="26.8" class="write"/>
+<rect data-op="W" x="417.795" y="754.6" width="6.326" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.649" d="M427.071 768H453.117"/>
+<rect data-op="F" x="453.617" y="754.6" width="72.964" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="541.329" y="754.6" width="58.293" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="615.069" y="754.6" width="40.441" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.523" d="M658.896 768H682.099"/>
+<rect data-op="W" x="682.599" y="754.6" width="6.955" height="26.8" class="write"/>
+<rect data-op="W" x="690.252" y="754.6" width="5.775" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M696.027 768H699.909"/>
+<rect data-op="F" x="710.931" y="754.6" width="48.668" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="775.822" y="754.6" width="47.427" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M823.249 768H827.207"/>
+<rect data-op="W" x="827.207" y="754.6" width="42.07" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.365" d="M872.084 768H885.621"/>
+<rect data-op="F" x="937.972" y="754.6" width="183.962" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.761" d="M1124.939 768H1139.465"/>
+</g>
+<text x="68" y="805" class="axis" text-anchor="middle">0</text>
+<path d="M68 614v168" class="grid"/>
+<path d="M128 614v168" class="grid"/>
+<text x="188" y="805" class="axis" text-anchor="middle">2</text>
+<path d="M188 614v168" class="grid"/>
+<path d="M248 614v168" class="grid"/>
+<text x="308" y="805" class="axis" text-anchor="middle">4</text>
+<path d="M308 614v168" class="grid"/>
+<path d="M368 614v168" class="grid"/>
+<text x="428" y="805" class="axis" text-anchor="middle">6</text>
+<path d="M428 614v168" class="grid"/>
+<path d="M488 614v168" class="grid"/>
+<text x="548" y="805" class="axis" text-anchor="middle">8</text>
+<path d="M548 614v168" class="grid"/>
+<path d="M608 614v168" class="grid"/>
+<text x="668" y="805" class="axis" text-anchor="middle">10</text>
+<path d="M668 614v168" class="grid"/>
+<path d="M728 614v168" class="grid"/>
+<text x="788" y="805" class="axis" text-anchor="middle">12</text>
+<path d="M788 614v168" class="grid"/>
+<path d="M848 614v168" class="grid"/>
+<text x="908" y="805" class="axis" text-anchor="middle">14</text>
+<path d="M908 614v168" class="grid"/>
+<path d="M968 614v168" class="grid"/>
+<text x="1028" y="805" class="axis" text-anchor="middle">16</text>
+<path d="M1028 614v168" class="grid"/>
+<path d="M1088 614v168" class="grid"/>
+<text x="1148" y="805" class="axis" text-anchor="middle">18</text>
+<path d="M1148 614v168" class="grid"/>
+<path d="M1208 614v168" class="grid"/>
+<text x="1268" y="805" class="axis" text-anchor="middle">20</text>
+<path d="M1268 614v168" class="grid"/>
+<path d="M1195 614v168" class="end"/></g>
+<g id="scheme-4"><text x="15" y="863" class="title">4　磁带划分多阶段合并</text><text x="1272" y="863" text-anchor="end">16 分 06 秒</text>
+<g id="s4-t1"><text x="56" y="910" text-anchor="end">T1</text><rect class="lane" x="68" y="890.45" width="966" height="27.1"/>
+<rect data-op="W" x="68.822" y="890.6" width="2.722" height="26.8" class="write"/>
+<rect data-op="W" x="79.27" y="890.6" width="2.164" height="26.8" class="write"/>
+<rect data-op="W" x="85.994" y="890.6" width="2.342" height="26.8" class="write"/>
+<rect data-op="W" x="91.187" y="890.6" width="2.32" height="26.8" class="write"/>
+<rect data-op="W" x="106.61" y="890.6" width="2.163" height="26.8" class="write"/>
+<rect data-op="W" x="116.324" y="890.6" width="2.571" height="26.8" class="write"/>
+<rect data-op="W" x="119.33" y="890.6" width="2.009" height="26.8" class="write"/>
+<rect data-op="W" x="123.976" y="890.6" width="2.389" height="26.8" class="write"/>
+<rect data-op="W" x="134.113" y="890.6" width="2.594" height="26.8" class="write"/>
+<rect data-op="W" x="146.988" y="890.6" width="2.102" height="26.8" class="write"/>
+<rect data-op="W" x="149.633" y="890.6" width="2.276" height="26.8" class="write"/>
+<rect data-op="W" x="156.997" y="890.6" width="2.727" height="26.8" class="write"/>
+<rect data-op="W" x="164.851" y="890.6" width="2.753" height="26.8" class="write"/>
+<rect data-op="W" x="175.123" y="890.6" width="2.509" height="26.8" class="write"/>
+<rect data-op="W" x="187.002" y="890.6" width="2.412" height="26.8" class="write"/>
+<rect data-op="W" x="199.513" y="890.6" width="2.792" height="26.8" class="write"/>
+<rect data-op="W" x="204.895" y="890.6" width="2.703" height="26.8" class="write"/>
+<rect data-op="W" x="209.921" y="890.6" width="2.389" height="26.8" class="write"/>
+<rect data-op="W" x="217.565" y="890.6" width="2.354" height="26.8" class="write"/>
+<rect data-op="W" x="227.939" y="890.6" width="2.493" height="26.8" class="write"/>
+<rect data-op="W" x="238.394" y="890.6" width="2.435" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.601" d="M253.151 904H269.78"/>
+<rect data-op="F" x="270.28" y="890.6" width="39.634" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="352.4" y="890.6" width="112.37" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="472.174" y="890.6" width="107.072" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.659" d="M582.701 904H599.474"/>
+<rect data-op="W" x="613.845" y="890.6" width="45.977" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.257" d="M663.076 904H672.336"/>
+<rect data-op="F" x="777.96" y="890.6" width="182.973" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.657" d="M963.887 904H972.248"/>
+</g>
+<g id="s4-t2"><text x="56" y="938" text-anchor="end">T2</text><rect class="lane" x="68" y="918.45" width="966" height="27.1"/>
+<rect data-op="W" x="71.545" y="918.6" width="2.742" height="26.8" class="write"/>
+<rect data-op="W" x="81.433" y="918.6" width="2.339" height="26.8" class="write"/>
+<rect data-op="W" x="93.506" y="918.6" width="2.652" height="26.8" class="write"/>
+<rect data-op="W" x="101.545" y="918.6" width="2.746" height="26.8" class="write"/>
+<rect data-op="W" x="108.774" y="918.6" width="2.579" height="26.8" class="write"/>
+<rect data-op="W" x="121.339" y="918.6" width="2.637" height="26.8" class="write"/>
+<rect data-op="W" x="126.365" y="918.6" width="2.555" height="26.8" class="write"/>
+<rect data-op="W" x="136.708" y="918.6" width="2.621" height="26.8" class="write"/>
+<rect data-op="W" x="151.909" y="918.6" width="2.548" height="26.8" class="write"/>
+<rect data-op="W" x="159.724" y="918.6" width="2.548" height="26.8" class="write"/>
+<rect data-op="W" x="167.604" y="918.6" width="2.385" height="26.8" class="write"/>
+<rect data-op="W" x="177.633" y="918.6" width="2.408" height="26.8" class="write"/>
+<rect data-op="W" x="189.414" y="918.6" width="2.459" height="26.8" class="write"/>
+<rect data-op="W" x="202.305" y="918.6" width="2.59" height="26.8" class="write"/>
+<rect data-op="W" x="207.598" y="918.6" width="2.323" height="26.8" class="write"/>
+<rect data-op="W" x="212.31" y="918.6" width="2.532" height="26.8" class="write"/>
+<rect data-op="W" x="219.919" y="918.6" width="2.288" height="26.8" class="write"/>
+<rect data-op="W" x="230.433" y="918.6" width="2.61" height="26.8" class="write"/>
+<rect data-op="W" x="240.829" y="918.6" width="2.928" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.8" d="M252.983 932H267.608"/>
+<rect data-op="F" x="270.28" y="918.6" width="39.634" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="352.4" y="918.6" width="112.37" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="472.174" y="918.6" width="40.756" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.296" d="M516.203 932H532.068"/>
+<rect data-op="W" x="545.893" y="918.6" width="33.213" height="26.8" class="write"/>
+<rect data-op="W" x="579.636" y="918.6" width="34.209" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.686" d="M617.313 932H641.088"/>
+<rect data-op="F" x="682.188" y="918.6" width="68.031" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="777.96" y="918.6" width="182.973" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.007" d="M964.062 932H985.463"/>
+</g>
+<g id="s4-t3"><text x="56" y="966" text-anchor="end">T3</text><rect class="lane" x="68" y="946.45" width="966" height="27.1"/>
+<rect data-op="W" x="74.286" y="946.6" width="2.68" height="26.8" class="write"/>
+<rect data-op="W" x="88.662" y="946.6" width="2.525" height="26.8" class="write"/>
+<rect data-op="W" x="96.158" y="946.6" width="2.723" height="26.8" class="write"/>
+<rect data-op="W" x="111.353" y="946.6" width="2.68" height="26.8" class="write"/>
+<rect data-op="W" x="128.92" y="946.6" width="2.525" height="26.8" class="write"/>
+<rect data-op="W" x="139.329" y="946.6" width="2.695" height="26.8" class="write"/>
+<rect data-op="W" x="154.457" y="946.6" width="2.54" height="26.8" class="write"/>
+<rect data-op="W" x="162.272" y="946.6" width="2.579" height="26.8" class="write"/>
+<rect data-op="W" x="169.989" y="946.6" width="2.711" height="26.8" class="write"/>
+<rect data-op="W" x="180.041" y="946.6" width="2.505" height="26.8" class="write"/>
+<rect data-op="W" x="191.873" y="946.6" width="2.338" height="26.8" class="write"/>
+<rect data-op="W" x="214.843" y="946.6" width="2.722" height="26.8" class="write"/>
+<rect data-op="W" x="222.207" y="946.6" width="2.512" height="26.8" class="write"/>
+<rect data-op="W" x="233.042" y="946.6" width="2.932" height="26.8" class="write"/>
+<rect data-op="W" x="243.757" y="946.6" width="2.723" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.925" d="M253.468 960H263.73"/>
+<rect data-op="F" x="270.28" y="946.6" width="39.634" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="352.4" y="946.6" width="105.279" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.997" d="M461.303 960H471.674"/>
+<rect data-op="W" x="472.174" y="946.6" width="7.379" height="26.8" class="write"/>
+<rect data-op="W" x="480.145" y="946.6" width="17.409" height="26.8" class="write"/>
+<rect data-op="W" x="498.14" y="946.6" width="14.214" height="26.8" class="write"/>
+<rect data-op="W" x="512.954" y="946.6" width="32.939" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.187" d="M549.111 960H577.577"/>
+<rect data-op="F" x="579.246" y="946.6" width="80.576" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="682.188" y="946.6" width="68.031" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="777.96" y="946.6" width="182.973" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.233" d="M964.175 960H992.847"/>
+</g>
+<g id="s4-t4"><text x="56" y="994" text-anchor="end">T4</text><rect class="lane" x="68" y="974.45" width="966" height="27.1"/>
+<rect data-op="W" x="76.966" y="974.6" width="2.303" height="26.8" class="write"/>
+<rect data-op="W" x="98.881" y="974.6" width="2.664" height="26.8" class="write"/>
+<rect data-op="W" x="131.445" y="974.6" width="2.669" height="26.8" class="write"/>
+<rect data-op="W" x="142.024" y="974.6" width="2.541" height="26.8" class="write"/>
+<rect data-op="W" x="172.7" y="974.6" width="2.424" height="26.8" class="write"/>
+<rect data-op="W" x="182.546" y="974.6" width="2.319" height="26.8" class="write"/>
+<rect data-op="W" x="194.211" y="974.6" width="2.354" height="26.8" class="write"/>
+<rect data-op="W" x="246.48" y="974.6" width="3.292" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 3.396" d="M251.781 988H256.749"/>
+<rect data-op="F" x="270.28" y="974.6" width="39.634" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="352.4" y="974.6" width="39.042" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 4.036" d="M393.584 988H399.513"/>
+<rect data-op="W" x="417.235" y="974.6" width="10.022" height="26.8" class="write"/>
+<rect data-op="W" x="427.942" y="974.6" width="9.344" height="26.8" class="write"/>
+<rect data-op="W" x="437.816" y="974.6" width="9.071" height="26.8" class="write"/>
+<rect data-op="W" x="447.572" y="974.6" width="10.162" height="26.8" class="write"/>
+<rect data-op="W" x="458.35" y="974.6" width="6.42" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.478" d="M468.134 988H484.454"/>
+<rect data-op="F" x="512.93" y="974.6" width="146.893" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="682.188" y="974.6" width="68.031" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.4" d="M753.543 988H769.668"/>
+<rect data-op="W" x="777.96" y="974.6" width="182.973" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.392" d="M964.255 988H1033.5"/>
+</g>
+<g id="s4-t5"><text x="56" y="1022" text-anchor="end">T5</text><rect class="lane" x="68" y="1002.45" width="966" height="27.1"/>
+<rect data-op="F" x="68" y="1002.6" width="180.795" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.441" d="M252.14 1016H321.9"/>
+<g data-op="C" class="change"><circle cx="326.15" cy="1016" r="2.8"/><circle cx="333.65" cy="1016" r="2.8"/><circle cx="341.15" cy="1016" r="2.8"/><circle cx="348.65" cy="1016" r="2.8"/></g>
+<rect data-op="W" x="352.4" y="1002.6" width="9.398" height="26.8" class="write"/>
+<rect data-op="W" x="362.499" y="1002.6" width="8.729" height="26.8" class="write"/>
+<rect data-op="W" x="371.835" y="1002.6" width="9.452" height="26.8" class="write"/>
+<rect data-op="W" x="381.856" y="1002.6" width="9.547" height="26.8" class="write"/>
+<rect data-op="W" x="392.096" y="1002.6" width="7.512" height="26.8" class="write"/>
+<rect data-op="W" x="400.216" y="1002.6" width="6.849" height="26.8" class="write"/>
+<rect data-op="W" x="407.689" y="1002.6" width="9.547" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.237" d="M420.479 1016H442.685"/>
+<rect data-op="F" x="479.888" y="1002.6" width="179.934" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="682.188" y="1002.6" width="68.031" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.354" d="M753.521 1016H776.136"/>
+</g>
+<g id="s4-t6"><text x="56" y="1050" text-anchor="end">T6</text><rect class="lane" x="68" y="1030.45" width="966" height="27.1"/>
+<rect data-op="W" x="83.772" y="1030.6" width="2.222" height="26.8" class="write"/>
+<rect data-op="W" x="104.299" y="1030.6" width="2.311" height="26.8" class="write"/>
+<rect data-op="W" x="114.033" y="1030.6" width="2.291" height="26.8" class="write"/>
+<rect data-op="W" x="144.565" y="1030.6" width="2.424" height="26.8" class="write"/>
+<rect data-op="W" x="184.865" y="1030.6" width="2.137" height="26.8" class="write"/>
+<rect data-op="W" x="196.565" y="1030.6" width="2.676" height="26.8" class="write"/>
+<rect data-op="W" x="225.364" y="1030.6" width="2.576" height="26.8" class="write"/>
+<rect data-op="W" x="236.06" y="1030.6" width="2.334" height="26.8" class="write"/>
+<rect data-op="W" x="249.772" y="1030.6" width="1.063" height="26.8" class="write"/>
+<rect data-op="W" x="270.28" y="1030.6" width="8.966" height="26.8" class="write"/>
+<rect data-op="W" x="279.866" y="1030.6" width="9.75" height="26.8" class="write"/>
+<rect data-op="W" x="290.158" y="1030.6" width="9.339" height="26.8" class="write"/>
+<rect data-op="W" x="300.024" y="1030.6" width="9.889" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.173" d="M313.125 1044H335.107"/>
+<rect data-op="F" x="407.339" y="1030.6" width="57.432" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="472.174" y="1030.6" width="187.648" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.205" d="M663.55 1044H681.688"/>
+<rect data-op="W" x="682.188" y="1030.6" width="68.031" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.685" d="M753.686 1044H777.46"/>
+<rect data-op="F" x="777.96" y="1030.6" width="182.973" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.882" d="M964.499 1044H988.961"/>
+</g>
+<text x="68" y="1081" class="axis" text-anchor="middle">0</text>
+<path d="M68 890v168" class="grid"/>
+<path d="M128 890v168" class="grid"/>
+<text x="188" y="1081" class="axis" text-anchor="middle">2</text>
+<path d="M188 890v168" class="grid"/>
+<path d="M248 890v168" class="grid"/>
+<text x="308" y="1081" class="axis" text-anchor="middle">4</text>
+<path d="M308 890v168" class="grid"/>
+<path d="M368 890v168" class="grid"/>
+<text x="428" y="1081" class="axis" text-anchor="middle">6</text>
+<path d="M428 890v168" class="grid"/>
+<path d="M488 890v168" class="grid"/>
+<text x="548" y="1081" class="axis" text-anchor="middle">8</text>
+<path d="M548 890v168" class="grid"/>
+<path d="M608 890v168" class="grid"/>
+<text x="668" y="1081" class="axis" text-anchor="middle">10</text>
+<path d="M668 890v168" class="grid"/>
+<path d="M728 890v168" class="grid"/>
+<text x="788" y="1081" class="axis" text-anchor="middle">12</text>
+<path d="M788 890v168" class="grid"/>
+<path d="M848 890v168" class="grid"/>
+<text x="908" y="1081" class="axis" text-anchor="middle">14</text>
+<path d="M908 890v168" class="grid"/>
+<path d="M968 890v168" class="grid"/>
+<text x="1028" y="1081" class="axis" text-anchor="middle">16</text>
+<path d="M1028 890v168" class="grid"/>
+<path d="M1088 890v168" class="grid"/>
+<text x="1148" y="1081" class="axis" text-anchor="middle">18</text>
+<path d="M1148 890v168" class="grid"/>
+<path d="M1208 890v168" class="grid"/>
+<text x="1268" y="1081" class="axis" text-anchor="middle">20</text>
+<path d="M1268 890v168" class="grid"/>
+<path d="M1034 890v168" class="end"/></g>
+<g id="scheme-5"><text x="15" y="1139" class="title">5　具有回卷重叠的级联合并</text><text x="1272" y="1139" text-anchor="end">16 分 32 秒</text>
+<g id="s5-t1"><text x="56" y="1186" text-anchor="end">T1</text><rect class="lane" x="68" y="1166.45" width="992" height="27.1"/>
+<rect data-op="W" x="69" y="1166.6" width="2.769" height="26.8" class="write"/>
+<rect data-op="W" x="78.79" y="1166.6" width="2.303" height="26.8" class="write"/>
+<rect data-op="W" x="83.605" y="1166.6" width="2.435" height="26.8" class="write"/>
+<rect data-op="W" x="90.847" y="1166.6" width="2.749" height="26.8" class="write"/>
+<rect data-op="W" x="145.022" y="1166.6" width="1.771" height="26.8" class="write"/>
+<rect data-op="W" x="147.227" y="1166.6" width="1.838" height="26.8" class="write"/>
+<rect data-op="W" x="149.608" y="1166.6" width="1.776" height="26.8" class="write"/>
+<rect data-op="W" x="151.942" y="1166.6" width="1.853" height="26.8" class="write"/>
+<rect data-op="W" x="154.182" y="1166.6" width="2.691" height="26.8" class="write"/>
+<rect data-op="W" x="157.307" y="1166.6" width="1.869" height="26.8" class="write"/>
+<rect data-op="W" x="159.657" y="1166.6" width="1.85" height="26.8" class="write"/>
+<rect data-op="W" x="184.341" y="1166.6" width="2.252" height="26.8" class="write"/>
+<rect data-op="W" x="187.214" y="1166.6" width="2.225" height="26.8" class="write"/>
+<rect data-op="W" x="189.873" y="1166.6" width="1.916" height="26.8" class="write"/>
+<rect data-op="W" x="192.176" y="1166.6" width="1.939" height="26.8" class="write"/>
+<rect data-op="W" x="194.502" y="1166.6" width="2.248" height="26.8" class="write"/>
+<rect data-op="W" x="197.433" y="1166.6" width="2.086" height="26.8" class="write"/>
+<rect data-op="W" x="199.953" y="1166.6" width="1.845" height="26.8" class="write"/>
+<rect data-op="W" x="202.325" y="1166.6" width="2.031" height="26.8" class="write"/>
+<rect data-op="W" x="205.07" y="1166.6" width="2.202" height="26.8" class="write"/>
+<rect data-op="W" x="235.837" y="1166.6" width="2.427" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.754" d="M253.637 1180H270.647"/>
+<rect data-op="F" x="271.923" y="1166.6" width="101.252" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="378.466" y="1166.6" width="46.842" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="446.939" y="1166.6" width="75.319" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.805" d="M525.785 1180H542.922"/>
+<rect data-op="W" x="579.992" y="1166.6" width="18.013" height="26.8" class="write"/>
+<rect data-op="W" x="598.689" y="1166.6" width="17.873" height="26.8" class="write"/>
+<rect data-op="F" x="629.789" y="1166.6" width="66.838" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="696.627" y="1166.6" width="55.322" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.753" d="M755.451 1180H765.456"/>
+<rect data-op="W" x="803.927" y="1166.6" width="183.007" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.392" d="M990.255 1180H1059.5"/>
+</g>
+<g id="s5-t2"><text x="56" y="1214" text-anchor="end">T2</text><rect class="lane" x="68" y="1194.45" width="992" height="27.1"/>
+<rect data-op="W" x="71.769" y="1194.6" width="2.357" height="26.8" class="write"/>
+<rect data-op="W" x="81.092" y="1194.6" width="2.512" height="26.8" class="write"/>
+<rect data-op="W" x="88.384" y="1194.6" width="2.462" height="26.8" class="write"/>
+<rect data-op="W" x="113.767" y="1194.6" width="1.957" height="26.8" class="write"/>
+<rect data-op="W" x="116.266" y="1194.6" width="2.094" height="26.8" class="write"/>
+<rect data-op="W" x="118.965" y="1194.6" width="2.241" height="26.8" class="write"/>
+<rect data-op="W" x="121.64" y="1194.6" width="2.124" height="26.8" class="write"/>
+<rect data-op="W" x="161.506" y="1194.6" width="2.376" height="26.8" class="write"/>
+<rect data-op="W" x="164.254" y="1194.6" width="2.264" height="26.8" class="write"/>
+<rect data-op="W" x="167.131" y="1194.6" width="2.094" height="26.8" class="write"/>
+<rect data-op="W" x="169.768" y="1194.6" width="1.822" height="26.8" class="write"/>
+<rect data-op="W" x="172.054" y="1194.6" width="2.071" height="26.8" class="write"/>
+<rect data-op="W" x="174.807" y="1194.6" width="1.791" height="26.8" class="write"/>
+<rect data-op="W" x="177.203" y="1194.6" width="2.186" height="26.8" class="write"/>
+<rect data-op="W" x="179.762" y="1194.6" width="1.877" height="26.8" class="write"/>
+<rect data-op="W" x="182.165" y="1194.6" width="2.175" height="26.8" class="write"/>
+<rect data-op="W" x="233.514" y="1194.6" width="2.323" height="26.8" class="write"/>
+<rect data-op="W" x="238.264" y="1194.6" width="2.38" height="26.8" class="write"/>
+<rect data-op="W" x="241.016" y="1194.6" width="1.877" height="26.8" class="write"/>
+<rect data-op="W" x="243.42" y="1194.6" width="1.846" height="26.8" class="write"/>
+<rect data-op="W" x="245.7" y="1194.6" width="2.086" height="26.8" class="write"/>
+<rect data-op="W" x="248.468" y="1194.6" width="1.667" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.013" d="M253.766 1208H271.423"/>
+<rect data-op="F" x="271.923" y="1194.6" width="101.252" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="388.425" y="1194.6" width="36.882" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="446.939" y="1194.6" width="75.319" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="522.257" y="1194.6" width="57.735" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.012" d="M583.623 1208H601.278"/>
+<rect data-op="W" x="629.789" y="1194.6" width="66.838" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.091" d="M699.798 1208H721.493"/>
+<rect data-op="F" x="803.927" y="1194.6" width="183.007" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.015" d="M990.066 1208H1011.494"/>
+</g>
+<g id="s5-t3"><text x="56" y="1242" text-anchor="end">T3</text><rect class="lane" x="68" y="1222.45" width="992" height="27.1"/>
+<rect data-op="W" x="74.126" y="1222.6" width="2.279" height="26.8" class="write"/>
+<rect data-op="W" x="86.039" y="1222.6" width="2.345" height="26.8" class="write"/>
+<rect data-op="W" x="99.255" y="1222.6" width="2.597" height="26.8" class="write"/>
+<rect data-op="W" x="102.225" y="1222.6" width="1.877" height="26.8" class="write"/>
+<rect data-op="W" x="104.629" y="1222.6" width="1.786" height="26.8" class="write"/>
+<rect data-op="W" x="123.765" y="1222.6" width="2.532" height="26.8" class="write"/>
+<rect data-op="W" x="128.96" y="1222.6" width="2.52" height="26.8" class="write"/>
+<rect data-op="W" x="132.177" y="1222.6" width="2.187" height="26.8" class="write"/>
+<rect data-op="W" x="134.845" y="1222.6" width="2.423" height="26.8" class="write"/>
+<rect data-op="W" x="208.234" y="1222.6" width="2.869" height="26.8" class="write"/>
+<rect data-op="W" x="211.63" y="1222.6" width="1.845" height="26.8" class="write"/>
+<rect data-op="W" x="213.909" y="1222.6" width="2.102" height="26.8" class="write"/>
+<rect data-op="W" x="216.647" y="1222.6" width="2.303" height="26.8" class="write"/>
+<rect data-op="W" x="219.291" y="1222.6" width="1.961" height="26.8" class="write"/>
+<rect data-op="W" x="221.64" y="1222.6" width="1.893" height="26.8" class="write"/>
+<rect data-op="W" x="224.013" y="1222.6" width="1.915" height="26.8" class="write"/>
+<rect data-op="W" x="226.269" y="1222.6" width="2.303" height="26.8" class="write"/>
+<rect data-op="W" x="229.2" y="1222.6" width="2.125" height="26.8" class="write"/>
+<rect data-op="W" x="231.728" y="1222.6" width="1.787" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.185" d="M253.353 1236H268.941"/>
+<rect data-op="F" x="271.923" y="1222.6" width="101.252" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="373.175" y="1222.6" width="52.133" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.338" d="M428.602 1236H444.571"/>
+<rect data-op="W" x="522.257" y="1222.6" width="20.254" height="26.8" class="write"/>
+<rect data-op="W" x="543.04" y="1222.6" width="19.18" height="26.8" class="write"/>
+<rect data-op="W" x="562.905" y="1222.6" width="17.087" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.702" d="M582.969 1236H603.301"/>
+<rect data-op="F" x="629.789" y="1222.6" width="66.838" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="696.627" y="1222.6" width="55.322" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="751.95" y="1222.6" width="38.36" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.78" d="M793.325 1236H813.931"/>
+</g>
+<g id="s5-t4"><text x="56" y="1270" text-anchor="end">T4</text><rect class="lane" x="68" y="1250.45" width="992" height="27.1"/>
+<rect data-op="W" x="76.405" y="1250.6" width="2.384" height="26.8" class="write"/>
+<rect data-op="W" x="93.595" y="1250.6" width="2.783" height="26.8" class="write"/>
+<rect data-op="W" x="96.844" y="1250.6" width="2.411" height="26.8" class="write"/>
+<rect data-op="W" x="106.415" y="1250.6" width="2.431" height="26.8" class="write"/>
+<rect data-op="W" x="109.188" y="1250.6" width="1.939" height="26.8" class="write"/>
+<rect data-op="W" x="111.56" y="1250.6" width="2.206" height="26.8" class="write"/>
+<rect data-op="W" x="126.297" y="1250.6" width="2.663" height="26.8" class="write"/>
+<rect data-op="W" x="137.268" y="1250.6" width="2.523" height="26.8" class="write"/>
+<rect data-op="W" x="140.273" y="1250.6" width="2.062" height="26.8" class="write"/>
+<rect data-op="W" x="143.018" y="1250.6" width="2.004" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 4.867" d="M252.694 1264H259.869"/>
+<rect data-op="F" x="271.923" y="1250.6" width="101.252" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 4.925" d="M375.762 1264H383.024"/>
+<rect data-op="W" x="446.939" y="1250.6" width="16.713" height="26.8" class="write"/>
+<rect data-op="W" x="464.258" y="1250.6" width="17.741" height="26.8" class="write"/>
+<rect data-op="W" x="482.614" y="1250.6" width="19.787" height="26.8" class="write"/>
+<rect data-op="W" x="502.969" y="1250.6" width="19.288" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.695" d="M525.23 1264H551.481"/>
+<rect data-op="F" x="629.789" y="1250.6" width="66.838" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="696.627" y="1250.6" width="55.322" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="751.95" y="1250.6" width="38.36" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="803.927" y="1250.6" width="183.007" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 5.702" d="M989.909 1264H1016.193"/>
+</g>
+<g id="s5-t5"><text x="56" y="1298" text-anchor="end">T5</text><rect class="lane" x="68" y="1278.45" width="992" height="27.1"/>
+<rect data-op="F" x="68" y="1278.6" width="181.205" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.404" d="M252.532 1292H321.9"/>
+<g data-op="C" class="change"><circle cx="326.15" cy="1292" r="2.8"/><circle cx="333.65" cy="1292" r="2.8"/><circle cx="341.15" cy="1292" r="2.8"/><circle cx="348.65" cy="1292" r="2.8"/></g>
+<rect data-op="W" x="373.175" y="1278.6" width="2.296" height="26.8" class="write"/>
+<rect data-op="W" x="376.171" y="1278.6" width="1.945" height="26.8" class="write"/>
+<rect data-op="W" x="378.661" y="1278.6" width="4.521" height="26.8" class="write"/>
+<rect data-op="W" x="383.789" y="1278.6" width="4.614" height="26.8" class="write"/>
+<rect data-op="W" x="388.932" y="1278.6" width="6.614" height="26.8" class="write"/>
+<rect data-op="W" x="396.246" y="1278.6" width="6.987" height="26.8" class="write"/>
+<rect data-op="W" x="403.778" y="1278.6" width="6.98" height="26.8" class="write"/>
+<rect data-op="W" x="411.287" y="1278.6" width="6.839" height="26.8" class="write"/>
+<rect data-op="W" x="418.694" y="1278.6" width="6.614" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.96" d="M428.913 1292H446.439"/>
+<rect data-op="F" x="446.939" y="1278.6" width="75.319" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="522.257" y="1278.6" width="57.735" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="579.992" y="1278.6" width="36.57" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.234" d="M619.804 1292H635.515"/>
+<rect data-op="W" x="696.627" y="1278.6" width="55.322" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.012" d="M755.581 1292H773.236"/>
+<rect data-op="F" x="803.927" y="1278.6" width="183.007" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.668" d="M990.392 1292H1007.187"/>
+</g>
+<g id="s5-t6"><text x="56" y="1326" text-anchor="end">T6</text><rect class="lane" x="68" y="1306.45" width="992" height="27.1"/>
+<rect data-op="W" x="271.923" y="1306.6" width="9.808" height="26.8" class="write"/>
+<rect data-op="W" x="282.259" y="1306.6" width="9.614" height="26.8" class="write"/>
+<rect data-op="W" x="292.401" y="1306.6" width="9.475" height="26.8" class="write"/>
+<rect data-op="W" x="302.496" y="1306.6" width="9.491" height="26.8" class="write"/>
+<rect data-op="W" x="312.514" y="1306.6" width="9.32" height="26.8" class="write"/>
+<rect data-op="W" x="322.457" y="1306.6" width="10.083" height="26.8" class="write"/>
+<rect data-op="W" x="333.119" y="1306.6" width="9.406" height="26.8" class="write"/>
+<rect data-op="W" x="343.086" y="1306.6" width="9.945" height="26.8" class="write"/>
+<rect data-op="W" x="353.59" y="1306.6" width="9.431" height="26.8" class="write"/>
+<rect data-op="W" x="363.636" y="1306.6" width="9.539" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.299" d="M376.45 1320H411.969"/>
+<rect data-op="F" x="446.939" y="1306.6" width="75.319" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="522.257" y="1306.6" width="57.735" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="579.992" y="1306.6" width="36.57" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="629.789" y="1306.6" width="66.838" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.377" d="M699.941 1320H735.888"/>
+<rect data-op="W" x="751.95" y="1306.6" width="38.36" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.558" d="M793.714 1320H803.427"/>
+<rect data-op="F" x="803.927" y="1306.6" width="183.007" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.485" d="M990.301 1320H999.904"/>
+</g>
+<text x="68" y="1357" class="axis" text-anchor="middle">0</text>
+<path d="M68 1166v168" class="grid"/>
+<path d="M128 1166v168" class="grid"/>
+<text x="188" y="1357" class="axis" text-anchor="middle">2</text>
+<path d="M188 1166v168" class="grid"/>
+<path d="M248 1166v168" class="grid"/>
+<text x="308" y="1357" class="axis" text-anchor="middle">4</text>
+<path d="M308 1166v168" class="grid"/>
+<path d="M368 1166v168" class="grid"/>
+<text x="428" y="1357" class="axis" text-anchor="middle">6</text>
+<path d="M428 1166v168" class="grid"/>
+<path d="M488 1166v168" class="grid"/>
+<text x="548" y="1357" class="axis" text-anchor="middle">8</text>
+<path d="M548 1166v168" class="grid"/>
+<path d="M608 1166v168" class="grid"/>
+<text x="668" y="1357" class="axis" text-anchor="middle">10</text>
+<path d="M668 1166v168" class="grid"/>
+<path d="M728 1166v168" class="grid"/>
+<text x="788" y="1357" class="axis" text-anchor="middle">12</text>
+<path d="M788 1166v168" class="grid"/>
+<path d="M848 1166v168" class="grid"/>
+<text x="908" y="1357" class="axis" text-anchor="middle">14</text>
+<path d="M908 1166v168" class="grid"/>
+<path d="M968 1166v168" class="grid"/>
+<text x="1028" y="1357" class="axis" text-anchor="middle">16</text>
+<path d="M1028 1166v168" class="grid"/>
+<path d="M1088 1166v168" class="grid"/>
+<text x="1148" y="1357" class="axis" text-anchor="middle">18</text>
+<path d="M1148 1166v168" class="grid"/>
+<path d="M1208 1166v168" class="grid"/>
+<text x="1268" y="1357" class="axis" text-anchor="middle">20</text>
+<path d="M1268 1166v168" class="grid"/>
+<path d="M1060 1166v168" class="end"/></g>
+<g id="scheme-6"><text x="15" y="1415" class="title">6　反向读取的平衡合并</text><text x="1272" y="1415" text-anchor="end">16 分 20 秒</text>
+<g id="s6-t1"><text x="56" y="1462" text-anchor="end">T1</text><rect class="lane" x="68" y="1442.45" width="980" height="27.1"/>
+<rect data-op="W" x="69.22" y="1442.6" width="2.661" height="26.8" class="write"/>
+<rect data-op="W" x="76.423" y="1442.6" width="2.09" height="26.8" class="write"/>
+<rect data-op="W" x="83.086" y="1442.6" width="2.35" height="26.8" class="write"/>
+<rect data-op="W" x="90.176" y="1442.6" width="2.498" height="26.8" class="write"/>
+<rect data-op="W" x="97.348" y="1442.6" width="2.319" height="26.8" class="write"/>
+<rect data-op="W" x="104.575" y="1442.6" width="2.373" height="26.8" class="write"/>
+<rect data-op="W" x="111.533" y="1442.6" width="2.296" height="26.8" class="write"/>
+<rect data-op="W" x="118.577" y="1442.6" width="2.319" height="26.8" class="write"/>
+<rect data-op="W" x="125.703" y="1442.6" width="2.514" height="26.8" class="write"/>
+<rect data-op="W" x="132.591" y="1442.6" width="2.553" height="26.8" class="write"/>
+<rect data-op="W" x="139.782" y="1442.6" width="2.297" height="26.8" class="write"/>
+<rect data-op="W" x="146.969" y="1442.6" width="2.141" height="26.8" class="write"/>
+<rect data-op="W" x="153.994" y="1442.6" width="2.409" height="26.8" class="write"/>
+<rect data-op="W" x="161.096" y="1442.6" width="2.265" height="26.8" class="write"/>
+<rect data-op="W" x="168.09" y="1442.6" width="2.326" height="26.8" class="write"/>
+<rect data-op="W" x="175.301" y="1442.6" width="2.568" height="26.8" class="write"/>
+<rect data-op="W" x="182.356" y="1442.6" width="2.265" height="26.8" class="write"/>
+<rect data-op="W" x="189.179" y="1442.6" width="2.191" height="26.8" class="write"/>
+<rect data-op="W" x="196.343" y="1442.6" width="2.245" height="26.8" class="write"/>
+<rect data-op="W" x="203.398" y="1442.6" width="2.187" height="26.8" class="write"/>
+<rect data-op="W" x="210.5" y="1442.6" width="1.884" height="26.8" class="write"/>
+<rect data-op="W" x="217.439" y="1442.6" width="2.164" height="26.8" class="write"/>
+<rect data-op="W" x="224.284" y="1442.6" width="2.222" height="26.8" class="write"/>
+<rect data-op="W" x="231.441" y="1442.6" width="2.097" height="26.8" class="write"/>
+<rect data-op="W" x="238.426" y="1442.6" width="2.141" height="26.8" class="write"/>
+<rect data-op="W" x="245.365" y="1442.6" width="2.821" height="26.8" class="write"/>
+<rect data-op="B" x="252.001" y="1442.6" width="180.075" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="432.076" y="1442.6" width="20.195" height="26.8" class="write"/>
+<rect data-op="W" x="452.894" y="1442.6" width="20.422" height="26.8" class="write"/>
+<rect data-op="W" x="473.846" y="1442.6" width="20.538" height="26.8" class="write"/>
+<rect data-op="B" x="610.355" y="1442.6" width="181.082" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="791.437" y="1442.6" width="183.496" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.392" d="M978.255 1456H1047.5"/>
+</g>
+<g id="s6-t2"><text x="56" y="1490" text-anchor="end">T2</text><rect class="lane" x="68" y="1470.45" width="980" height="27.1"/>
+<rect data-op="W" x="71.881" y="1470.6" width="2.522" height="26.8" class="write"/>
+<rect data-op="W" x="78.513" y="1470.6" width="2.253" height="26.8" class="write"/>
+<rect data-op="W" x="85.436" y="1470.6" width="2.153" height="26.8" class="write"/>
+<rect data-op="W" x="92.675" y="1470.6" width="2.032" height="26.8" class="write"/>
+<rect data-op="W" x="99.668" y="1470.6" width="2.051" height="26.8" class="write"/>
+<rect data-op="W" x="106.948" y="1470.6" width="2.188" height="26.8" class="write"/>
+<rect data-op="W" x="113.829" y="1470.6" width="2.051" height="26.8" class="write"/>
+<rect data-op="W" x="120.896" y="1470.6" width="2.191" height="26.8" class="write"/>
+<rect data-op="W" x="128.216" y="1470.6" width="1.95" height="26.8" class="write"/>
+<rect data-op="W" x="135.144" y="1470.6" width="2.245" height="26.8" class="write"/>
+<rect data-op="W" x="142.079" y="1470.6" width="2.09" height="26.8" class="write"/>
+<rect data-op="W" x="149.111" y="1470.6" width="1.95" height="26.8" class="write"/>
+<rect data-op="W" x="156.403" y="1470.6" width="2.118" height="26.8" class="write"/>
+<rect data-op="W" x="163.361" y="1470.6" width="2.029" height="26.8" class="write"/>
+<rect data-op="W" x="170.416" y="1470.6" width="2.145" height="26.8" class="write"/>
+<rect data-op="W" x="177.869" y="1470.6" width="2.417" height="26.8" class="write"/>
+<rect data-op="W" x="184.621" y="1470.6" width="1.799" height="26.8" class="write"/>
+<rect data-op="W" x="191.369" y="1470.6" width="1.95" height="26.8" class="write"/>
+<rect data-op="W" x="198.588" y="1470.6" width="2.091" height="26.8" class="write"/>
+<rect data-op="W" x="205.585" y="1470.6" width="1.876" height="26.8" class="write"/>
+<rect data-op="W" x="212.384" y="1470.6" width="1.916" height="26.8" class="write"/>
+<rect data-op="W" x="219.603" y="1470.6" width="1.993" height="26.8" class="write"/>
+<rect data-op="W" x="226.507" y="1470.6" width="1.717" height="26.8" class="write"/>
+<rect data-op="W" x="233.539" y="1470.6" width="1.799" height="26.8" class="write"/>
+<rect data-op="W" x="240.567" y="1470.6" width="2.028" height="26.8" class="write"/>
+<rect data-op="W" x="248.295" y="1470.6" width="2.502" height="26.8" class="write"/>
+<rect data-op="B" x="252.001" y="1470.6" width="180.075" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="494.383" y="1470.6" width="20.975" height="26.8" class="write"/>
+<rect data-op="W" x="515.951" y="1470.6" width="20.522" height="26.8" class="write"/>
+<rect data-op="W" x="536.995" y="1470.6" width="20.242" height="26.8" class="write"/>
+<rect data-op="B" x="610.355" y="1470.6" width="181.082" height="26.8" fill="url(#back)"/>
+</g>
+<g id="s6-t3"><text x="56" y="1518" text-anchor="end">T3</text><rect class="lane" x="68" y="1498.45" width="980" height="27.1"/>
+<rect data-op="W" x="74.403" y="1498.6" width="2.02" height="26.8" class="write"/>
+<rect data-op="W" x="80.767" y="1498.6" width="2.319" height="26.8" class="write"/>
+<rect data-op="W" x="87.589" y="1498.6" width="2.572" height="26.8" class="write"/>
+<rect data-op="W" x="94.707" y="1498.6" width="2.588" height="26.8" class="write"/>
+<rect data-op="W" x="101.719" y="1498.6" width="2.413" height="26.8" class="write"/>
+<rect data-op="W" x="109.136" y="1498.6" width="2.397" height="26.8" class="write"/>
+<rect data-op="W" x="115.88" y="1498.6" width="2.503" height="26.8" class="write"/>
+<rect data-op="W" x="123.088" y="1498.6" width="2.366" height="26.8" class="write"/>
+<rect data-op="W" x="130.167" y="1498.6" width="2.425" height="26.8" class="write"/>
+<rect data-op="W" x="137.389" y="1498.6" width="2.393" height="26.8" class="write"/>
+<rect data-op="W" x="144.168" y="1498.6" width="2.429" height="26.8" class="write"/>
+<rect data-op="W" x="151.061" y="1498.6" width="2.35" height="26.8" class="write"/>
+<rect data-op="W" x="158.521" y="1498.6" width="2.365" height="26.8" class="write"/>
+<rect data-op="W" x="165.389" y="1498.6" width="2.187" height="26.8" class="write"/>
+<rect data-op="W" x="172.561" y="1498.6" width="2.374" height="26.8" class="write"/>
+<rect data-op="W" x="180.285" y="1498.6" width="2.07" height="26.8" class="write"/>
+<rect data-op="W" x="186.42" y="1498.6" width="2.261" height="26.8" class="write"/>
+<rect data-op="W" x="193.319" y="1498.6" width="2.207" height="26.8" class="write"/>
+<rect data-op="W" x="200.679" y="1498.6" width="2.346" height="26.8" class="write"/>
+<rect data-op="W" x="207.462" y="1498.6" width="2.432" height="26.8" class="write"/>
+<rect data-op="W" x="214.3" y="1498.6" width="2.144" height="26.8" class="write"/>
+<rect data-op="W" x="221.596" y="1498.6" width="2.13" height="26.8" class="write"/>
+<rect data-op="W" x="228.224" y="1498.6" width="2.191" height="26.8" class="write"/>
+<rect data-op="W" x="235.338" y="1498.6" width="2.374" height="26.8" class="write"/>
+<rect data-op="W" x="242.595" y="1498.6" width="2.203" height="26.8" class="write"/>
+<rect data-op="W" x="250.852" y="1498.6" width="1.15" height="26.8" class="write"/>
+<rect data-op="B" x="252.001" y="1498.6" width="180.075" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="557.237" y="1498.6" width="20.873" height="26.8" class="write"/>
+<rect data-op="W" x="578.678" y="1498.6" width="20.336" height="26.8" class="write"/>
+<rect data-op="W" x="599.746" y="1498.6" width="10.608" height="26.8" class="write"/>
+<rect data-op="B" x="610.355" y="1498.6" width="181.082" height="26.8" fill="url(#back)"/>
+</g>
+<g id="s6-t4"><text x="56" y="1546" text-anchor="end">T4</text><rect class="lane" x="68" y="1526.45" width="980" height="27.1"/>
+<rect data-op="W" x="252.001" y="1526.6" width="6.309" height="26.8" class="write"/>
+<rect data-op="W" x="258.808" y="1526.6" width="6.169" height="26.8" class="write"/>
+<rect data-op="W" x="265.437" y="1526.6" width="6.48" height="26.8" class="write"/>
+<rect data-op="W" x="272.398" y="1526.6" width="6.232" height="26.8" class="write"/>
+<rect data-op="W" x="279.205" y="1526.6" width="6.419" height="26.8" class="write"/>
+<rect data-op="W" x="286.214" y="1526.6" width="6.154" height="26.8" class="write"/>
+<rect data-op="W" x="292.881" y="1526.6" width="6.278" height="26.8" class="write"/>
+<rect data-op="W" x="299.665" y="1526.6" width="6.496" height="26.8" class="write"/>
+<rect data-op="W" x="306.658" y="1526.6" width="6.264" height="26.8" class="write"/>
+<rect data-op="B" x="432.076" y="1526.6" width="178.279" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="610.355" y="1526.6" width="54.441" height="26.8" class="write"/>
+<rect data-op="B" x="791.437" y="1526.6" width="183.496" height="26.8" fill="url(#back)"/>
+</g>
+<g id="s6-t5"><text x="56" y="1574" text-anchor="end">T5</text><rect class="lane" x="68" y="1554.45" width="980" height="27.1"/>
+<rect data-op="W" x="312.921" y="1554.6" width="6.884" height="26.8" class="write"/>
+<rect data-op="W" x="320.404" y="1554.6" width="6.845" height="26.8" class="write"/>
+<rect data-op="W" x="327.882" y="1554.6" width="6.396" height="26.8" class="write"/>
+<rect data-op="W" x="334.984" y="1554.6" width="5.708" height="26.8" class="write"/>
+<rect data-op="W" x="341.309" y="1554.6" width="6.68" height="26.8" class="write"/>
+<rect data-op="W" x="348.613" y="1554.6" width="6.334" height="26.8" class="write"/>
+<rect data-op="W" x="355.461" y="1554.6" width="6.495" height="26.8" class="write"/>
+<rect data-op="W" x="362.47" y="1554.6" width="6.285" height="26.8" class="write"/>
+<rect data-op="W" x="369.27" y="1554.6" width="6.418" height="26.8" class="write"/>
+<rect data-op="B" x="432.076" y="1554.6" width="178.279" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="664.795" y="1554.6" width="65.346" height="26.8" class="write"/>
+<rect data-op="B" x="791.437" y="1554.6" width="183.496" height="26.8" fill="url(#back)"/>
+</g>
+<g id="s6-t6"><text x="56" y="1602" text-anchor="end">T6</text><rect class="lane" x="68" y="1582.45" width="980" height="27.1"/>
+<rect data-op="F" x="68" y="1582.6" width="181.282" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.397" d="M252.605 1596H321.9"/>
+<g data-op="C" class="change"><circle cx="326.15" cy="1596" r="2.8"/><circle cx="333.65" cy="1596" r="2.8"/><circle cx="341.15" cy="1596" r="2.8"/><circle cx="348.65" cy="1596" r="2.8"/></g>
+<rect data-op="W" x="375.688" y="1582.6" width="7.275" height="26.8" class="write"/>
+<rect data-op="W" x="383.585" y="1582.6" width="6.402" height="26.8" class="write"/>
+<rect data-op="W" x="390.516" y="1582.6" width="6.262" height="26.8" class="write"/>
+<rect data-op="W" x="397.401" y="1582.6" width="6.371" height="26.8" class="write"/>
+<rect data-op="W" x="404.396" y="1582.6" width="6.792" height="26.8" class="write"/>
+<rect data-op="W" x="411.772" y="1582.6" width="6.23" height="26.8" class="write"/>
+<rect data-op="W" x="418.625" y="1582.6" width="6.473" height="26.8" class="write"/>
+<rect data-op="W" x="425.643" y="1582.6" width="6.433" height="26.8" class="write"/>
+<rect data-op="B" x="432.076" y="1582.6" width="178.279" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="730.141" y="1582.6" width="61.296" height="26.8" class="write"/>
+<rect data-op="B" x="791.437" y="1582.6" width="183.496" height="26.8" fill="url(#back)"/>
+</g>
+<text x="68" y="1633" class="axis" text-anchor="middle">0</text>
+<path d="M68 1442v168" class="grid"/>
+<path d="M128 1442v168" class="grid"/>
+<text x="188" y="1633" class="axis" text-anchor="middle">2</text>
+<path d="M188 1442v168" class="grid"/>
+<path d="M248 1442v168" class="grid"/>
+<text x="308" y="1633" class="axis" text-anchor="middle">4</text>
+<path d="M308 1442v168" class="grid"/>
+<path d="M368 1442v168" class="grid"/>
+<text x="428" y="1633" class="axis" text-anchor="middle">6</text>
+<path d="M428 1442v168" class="grid"/>
+<path d="M488 1442v168" class="grid"/>
+<text x="548" y="1633" class="axis" text-anchor="middle">8</text>
+<path d="M548 1442v168" class="grid"/>
+<path d="M608 1442v168" class="grid"/>
+<text x="668" y="1633" class="axis" text-anchor="middle">10</text>
+<path d="M668 1442v168" class="grid"/>
+<path d="M728 1442v168" class="grid"/>
+<text x="788" y="1633" class="axis" text-anchor="middle">12</text>
+<path d="M788 1442v168" class="grid"/>
+<path d="M848 1442v168" class="grid"/>
+<text x="908" y="1633" class="axis" text-anchor="middle">14</text>
+<path d="M908 1442v168" class="grid"/>
+<path d="M968 1442v168" class="grid"/>
+<text x="1028" y="1633" class="axis" text-anchor="middle">16</text>
+<path d="M1028 1442v168" class="grid"/>
+<path d="M1088 1442v168" class="grid"/>
+<text x="1148" y="1633" class="axis" text-anchor="middle">18</text>
+<path d="M1148 1442v168" class="grid"/>
+<path d="M1208 1442v168" class="grid"/>
+<text x="1268" y="1633" class="axis" text-anchor="middle">20</text>
+<path d="M1268 1442v168" class="grid"/>
+<path d="M1048 1442v168" class="end"/></g>
+<g id="scheme-7"><text x="15" y="1691" class="title">7　反向读取的多阶段合并</text><text x="1272" y="1691" text-anchor="end">15 分 07 秒</text>
+<g id="s7-t1"><text x="56" y="1738" text-anchor="end">T1</text><rect class="lane" x="68" y="1718.45" width="907" height="27.1"/>
+<rect data-op="W" x="68.792" y="1718.6" width="2.647" height="26.8" class="write"/>
+<rect data-op="W" x="85.517" y="1718.6" width="2.353" height="26.8" class="write"/>
+<rect data-op="W" x="92.423" y="1718.6" width="2.317" height="26.8" class="write"/>
+<rect data-op="W" x="99.402" y="1718.6" width="2.62" height="26.8" class="write"/>
+<rect data-op="W" x="109.172" y="1718.6" width="2.251" height="26.8" class="write"/>
+<rect data-op="W" x="118.702" y="1718.6" width="2.597" height="26.8" class="write"/>
+<rect data-op="W" x="123.305" y="1718.6" width="2.003" height="26.8" class="write"/>
+<rect data-op="W" x="128.3" y="1718.6" width="1.685" height="26.8" class="write"/>
+<rect data-op="W" x="137.341" y="1718.6" width="2.321" height="26.8" class="write"/>
+<rect data-op="W" x="146.832" y="1718.6" width="2.286" height="26.8" class="write"/>
+<rect data-op="W" x="156.039" y="1718.6" width="2.449" height="26.8" class="write"/>
+<rect data-op="W" x="165.471" y="1718.6" width="2.325" height="26.8" class="write"/>
+<rect data-op="W" x="172.582" y="1718.6" width="2.399" height="26.8" class="write"/>
+<rect data-op="W" x="179.666" y="1718.6" width="1.615" height="26.8" class="write"/>
+<rect data-op="W" x="181.715" y="1718.6" width="1.917" height="26.8" class="write"/>
+<rect data-op="W" x="184.021" y="1718.6" width="1.331" height="26.8" class="write"/>
+<rect data-op="W" x="192.525" y="1718.6" width="2.57" height="26.8" class="write"/>
+<rect data-op="W" x="202.428" y="1718.6" width="2.174" height="26.8" class="write"/>
+<rect data-op="W" x="211.883" y="1718.6" width="2.189" height="26.8" class="write"/>
+<rect data-op="W" x="221.37" y="1718.6" width="2.353" height="26.8" class="write"/>
+<rect data-op="W" x="231.275" y="1718.6" width="2.391" height="26.8" class="write"/>
+<rect data-op="W" x="240.603" y="1718.6" width="2.546" height="26.8" class="write"/>
+<rect data-op="B" x="250.591" y="1718.6" width="81.133" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="331.724" y="1718.6" width="8.887" height="26.8" class="write"/>
+<rect data-op="W" x="341.203" y="1718.6" width="8.975" height="26.8" class="write"/>
+<rect data-op="W" x="350.746" y="1718.6" width="8.91" height="26.8" class="write"/>
+<rect data-op="W" x="360.201" y="1718.6" width="8.729" height="26.8" class="write"/>
+<rect data-op="W" x="369.536" y="1718.6" width="1.612" height="26.8" class="write"/>
+<rect data-op="W" x="371.678" y="1718.6" width="1.923" height="26.8" class="write"/>
+<rect data-op="W" x="374.24" y="1718.6" width="8.573" height="26.8" class="write"/>
+<rect data-op="W" x="383.341" y="1718.6" width="7.841" height="26.8" class="write"/>
+<rect data-op="W" x="391.75" y="1718.6" width="1.487" height="26.8" class="write"/>
+<rect data-op="W" x="393.93" y="1718.6" width="1.479" height="26.8" class="write"/>
+<rect data-op="W" x="395.908" y="1718.6" width="1.495" height="26.8" class="write"/>
+<rect data-op="W" x="397.979" y="1718.6" width="1.651" height="26.8" class="write"/>
+<rect data-op="W" x="400.237" y="1718.6" width="16.476" height="26.8" class="write"/>
+<rect data-op="B" x="416.712" y="1718.6" width="91.951" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="508.664" y="1718.6" width="84.712" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="593.375" y="1718.6" width="76.536" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="669.911" y="1718.6" width="49.596" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="719.508" y="1718.6" width="182.426" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.392" d="M905.255 1732H974.5"/>
+</g>
+<g id="s7-t2"><text x="56" y="1766" text-anchor="end">T2</text><rect class="lane" x="68" y="1746.45" width="907" height="27.1"/>
+<rect data-op="W" x="71.439" y="1746.6" width="2.41" height="26.8" class="write"/>
+<rect data-op="W" x="78.376" y="1746.6" width="2.508" height="26.8" class="write"/>
+<rect data-op="W" x="87.87" y="1746.6" width="2.348" height="26.8" class="write"/>
+<rect data-op="W" x="94.74" y="1746.6" width="2.655" height="26.8" class="write"/>
+<rect data-op="W" x="102.022" y="1746.6" width="2.337" height="26.8" class="write"/>
+<rect data-op="W" x="111.423" y="1746.6" width="2.422" height="26.8" class="write"/>
+<rect data-op="W" x="121.298" y="1746.6" width="2.006" height="26.8" class="write"/>
+<rect data-op="W" x="125.308" y="1746.6" width="2.992" height="26.8" class="write"/>
+<rect data-op="W" x="129.985" y="1746.6" width="2.527" height="26.8" class="write"/>
+<rect data-op="W" x="139.662" y="1746.6" width="2.538" height="26.8" class="write"/>
+<rect data-op="W" x="149.118" y="1746.6" width="2.345" height="26.8" class="write"/>
+<rect data-op="W" x="158.488" y="1746.6" width="2.406" height="26.8" class="write"/>
+<rect data-op="W" x="167.796" y="1746.6" width="2.29" height="26.8" class="write"/>
+<rect data-op="W" x="174.981" y="1746.6" width="2.286" height="26.8" class="write"/>
+<rect data-op="W" x="185.352" y="1746.6" width="2.398" height="26.8" class="write"/>
+<rect data-op="W" x="195.095" y="1746.6" width="2.387" height="26.8" class="write"/>
+<rect data-op="W" x="204.602" y="1746.6" width="2.375" height="26.8" class="write"/>
+<rect data-op="W" x="214.073" y="1746.6" width="2.527" height="26.8" class="write"/>
+<rect data-op="W" x="223.722" y="1746.6" width="2.542" height="26.8" class="write"/>
+<rect data-op="W" x="233.666" y="1746.6" width="2.395" height="26.8" class="write"/>
+<rect data-op="W" x="243.15" y="1746.6" width="2.305" height="26.8" class="write"/>
+<rect data-op="B" x="269.299" y="1746.6" width="17.468" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="294.919" y="1746.6" width="18.166" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="331.724" y="1746.6" width="37.494" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="373.967" y="1746.6" width="17.596" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="399.895" y="1746.6" width="16.818" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="416.712" y="1746.6" width="91.951" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="508.664" y="1746.6" width="84.712" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="593.375" y="1746.6" width="52.749" height="26.8" class="write"/>
+<rect data-op="W" x="646.647" y="1746.6" width="23.265" height="26.8" class="write"/>
+<rect data-op="B" x="669.911" y="1746.6" width="49.596" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="719.508" y="1746.6" width="182.426" height="26.8" fill="url(#back)"/>
+</g>
+<g id="s7-t3"><text x="56" y="1794" text-anchor="end">T3</text><rect class="lane" x="68" y="1774.45" width="907" height="27.1"/>
+<rect data-op="W" x="73.85" y="1774.6" width="2.224" height="26.8" class="write"/>
+<rect data-op="W" x="80.883" y="1774.6" width="2.254" height="26.8" class="write"/>
+<rect data-op="W" x="90.218" y="1774.6" width="2.205" height="26.8" class="write"/>
+<rect data-op="W" x="97.395" y="1774.6" width="2.007" height="26.8" class="write"/>
+<rect data-op="W" x="104.359" y="1774.6" width="2.302" height="26.8" class="write"/>
+<rect data-op="W" x="113.846" y="1774.6" width="2.437" height="26.8" class="write"/>
+<rect data-op="W" x="132.512" y="1774.6" width="2.453" height="26.8" class="write"/>
+<rect data-op="W" x="142.201" y="1774.6" width="2.384" height="26.8" class="write"/>
+<rect data-op="W" x="151.462" y="1774.6" width="2.352" height="26.8" class="write"/>
+<rect data-op="W" x="160.894" y="1774.6" width="2.224" height="26.8" class="write"/>
+<rect data-op="W" x="170.086" y="1774.6" width="2.496" height="26.8" class="write"/>
+<rect data-op="W" x="177.267" y="1774.6" width="2.399" height="26.8" class="write"/>
+<rect data-op="W" x="187.751" y="1774.6" width="2.593" height="26.8" class="write"/>
+<rect data-op="W" x="197.482" y="1774.6" width="2.476" height="26.8" class="write"/>
+<rect data-op="W" x="206.977" y="1774.6" width="2.329" height="26.8" class="write"/>
+<rect data-op="W" x="216.6" y="1774.6" width="2.406" height="26.8" class="write"/>
+<rect data-op="W" x="226.264" y="1774.6" width="2.349" height="26.8" class="write"/>
+<rect data-op="W" x="236.061" y="1774.6" width="2.411" height="26.8" class="write"/>
+<rect data-op="W" x="245.455" y="1774.6" width="2.651" height="26.8" class="write"/>
+<rect data-op="B" x="250.591" y="1774.6" width="13.585" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="269.299" y="1774.6" width="17.468" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="294.919" y="1774.6" width="18.166" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="331.724" y="1774.6" width="37.494" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="373.967" y="1774.6" width="17.596" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="399.895" y="1774.6" width="16.818" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="416.712" y="1774.6" width="91.951" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="508.664" y="1774.6" width="45.12" height="26.8" class="write"/>
+<rect data-op="W" x="554.468" y="1774.6" width="5.412" height="26.8" class="write"/>
+<rect data-op="W" x="560.433" y="1774.6" width="5.272" height="26.8" class="write"/>
+<rect data-op="W" x="566.241" y="1774.6" width="27.134" height="26.8" class="write"/>
+<rect data-op="B" x="593.375" y="1774.6" width="76.536" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="669.911" y="1774.6" width="49.596" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="719.508" y="1774.6" width="182.426" height="26.8" fill="url(#back)"/>
+</g>
+<g id="s7-t4"><text x="56" y="1822" text-anchor="end">T4</text><rect class="lane" x="68" y="1802.45" width="907" height="27.1"/>
+<rect data-op="W" x="76.074" y="1802.6" width="2.302" height="26.8" class="write"/>
+<rect data-op="W" x="83.138" y="1802.6" width="2.38" height="26.8" class="write"/>
+<rect data-op="W" x="106.661" y="1802.6" width="2.512" height="26.8" class="write"/>
+<rect data-op="W" x="116.283" y="1802.6" width="2.418" height="26.8" class="write"/>
+<rect data-op="W" x="134.965" y="1802.6" width="2.376" height="26.8" class="write"/>
+<rect data-op="W" x="144.584" y="1802.6" width="2.248" height="26.8" class="write"/>
+<rect data-op="W" x="153.814" y="1802.6" width="2.224" height="26.8" class="write"/>
+<rect data-op="W" x="163.118" y="1802.6" width="2.353" height="26.8" class="write"/>
+<rect data-op="W" x="190.344" y="1802.6" width="2.181" height="26.8" class="write"/>
+<rect data-op="W" x="199.959" y="1802.6" width="2.469" height="26.8" class="write"/>
+<rect data-op="W" x="209.306" y="1802.6" width="2.577" height="26.8" class="write"/>
+<rect data-op="W" x="219.006" y="1802.6" width="2.364" height="26.8" class="write"/>
+<rect data-op="W" x="228.613" y="1802.6" width="2.663" height="26.8" class="write"/>
+<rect data-op="W" x="238.472" y="1802.6" width="2.131" height="26.8" class="write"/>
+<rect data-op="W" x="248.106" y="1802.6" width="2.485" height="26.8" class="write"/>
+<rect data-op="B" x="250.591" y="1802.6" width="13.585" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="269.299" y="1802.6" width="17.468" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="294.919" y="1802.6" width="18.166" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="331.724" y="1802.6" width="37.494" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="373.967" y="1802.6" width="17.596" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="395.69" y="1802.6" width="21.022" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="416.712" y="1802.6" width="31.105" height="26.8" class="write"/>
+<rect data-op="W" x="448.424" y="1802.6" width="8.3" height="26.8" class="write"/>
+<rect data-op="W" x="457.253" y="1802.6" width="8.409" height="26.8" class="write"/>
+<rect data-op="W" x="466.348" y="1802.6" width="8.019" height="26.8" class="write"/>
+<rect data-op="W" x="474.982" y="1802.6" width="8.276" height="26.8" class="write"/>
+<rect data-op="W" x="483.788" y="1802.6" width="24.876" height="26.8" class="write"/>
+<rect data-op="B" x="508.664" y="1802.6" width="45.548" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="566.046" y="1802.6" width="27.329" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="593.375" y="1802.6" width="76.536" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="669.911" y="1802.6" width="49.596" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="719.508" y="1802.6" width="182.426" height="26.8" fill="url(#back)"/>
+</g>
+<g id="s7-t5"><text x="56" y="1850" text-anchor="end">T5</text><rect class="lane" x="68" y="1830.45" width="907" height="27.1"/>
+<rect data-op="W" x="250.591" y="1830.6" width="6.202" height="26.8" class="write"/>
+<rect data-op="W" x="257.446" y="1830.6" width="6.49" height="26.8" class="write"/>
+<rect data-op="W" x="264.58" y="1830.6" width="2.126" height="26.8" class="write"/>
+<rect data-op="W" x="267.282" y="1830.6" width="1.933" height="26.8" class="write"/>
+<rect data-op="W" x="269.758" y="1830.6" width="7.88" height="26.8" class="write"/>
+<rect data-op="W" x="278.15" y="1830.6" width="8.423" height="26.8" class="write"/>
+<rect data-op="W" x="287.085" y="1830.6" width="1.428" height="26.8" class="write"/>
+<rect data-op="W" x="289.003" y="1830.6" width="1.802" height="26.8" class="write"/>
+<rect data-op="W" x="291.269" y="1830.6" width="1.398" height="26.8" class="write"/>
+<rect data-op="W" x="293.226" y="1830.6" width="1.413" height="26.8" class="write"/>
+<rect data-op="W" x="295.228" y="1830.6" width="8.594" height="26.8" class="write"/>
+<rect data-op="W" x="304.327" y="1830.6" width="8.609" height="26.8" class="write"/>
+<rect data-op="W" x="313.465" y="1830.6" width="1.335" height="26.8" class="write"/>
+<rect data-op="W" x="315.25" y="1830.6" width="1.522" height="26.8" class="write"/>
+<rect data-op="W" x="317.362" y="1830.6" width="1.235" height="26.8" class="write"/>
+<rect data-op="W" x="319.14" y="1830.6" width="1.165" height="26.8" class="write"/>
+<rect data-op="W" x="320.77" y="1830.6" width="1.483" height="26.8" class="write"/>
+<rect data-op="W" x="322.789" y="1830.6" width="1.403" height="26.8" class="write"/>
+<rect data-op="W" x="324.663" y="1830.6" width="1.727" height="26.8" class="write"/>
+<rect data-op="W" x="327.095" y="1830.6" width="0.892" height="26.8" class="write"/>
+<rect data-op="W" x="328.498" y="1830.6" width="1.403" height="26.8" class="write"/>
+<rect data-op="W" x="330.41" y="1830.6" width="1.313" height="26.8" class="write"/>
+<rect data-op="B" x="331.724" y="1830.6" width="63.966" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="399.895" y="1830.6" width="16.818" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="416.712" y="1830.6" width="91.951" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="508.664" y="1830.6" width="84.712" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="593.375" y="1830.6" width="53.022" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="669.911" y="1830.6" width="49.596" height="26.8" class="write"/>
+<rect data-op="B" x="719.508" y="1830.6" width="182.426" height="26.8" fill="url(#back)"/>
+</g>
+<g id="s7-t6"><text x="56" y="1878" text-anchor="end">T6</text><rect class="lane" x="68" y="1858.45" width="907" height="27.1"/>
+<rect data-op="F" x="68" y="1858.6" width="181.037" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.419" d="M252.372 1872H321.9"/>
+<g data-op="C" class="change"><circle cx="326.15" cy="1872" r="2.8"/><circle cx="333.65" cy="1872" r="2.8"/><circle cx="341.15" cy="1872" r="2.8"/><circle cx="348.65" cy="1872" r="2.8"/></g>
+</g>
+<text x="68" y="1909" class="axis" text-anchor="middle">0</text>
+<path d="M68 1718v168" class="grid"/>
+<path d="M128 1718v168" class="grid"/>
+<text x="188" y="1909" class="axis" text-anchor="middle">2</text>
+<path d="M188 1718v168" class="grid"/>
+<path d="M248 1718v168" class="grid"/>
+<text x="308" y="1909" class="axis" text-anchor="middle">4</text>
+<path d="M308 1718v168" class="grid"/>
+<path d="M368 1718v168" class="grid"/>
+<text x="428" y="1909" class="axis" text-anchor="middle">6</text>
+<path d="M428 1718v168" class="grid"/>
+<path d="M488 1718v168" class="grid"/>
+<text x="548" y="1909" class="axis" text-anchor="middle">8</text>
+<path d="M548 1718v168" class="grid"/>
+<path d="M608 1718v168" class="grid"/>
+<text x="668" y="1909" class="axis" text-anchor="middle">10</text>
+<path d="M668 1718v168" class="grid"/>
+<path d="M728 1718v168" class="grid"/>
+<text x="788" y="1909" class="axis" text-anchor="middle">12</text>
+<path d="M788 1718v168" class="grid"/>
+<path d="M848 1718v168" class="grid"/>
+<text x="908" y="1909" class="axis" text-anchor="middle">14</text>
+<path d="M908 1718v168" class="grid"/>
+<path d="M968 1718v168" class="grid"/>
+<text x="1028" y="1909" class="axis" text-anchor="middle">16</text>
+<path d="M1028 1718v168" class="grid"/>
+<path d="M1088 1718v168" class="grid"/>
+<text x="1148" y="1909" class="axis" text-anchor="middle">18</text>
+<path d="M1148 1718v168" class="grid"/>
+<path d="M1208 1718v168" class="grid"/>
+<text x="1268" y="1909" class="axis" text-anchor="middle">20</text>
+<path d="M1268 1718v168" class="grid"/>
+<path d="M975 1718v168" class="end"/></g>
+<g id="scheme-8"><text x="15" y="1967" class="title">8　反向读取的级联合并</text><text x="1272" y="1967" text-anchor="end">15 分 49 秒</text>
+<g id="s8-t1"><text x="56" y="2014" text-anchor="end">T1</text><rect class="lane" x="68" y="1994.45" width="949" height="27.1"/>
+<rect data-op="W" x="68.272" y="1994.6" width="3.019" height="26.8" class="write"/>
+<rect data-op="W" x="78.727" y="1994.6" width="2.518" height="26.8" class="write"/>
+<rect data-op="W" x="83.782" y="1994.6" width="2.327" height="26.8" class="write"/>
+<rect data-op="W" x="91.307" y="1994.6" width="2.599" height="26.8" class="write"/>
+<rect data-op="W" x="145.109" y="1994.6" width="2.444" height="26.8" class="write"/>
+<rect data-op="W" x="148.213" y="1994.6" width="2.246" height="26.8" class="write"/>
+<rect data-op="W" x="150.893" y="1994.6" width="1.85" height="26.8" class="write"/>
+<rect data-op="W" x="153.272" y="1994.6" width="2.191" height="26.8" class="write"/>
+<rect data-op="W" x="156.139" y="1994.6" width="2.082" height="26.8" class="write"/>
+<rect data-op="W" x="158.672" y="1994.6" width="1.911" height="26.8" class="write"/>
+<rect data-op="W" x="160.972" y="1994.6" width="2.312" height="26.8" class="write"/>
+<rect data-op="W" x="185.953" y="1994.6" width="2.588" height="26.8" class="write"/>
+<rect data-op="W" x="188.96" y="1994.6" width="1.904" height="26.8" class="write"/>
+<rect data-op="W" x="191.3" y="1994.6" width="1.88" height="26.8" class="write"/>
+<rect data-op="W" x="193.646" y="1994.6" width="1.833" height="26.8" class="write"/>
+<rect data-op="W" x="196.008" y="1994.6" width="2.106" height="26.8" class="write"/>
+<rect data-op="W" x="198.72" y="1994.6" width="2.23" height="26.8" class="write"/>
+<rect data-op="W" x="201.416" y="1994.6" width="1.865" height="26.8" class="write"/>
+<rect data-op="W" x="203.748" y="1994.6" width="1.864" height="26.8" class="write"/>
+<rect data-op="W" x="206.078" y="1994.6" width="2.052" height="26.8" class="write"/>
+<rect data-op="W" x="236.379" y="1994.6" width="2.696" height="26.8" class="write"/>
+<rect data-op="B" x="251.691" y="1994.6" width="99.578" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="356.995" y="1994.6" width="47.738" height="26.8" fill="url(#back)"/>
+<path data-op="R" class="short" d="M404.732 2008H408.392"/>
+<rect data-op="F" x="411.507" y="1994.6" width="91.112" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M502.619 2008H506.826"/>
+<rect data-op="W" x="506.826" y="1994.6" width="18.954" height="26.8" class="write"/>
+<rect data-op="W" x="526.387" y="1994.6" width="17.483" height="26.8" class="write"/>
+<rect data-op="W" x="544.555" y="1994.6" width="17.483" height="26.8" class="write"/>
+<rect data-op="B" x="597.704" y="1994.6" width="56.692" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="657.511" y="1994.6" width="52.643" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="710.155" y="1994.6" width="41.663" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="760.773" y="1994.6" width="183.161" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.392" d="M947.255 2008H1016.5"/>
+</g>
+<g id="s8-t2"><text x="56" y="2042" text-anchor="end">T2</text><rect class="lane" x="68" y="2022.45" width="949" height="27.1"/>
+<rect data-op="W" x="71.291" y="2022.6" width="2.409" height="26.8" class="write"/>
+<rect data-op="W" x="81.245" y="2022.6" width="2.537" height="26.8" class="write"/>
+<rect data-op="W" x="88.952" y="2022.6" width="2.355" height="26.8" class="write"/>
+<rect data-op="W" x="114.591" y="2022.6" width="2.408" height="26.8" class="write"/>
+<rect data-op="W" x="117.528" y="2022.6" width="2.113" height="26.8" class="write"/>
+<rect data-op="W" x="120.247" y="2022.6" width="1.803" height="26.8" class="write"/>
+<rect data-op="W" x="122.735" y="2022.6" width="2.237" height="26.8" class="write"/>
+<rect data-op="W" x="163.284" y="2022.6" width="2.272" height="26.8" class="write"/>
+<rect data-op="W" x="166.24" y="2022.6" width="2.044" height="26.8" class="write"/>
+<rect data-op="W" x="168.812" y="2022.6" width="1.849" height="26.8" class="write"/>
+<rect data-op="W" x="171.097" y="2022.6" width="2.245" height="26.8" class="write"/>
+<rect data-op="W" x="173.948" y="2022.6" width="2.184" height="26.8" class="write"/>
+<rect data-op="W" x="176.505" y="2022.6" width="1.903" height="26.8" class="write"/>
+<rect data-op="W" x="178.891" y="2022.6" width="2.059" height="26.8" class="write"/>
+<rect data-op="W" x="181.633" y="2022.6" width="1.81" height="26.8" class="write"/>
+<rect data-op="W" x="184.041" y="2022.6" width="1.912" height="26.8" class="write"/>
+<rect data-op="W" x="234.083" y="2022.6" width="2.296" height="26.8" class="write"/>
+<rect data-op="W" x="239.075" y="2022.6" width="2.483" height="26.8" class="write"/>
+<rect data-op="W" x="242.241" y="2022.6" width="2.27" height="26.8" class="write"/>
+<rect data-op="W" x="244.884" y="2022.6" width="1.88" height="26.8" class="write"/>
+<rect data-op="W" x="247.292" y="2022.6" width="1.802" height="26.8" class="write"/>
+<rect data-op="W" x="249.623" y="2022.6" width="2.068" height="26.8" class="write"/>
+<rect data-op="B" x="251.691" y="2022.6" width="99.578" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="367.118" y="2022.6" width="37.614" height="26.8" fill="url(#back)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 3.137" d="M406.426 2036H411.007"/>
+<rect data-op="F" x="411.507" y="2022.6" width="91.112" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="506.826" y="2022.6" width="55.213" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M562.038 2036H567.801"/>
+<rect data-op="W" x="567.801" y="2022.6" width="13.083" height="26.8" class="write"/>
+<rect data-op="W" x="581.467" y="2022.6" width="12.966" height="26.8" class="write"/>
+<rect data-op="B" x="597.704" y="2022.6" width="56.692" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="657.511" y="2022.6" width="52.643" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="710.155" y="2022.6" width="41.663" height="26.8" class="write"/>
+<rect data-op="B" x="760.773" y="2022.6" width="183.161" height="26.8" fill="url(#back)"/>
+</g>
+<g id="s8-t3"><text x="56" y="2070" text-anchor="end">T3</text><rect class="lane" x="68" y="2050.45" width="949" height="27.1"/>
+<rect data-op="W" x="73.7" y="2050.6" width="2.595" height="26.8" class="write"/>
+<rect data-op="W" x="86.109" y="2050.6" width="2.844" height="26.8" class="write"/>
+<rect data-op="W" x="99.605" y="2050.6" width="2.708" height="26.8" class="write"/>
+<rect data-op="W" x="102.686" y="2050.6" width="1.873" height="26.8" class="write"/>
+<rect data-op="W" x="105.104" y="2050.6" width="1.725" height="26.8" class="write"/>
+<rect data-op="W" x="124.972" y="2050.6" width="2.343" height="26.8" class="write"/>
+<rect data-op="W" x="129.972" y="2050.6" width="2.567" height="26.8" class="write"/>
+<rect data-op="W" x="133.068" y="2050.6" width="1.826" height="26.8" class="write"/>
+<rect data-op="W" x="135.377" y="2050.6" width="2.14" height="26.8" class="write"/>
+<rect data-op="W" x="208.13" y="2050.6" width="2.502" height="26.8" class="write"/>
+<rect data-op="W" x="211.253" y="2050.6" width="2.168" height="26.8" class="write"/>
+<rect data-op="W" x="213.81" y="2050.6" width="1.919" height="26.8" class="write"/>
+<rect data-op="W" x="216.165" y="2050.6" width="2.704" height="26.8" class="write"/>
+<rect data-op="W" x="219.241" y="2050.6" width="1.881" height="26.8" class="write"/>
+<rect data-op="W" x="221.651" y="2050.6" width="1.88" height="26.8" class="write"/>
+<rect data-op="W" x="223.904" y="2050.6" width="2.261" height="26.8" class="write"/>
+<rect data-op="W" x="226.864" y="2050.6" width="2.052" height="26.8" class="write"/>
+<rect data-op="W" x="229.397" y="2050.6" width="1.904" height="26.8" class="write"/>
+<rect data-op="W" x="231.674" y="2050.6" width="2.408" height="26.8" class="write"/>
+<rect data-op="B" x="251.691" y="2050.6" width="99.578" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="351.268" y="2050.6" width="53.464" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="411.507" y="2050.6" width="22.396" height="26.8" class="write"/>
+<rect data-op="W" x="434.433" y="2050.6" width="22.047" height="26.8" class="write"/>
+<rect data-op="W" x="457.064" y="2050.6" width="22.544" height="26.8" class="write"/>
+<rect data-op="W" x="480.153" y="2050.6" width="22.466" height="26.8" class="write"/>
+<rect data-op="B" x="597.704" y="2050.6" width="56.692" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="657.511" y="2050.6" width="52.643" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="710.155" y="2050.6" width="41.663" height="26.8" fill="url(#back)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 4.227" d="M754.057 2064H760.273"/>
+<rect data-op="F" x="760.773" y="2050.6" width="183.161" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 3.114" d="M945.615 2064H950.161"/>
+</g>
+<g id="s8-t4"><text x="56" y="2098" text-anchor="end">T4</text><rect class="lane" x="68" y="2078.45" width="949" height="27.1"/>
+<rect data-op="W" x="76.295" y="2078.6" width="2.432" height="26.8" class="write"/>
+<rect data-op="W" x="93.914" y="2078.6" width="2.961" height="26.8" class="write"/>
+<rect data-op="W" x="97.247" y="2078.6" width="2.358" height="26.8" class="write"/>
+<rect data-op="W" x="106.828" y="2078.6" width="2.394" height="26.8" class="write"/>
+<rect data-op="W" x="109.765" y="2078.6" width="2.021" height="26.8" class="write"/>
+<rect data-op="W" x="112.493" y="2078.6" width="2.098" height="26.8" class="write"/>
+<rect data-op="W" x="127.315" y="2078.6" width="2.658" height="26.8" class="write"/>
+<rect data-op="W" x="137.517" y="2078.6" width="2.412" height="26.8" class="write"/>
+<rect data-op="W" x="140.544" y="2078.6" width="2.09" height="26.8" class="write"/>
+<rect data-op="W" x="143.177" y="2078.6" width="1.931" height="26.8" class="write"/>
+<rect data-op="B" x="251.691" y="2078.6" width="99.578" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="351.268" y="2078.6" width="2.861" height="26.8" class="write"/>
+<rect data-op="W" x="354.674" y="2078.6" width="2.578" height="26.8" class="write"/>
+<rect data-op="W" x="357.774" y="2078.6" width="3.504" height="26.8" class="write"/>
+<rect data-op="W" x="361.862" y="2078.6" width="5.241" height="26.8" class="write"/>
+<rect data-op="W" x="367.75" y="2078.6" width="7.148" height="26.8" class="write"/>
+<rect data-op="W" x="375.444" y="2078.6" width="6.876" height="26.8" class="write"/>
+<rect data-op="W" x="382.818" y="2078.6" width="7.274" height="26.8" class="write"/>
+<rect data-op="W" x="390.675" y="2078.6" width="6.261" height="26.8" class="write"/>
+<rect data-op="W" x="397.482" y="2078.6" width="7.25" height="26.8" class="write"/>
+<rect data-op="B" x="411.507" y="2078.6" width="91.112" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="506.826" y="2078.6" width="55.213" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="567.801" y="2078.6" width="26.632" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="597.704" y="2078.6" width="56.692" height="26.8" class="write"/>
+<rect data-op="B" x="760.773" y="2078.6" width="183.161" height="26.8" fill="url(#back)"/>
+</g>
+<g id="s8-t5"><text x="56" y="2126" text-anchor="end">T5</text><rect class="lane" x="68" y="2106.45" width="949" height="27.1"/>
+<rect data-op="W" x="251.691" y="2106.6" width="9.371" height="26.8" class="write"/>
+<rect data-op="W" x="261.652" y="2106.6" width="9.448" height="26.8" class="write"/>
+<rect data-op="W" x="271.644" y="2106.6" width="9.395" height="26.8" class="write"/>
+<rect data-op="W" x="281.552" y="2106.6" width="9.207" height="26.8" class="write"/>
+<rect data-op="W" x="291.326" y="2106.6" width="9.449" height="26.8" class="write"/>
+<rect data-op="W" x="301.428" y="2106.6" width="9.38" height="26.8" class="write"/>
+<rect data-op="W" x="311.397" y="2106.6" width="9.44" height="26.8" class="write"/>
+<rect data-op="W" x="321.499" y="2106.6" width="9.594" height="26.8" class="write"/>
+<rect data-op="W" x="331.497" y="2106.6" width="9.17" height="26.8" class="write"/>
+<rect data-op="W" x="341.193" y="2106.6" width="10.075" height="26.8" class="write"/>
+<rect data-op="B" x="411.507" y="2106.6" width="91.112" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="506.826" y="2106.6" width="55.213" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="567.801" y="2106.6" width="26.632" height="26.8" fill="url(#back)"/>
+<path data-op="R" class="short" d="M594.433 2120H597.704"/>
+<rect data-op="F" x="597.704" y="2106.6" width="56.692" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M654.396 2120H657.511"/>
+<rect data-op="W" x="657.511" y="2106.6" width="52.643" height="26.8" class="write"/>
+<rect data-op="B" x="760.773" y="2106.6" width="183.161" height="26.8" fill="url(#back)"/>
+</g>
+<g id="s8-t6"><text x="56" y="2154" text-anchor="end">T6</text><rect class="lane" x="68" y="2134.45" width="949" height="27.1"/>
+<rect data-op="F" x="68" y="2134.6" width="181.514" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.376" d="M252.827 2148H321.9"/>
+<g data-op="C" class="change"><circle cx="326.15" cy="2148" r="2.8"/><circle cx="333.65" cy="2148" r="2.8"/><circle cx="341.15" cy="2148" r="2.8"/><circle cx="348.65" cy="2148" r="2.8"/></g>
+</g>
+<text x="68" y="2185" class="axis" text-anchor="middle">0</text>
+<path d="M68 1994v168" class="grid"/>
+<path d="M128 1994v168" class="grid"/>
+<text x="188" y="2185" class="axis" text-anchor="middle">2</text>
+<path d="M188 1994v168" class="grid"/>
+<path d="M248 1994v168" class="grid"/>
+<text x="308" y="2185" class="axis" text-anchor="middle">4</text>
+<path d="M308 1994v168" class="grid"/>
+<path d="M368 1994v168" class="grid"/>
+<text x="428" y="2185" class="axis" text-anchor="middle">6</text>
+<path d="M428 1994v168" class="grid"/>
+<path d="M488 1994v168" class="grid"/>
+<text x="548" y="2185" class="axis" text-anchor="middle">8</text>
+<path d="M548 1994v168" class="grid"/>
+<path d="M608 1994v168" class="grid"/>
+<text x="668" y="2185" class="axis" text-anchor="middle">10</text>
+<path d="M668 1994v168" class="grid"/>
+<path d="M728 1994v168" class="grid"/>
+<text x="788" y="2185" class="axis" text-anchor="middle">12</text>
+<path d="M788 1994v168" class="grid"/>
+<path d="M848 1994v168" class="grid"/>
+<text x="908" y="2185" class="axis" text-anchor="middle">14</text>
+<path d="M908 1994v168" class="grid"/>
+<path d="M968 1994v168" class="grid"/>
+<text x="1028" y="2185" class="axis" text-anchor="middle">16</text>
+<path d="M1028 1994v168" class="grid"/>
+<path d="M1088 1994v168" class="grid"/>
+<text x="1148" y="2185" class="axis" text-anchor="middle">18</text>
+<path d="M1148 1994v168" class="grid"/>
+<path d="M1208 1994v168" class="grid"/>
+<text x="1268" y="2185" class="axis" text-anchor="middle">20</text>
+<path d="M1268 1994v168" class="grid"/>
+<path d="M1017 1994v168" class="end"/></g>
+<g id="scheme-9"><text x="15" y="2243" class="title">9　反向读取的振荡排序</text><text x="1272" y="2243" text-anchor="end">15 分 28 秒</text>
+<g id="s9-t1"><text x="56" y="2290" text-anchor="end">T1</text><rect class="lane" x="68" y="2270.45" width="928" height="27.1"/>
+<rect data-op="W" x="85.687" y="2270.6" width="8.571" height="26.8" class="write"/>
+<rect data-op="W" x="98.918" y="2270.6" width="2.197" height="26.8" class="write"/>
+<rect data-op="B" x="101.115" y="2270.6" width="8.493" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="112.997" y="2270.6" width="2.073" height="26.8" class="write"/>
+<rect data-op="B" x="117.4" y="2270.6" width="7.947" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="126.236" y="2270.6" width="2.36" height="26.8" class="write"/>
+<rect data-op="B" x="133.139" y="2270.6" width="8.415" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="156.437" y="2270.6" width="8.259" height="26.8" class="write"/>
+<rect data-op="W" x="170.205" y="2270.6" width="1.971" height="26.8" class="write"/>
+<rect data-op="B" x="172.176" y="2270.6" width="7.948" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="183.509" y="2270.6" width="1.92" height="26.8" class="write"/>
+<rect data-op="B" x="187.76" y="2270.6" width="8.415" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="196.175" y="2270.6" width="33.271" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="230.014" y="2270.6" width="2.914" height="26.8" class="write"/>
+<rect data-op="B" x="244.639" y="2270.6" width="8.338" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="260.301" y="2270.6" width="7.792" height="26.8" class="write"/>
+<rect data-op="W" x="274.1" y="2270.6" width="1.707" height="26.8" class="write"/>
+<rect data-op="B" x="275.807" y="2270.6" width="8.57" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="284.377" y="2270.6" width="33.505" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="321.166" y="2270.6" width="2.661" height="26.8" class="write"/>
+<rect data-op="W" x="326.543" y="2270.6" width="2.555" height="26.8" class="write"/>
+<rect data-op="B" x="333.31" y="2270.6" width="7.09" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="347.413" y="2270.6" width="8.259" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="363.463" y="2270.6" width="8.181" height="26.8" class="write"/>
+<rect data-op="B" x="371.644" y="2270.6" width="33.583" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="411.071" y="2270.6" width="2.598" height="26.8" class="write"/>
+<rect data-op="W" x="416.284" y="2270.6" width="2.618" height="26.8" class="write"/>
+<rect data-op="B" x="420.577" y="2270.6" width="7.791" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="429.342" y="2270.6" width="2.653" height="26.8" class="write"/>
+<rect data-op="B" x="436.238" y="2270.6" width="7.87" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="451.9" y="2270.6" width="8.181" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="460.081" y="2270.6" width="34.128" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="507.72" y="2270.6" width="1.215" height="26.8" class="write"/>
+<rect data-op="B" x="508.935" y="2270.6" width="8.493" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="520.685" y="2270.6" width="2.521" height="26.8" class="write"/>
+<rect data-op="B" x="525.064" y="2270.6" width="7.87" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="534.134" y="2270.6" width="2.291" height="26.8" class="write"/>
+<rect data-op="B" x="540.57" y="2270.6" width="7.87" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="563.945" y="2270.6" width="8.571" height="26.8" class="write"/>
+<rect data-op="W" x="578.01" y="2270.6" width="1.83" height="26.8" class="write"/>
+<rect data-op="B" x="579.84" y="2270.6" width="8.338" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="590.905" y="2270.6" width="27.505" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="634.928" y="2270.6" width="91.977" height="26.8" class="write"/>
+<rect data-op="B" x="740.092" y="2270.6" width="182.841" height="26.8" fill="url(#back)"/>
+</g>
+<g id="s9-t2"><text x="56" y="2318" text-anchor="end">T2</text><rect class="lane" x="68" y="2298.45" width="928" height="27.1"/>
+<rect data-op="W" x="68.171" y="2298.6" width="2.836" height="26.8" class="write"/>
+<rect data-op="B" x="85.687" y="2298.6" width="8.571" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="101.115" y="2298.6" width="8.493" height="26.8" class="write"/>
+<rect data-op="W" x="115.07" y="2298.6" width="2.33" height="26.8" class="write"/>
+<rect data-op="B" x="117.4" y="2298.6" width="7.947" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="128.596" y="2298.6" width="2.088" height="26.8" class="write"/>
+<rect data-op="B" x="133.139" y="2298.6" width="8.415" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="141.858" y="2298.6" width="2.762" height="26.8" class="write"/>
+<rect data-op="B" x="156.437" y="2298.6" width="8.259" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="172.176" y="2298.6" width="7.948" height="26.8" class="write"/>
+<rect data-op="W" x="185.429" y="2298.6" width="2.33" height="26.8" class="write"/>
+<rect data-op="B" x="187.76" y="2298.6" width="8.415" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="196.175" y="2298.6" width="33.271" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="232.928" y="2298.6" width="2.427" height="26.8" class="write"/>
+<rect data-op="W" x="237.724" y="2298.6" width="2.166" height="26.8" class="write"/>
+<rect data-op="B" x="244.639" y="2298.6" width="8.338" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="260.301" y="2298.6" width="7.792" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="275.807" y="2298.6" width="8.57" height="26.8" class="write"/>
+<rect data-op="B" x="284.377" y="2298.6" width="33.505" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="323.827" y="2298.6" width="2.715" height="26.8" class="write"/>
+<rect data-op="W" x="329.098" y="2298.6" width="2.384" height="26.8" class="write"/>
+<rect data-op="B" x="333.31" y="2298.6" width="7.09" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="341.281" y="2298.6" width="2.209" height="26.8" class="write"/>
+<rect data-op="B" x="347.413" y="2298.6" width="8.259" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="363.463" y="2298.6" width="8.181" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="371.644" y="2298.6" width="33.583" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="418.902" y="2298.6" width="1.675" height="26.8" class="write"/>
+<rect data-op="B" x="420.577" y="2298.6" width="7.791" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="431.996" y="2298.6" width="2.283" height="26.8" class="write"/>
+<rect data-op="B" x="436.238" y="2298.6" width="7.87" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="445.214" y="2298.6" width="2.72" height="26.8" class="write"/>
+<rect data-op="B" x="451.9" y="2298.6" width="8.181" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="460.081" y="2298.6" width="34.128" height="26.8" class="write"/>
+<rect data-op="W" x="508.935" y="2298.6" width="8.493" height="26.8" class="write"/>
+<rect data-op="W" x="523.206" y="2298.6" width="1.858" height="26.8" class="write"/>
+<rect data-op="B" x="525.064" y="2298.6" width="7.87" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="536.425" y="2298.6" width="2.294" height="26.8" class="write"/>
+<rect data-op="B" x="540.57" y="2298.6" width="7.87" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="549.39" y="2298.6" width="2.509" height="26.8" class="write"/>
+<rect data-op="B" x="563.945" y="2298.6" width="8.571" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="579.84" y="2298.6" width="8.338" height="26.8" class="write"/>
+<rect data-op="B" x="590.905" y="2298.6" width="27.505" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="626.591" y="2298.6" width="8.337" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="634.928" y="2298.6" width="91.977" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="740.092" y="2298.6" width="182.841" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.392" d="M926.255 2312H995.5"/>
+</g>
+<g id="s9-t3"><text x="56" y="2346" text-anchor="end">T3</text><rect class="lane" x="68" y="2326.45" width="928" height="27.1"/>
+<rect data-op="W" x="71.007" y="2326.6" width="2.435" height="26.8" class="write"/>
+<rect data-op="W" x="78.211" y="2326.6" width="2.416" height="26.8" class="write"/>
+<rect data-op="B" x="85.687" y="2326.6" width="8.571" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="101.115" y="2326.6" width="8.493" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="117.4" y="2326.6" width="7.947" height="26.8" class="write"/>
+<rect data-op="W" x="130.685" y="2326.6" width="2.454" height="26.8" class="write"/>
+<rect data-op="B" x="133.139" y="2326.6" width="8.415" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="144.62" y="2326.6" width="2.368" height="26.8" class="write"/>
+<rect data-op="W" x="149.331" y="2326.6" width="2.465" height="26.8" class="write"/>
+<rect data-op="B" x="156.437" y="2326.6" width="8.259" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="172.176" y="2326.6" width="7.948" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="187.76" y="2326.6" width="8.415" height="26.8" class="write"/>
+<rect data-op="B" x="196.175" y="2326.6" width="33.271" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="235.355" y="2326.6" width="2.368" height="26.8" class="write"/>
+<rect data-op="W" x="239.89" y="2326.6" width="2.368" height="26.8" class="write"/>
+<rect data-op="B" x="244.639" y="2326.6" width="8.338" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="253.935" y="2326.6" width="2.26" height="26.8" class="write"/>
+<rect data-op="B" x="260.301" y="2326.6" width="7.792" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="275.807" y="2326.6" width="8.57" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="284.377" y="2326.6" width="33.505" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="331.483" y="2326.6" width="1.827" height="26.8" class="write"/>
+<rect data-op="B" x="333.31" y="2326.6" width="7.09" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="343.49" y="2326.6" width="1.936" height="26.8" class="write"/>
+<rect data-op="B" x="347.413" y="2326.6" width="8.259" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="356.794" y="2326.6" width="2.618" height="26.8" class="write"/>
+<rect data-op="B" x="363.463" y="2326.6" width="8.181" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="371.644" y="2326.6" width="33.583" height="26.8" class="write"/>
+<rect data-op="W" x="420.577" y="2326.6" width="7.791" height="26.8" class="write"/>
+<rect data-op="W" x="434.279" y="2326.6" width="1.959" height="26.8" class="write"/>
+<rect data-op="B" x="436.238" y="2326.6" width="7.87" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="447.934" y="2326.6" width="2.411" height="26.8" class="write"/>
+<rect data-op="B" x="451.9" y="2326.6" width="8.181" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="460.081" y="2326.6" width="34.128" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="494.832" y="2326.6" width="2.809" height="26.8" class="write"/>
+<rect data-op="B" x="508.935" y="2326.6" width="8.493" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="525.064" y="2326.6" width="7.87" height="26.8" class="write"/>
+<rect data-op="W" x="538.72" y="2326.6" width="1.85" height="26.8" class="write"/>
+<rect data-op="B" x="540.57" y="2326.6" width="7.87" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="551.899" y="2326.6" width="2.338" height="26.8" class="write"/>
+<rect data-op="W" x="557.018" y="2326.6" width="2.673" height="26.8" class="write"/>
+<rect data-op="B" x="563.945" y="2326.6" width="8.571" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="579.84" y="2326.6" width="8.338" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="588.178" y="2326.6" width="2.727" height="26.8" class="write"/>
+<rect data-op="B" x="590.905" y="2326.6" width="27.505" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="618.41" y="2326.6" width="8.181" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="626.591" y="2326.6" width="8.337" height="26.8" class="write"/>
+<rect data-op="B" x="634.928" y="2326.6" width="91.977" height="26.8" fill="url(#back)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.344" d="M730.202 2340H739.592"/>
+<rect data-op="F" x="740.092" y="2326.6" width="182.841" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.906" d="M926.512 2340H936.746"/>
+</g>
+<g id="s9-t4"><text x="56" y="2374" text-anchor="end">T4</text><rect class="lane" x="68" y="2354.45" width="928" height="27.1"/>
+<rect data-op="W" x="73.442" y="2354.6" width="2.341" height="26.8" class="write"/>
+<rect data-op="W" x="80.627" y="2354.6" width="2.477" height="26.8" class="write"/>
+<rect data-op="B" x="85.687" y="2354.6" width="8.571" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="94.858" y="2354.6" width="2.119" height="26.8" class="write"/>
+<rect data-op="B" x="101.115" y="2354.6" width="8.493" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="117.4" y="2354.6" width="7.947" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="133.139" y="2354.6" width="8.415" height="26.8" class="write"/>
+<rect data-op="W" x="146.989" y="2354.6" width="2.342" height="26.8" class="write"/>
+<rect data-op="W" x="151.796" y="2354.6" width="2.337" height="26.8" class="write"/>
+<rect data-op="B" x="156.437" y="2354.6" width="8.259" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="165.779" y="2354.6" width="2.049" height="26.8" class="write"/>
+<rect data-op="B" x="172.176" y="2354.6" width="7.948" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="187.76" y="2354.6" width="8.415" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="196.175" y="2354.6" width="33.271" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="242.259" y="2354.6" width="2.38" height="26.8" class="write"/>
+<rect data-op="B" x="244.639" y="2354.6" width="8.338" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="256.195" y="2354.6" width="2.068" height="26.8" class="write"/>
+<rect data-op="B" x="260.301" y="2354.6" width="7.792" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="269.464" y="2354.6" width="2.438" height="26.8" class="write"/>
+<rect data-op="B" x="275.807" y="2354.6" width="8.57" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="284.377" y="2354.6" width="33.505" height="26.8" class="write"/>
+<rect data-op="W" x="333.31" y="2354.6" width="7.09" height="26.8" class="write"/>
+<rect data-op="W" x="345.426" y="2354.6" width="1.987" height="26.8" class="write"/>
+<rect data-op="B" x="347.413" y="2354.6" width="8.259" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="359.412" y="2354.6" width="2.127" height="26.8" class="write"/>
+<rect data-op="B" x="363.463" y="2354.6" width="8.181" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="371.644" y="2354.6" width="33.583" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="405.944" y="2354.6" width="2.758" height="26.8" class="write"/>
+<rect data-op="B" x="420.577" y="2354.6" width="7.791" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="436.238" y="2354.6" width="7.87" height="26.8" class="write"/>
+<rect data-op="W" x="450.346" y="2354.6" width="1.554" height="26.8" class="write"/>
+<rect data-op="B" x="451.9" y="2354.6" width="8.181" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="460.081" y="2354.6" width="34.128" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="497.642" y="2354.6" width="2.454" height="26.8" class="write"/>
+<rect data-op="W" x="502.609" y="2354.6" width="2.536" height="26.8" class="write"/>
+<rect data-op="B" x="508.935" y="2354.6" width="8.493" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="525.064" y="2354.6" width="7.87" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="540.57" y="2354.6" width="7.87" height="26.8" class="write"/>
+<rect data-op="W" x="554.237" y="2354.6" width="2.781" height="26.8" class="write"/>
+<rect data-op="W" x="559.691" y="2354.6" width="2.637" height="26.8" class="write"/>
+<rect data-op="B" x="563.945" y="2354.6" width="8.571" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="573.319" y="2354.6" width="2.318" height="26.8" class="write"/>
+<rect data-op="B" x="579.84" y="2354.6" width="8.338" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="588.178" y="2354.6" width="2.727" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="590.905" y="2354.6" width="27.505" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="618.41" y="2354.6" width="8.181" height="26.8" class="write"/>
+<rect data-op="B" x="634.928" y="2354.6" width="91.977" height="26.8" fill="url(#back)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.344" d="M730.202 2368H739.592"/>
+<rect data-op="F" x="740.092" y="2354.6" width="182.841" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.906" d="M926.512 2368H936.746"/>
+</g>
+<g id="s9-t5"><text x="56" y="2402" text-anchor="end">T5</text><rect class="lane" x="68" y="2382.45" width="928" height="27.1"/>
+<rect data-op="W" x="75.784" y="2382.6" width="2.427" height="26.8" class="write"/>
+<rect data-op="W" x="83.104" y="2382.6" width="2.582" height="26.8" class="write"/>
+<rect data-op="B" x="85.687" y="2382.6" width="8.571" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="96.977" y="2382.6" width="1.94" height="26.8" class="write"/>
+<rect data-op="B" x="101.115" y="2382.6" width="8.493" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="110.8" y="2382.6" width="2.104" height="26.8" class="write"/>
+<rect data-op="B" x="117.4" y="2382.6" width="7.947" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="133.139" y="2382.6" width="8.415" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="154.134" y="2382.6" width="2.303" height="26.8" class="write"/>
+<rect data-op="B" x="156.437" y="2382.6" width="8.259" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="167.828" y="2382.6" width="2.377" height="26.8" class="write"/>
+<rect data-op="B" x="172.176" y="2382.6" width="7.948" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="181.3" y="2382.6" width="2.209" height="26.8" class="write"/>
+<rect data-op="B" x="187.76" y="2382.6" width="8.415" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="196.175" y="2382.6" width="33.271" height="26.8" class="write"/>
+<rect data-op="W" x="244.639" y="2382.6" width="8.338" height="26.8" class="write"/>
+<rect data-op="W" x="258.263" y="2382.6" width="2.037" height="26.8" class="write"/>
+<rect data-op="B" x="260.301" y="2382.6" width="7.792" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="271.902" y="2382.6" width="2.197" height="26.8" class="write"/>
+<rect data-op="B" x="275.807" y="2382.6" width="8.57" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="284.377" y="2382.6" width="33.505" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="318.794" y="2382.6" width="2.372" height="26.8" class="write"/>
+<rect data-op="B" x="333.31" y="2382.6" width="7.09" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="347.413" y="2382.6" width="8.259" height="26.8" class="write"/>
+<rect data-op="W" x="361.539" y="2382.6" width="1.924" height="26.8" class="write"/>
+<rect data-op="B" x="363.463" y="2382.6" width="8.181" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="371.644" y="2382.6" width="33.583" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="408.702" y="2382.6" width="2.369" height="26.8" class="write"/>
+<rect data-op="W" x="413.67" y="2382.6" width="2.614" height="26.8" class="write"/>
+<rect data-op="B" x="420.577" y="2382.6" width="7.791" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="436.238" y="2382.6" width="7.87" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="451.9" y="2382.6" width="8.181" height="26.8" class="write"/>
+<rect data-op="B" x="460.081" y="2382.6" width="34.128" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="500.096" y="2382.6" width="2.513" height="26.8" class="write"/>
+<rect data-op="W" x="505.145" y="2382.6" width="2.513" height="26.8" class="write"/>
+<rect data-op="B" x="508.935" y="2382.6" width="8.493" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="518.714" y="2382.6" width="1.971" height="26.8" class="write"/>
+<rect data-op="B" x="525.064" y="2382.6" width="7.87" height="26.8" fill="url(#back)"/>
+<rect data-op="B" x="540.57" y="2382.6" width="7.87" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="562.329" y="2382.6" width="1.616" height="26.8" class="write"/>
+<rect data-op="B" x="563.945" y="2382.6" width="8.571" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="575.637" y="2382.6" width="2.372" height="26.8" class="write"/>
+<rect data-op="B" x="579.84" y="2382.6" width="8.338" height="26.8" fill="url(#back)"/>
+<rect data-op="W" x="590.905" y="2382.6" width="27.505" height="26.8" class="write"/>
+<rect data-op="B" x="634.928" y="2382.6" width="91.977" height="26.8" fill="url(#back)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.344" d="M730.202 2396H739.592"/>
+<rect data-op="F" x="740.092" y="2382.6" width="182.841" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.906" d="M926.512 2396H936.746"/>
+</g>
+<g id="s9-t6"><text x="56" y="2430" text-anchor="end">T6</text><rect class="lane" x="68" y="2410.45" width="928" height="27.1"/>
+<rect data-op="F" x="68" y="2410.6" width="14.96" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="94.258" y="2410.6" width="4.675" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="109.608" y="2410.6" width="5.61" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="125.347" y="2410.6" width="5.533" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="141.554" y="2410.6" width="12.623" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="164.696" y="2410.6" width="5.142" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="180.124" y="2410.6" width="6.311" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="229.446" y="2410.6" width="13.323" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="252.977" y="2410.6" width="5.22" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="268.093" y="2410.6" width="5.999" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="317.882" y="2410.6" width="13.558" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="340.4" y="2410.6" width="5.065" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="355.672" y="2410.6" width="5.766" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="405.227" y="2410.6" width="13.48" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="428.368" y="2410.6" width="5.766" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="444.108" y="2410.6" width="6.155" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="494.209" y="2410.6" width="13.09" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="517.428" y="2410.6" width="6.078" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="532.934" y="2410.6" width="5.766" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="548.44" y="2410.6" width="14.025" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="572.516" y="2410.6" width="5.532" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.416" d="M581.381 2424H650.869"/>
+<g data-op="C" class="change"><circle cx="655.119" cy="2424" r="2.8"/><circle cx="662.619" cy="2424" r="2.8"/><circle cx="670.119" cy="2424" r="2.8"/><circle cx="677.619" cy="2424" r="2.8"/></g>
+</g>
+<text x="68" y="2461" class="axis" text-anchor="middle">0</text>
+<path d="M68 2270v168" class="grid"/>
+<path d="M128 2270v168" class="grid"/>
+<text x="188" y="2461" class="axis" text-anchor="middle">2</text>
+<path d="M188 2270v168" class="grid"/>
+<path d="M248 2270v168" class="grid"/>
+<text x="308" y="2461" class="axis" text-anchor="middle">4</text>
+<path d="M308 2270v168" class="grid"/>
+<path d="M368 2270v168" class="grid"/>
+<text x="428" y="2461" class="axis" text-anchor="middle">6</text>
+<path d="M428 2270v168" class="grid"/>
+<path d="M488 2270v168" class="grid"/>
+<text x="548" y="2461" class="axis" text-anchor="middle">8</text>
+<path d="M548 2270v168" class="grid"/>
+<path d="M608 2270v168" class="grid"/>
+<text x="668" y="2461" class="axis" text-anchor="middle">10</text>
+<path d="M668 2270v168" class="grid"/>
+<path d="M728 2270v168" class="grid"/>
+<text x="788" y="2461" class="axis" text-anchor="middle">12</text>
+<path d="M788 2270v168" class="grid"/>
+<path d="M848 2270v168" class="grid"/>
+<text x="908" y="2461" class="axis" text-anchor="middle">14</text>
+<path d="M908 2270v168" class="grid"/>
+<path d="M968 2270v168" class="grid"/>
+<text x="1028" y="2461" class="axis" text-anchor="middle">16</text>
+<path d="M1028 2270v168" class="grid"/>
+<path d="M1088 2270v168" class="grid"/>
+<text x="1148" y="2461" class="axis" text-anchor="middle">18</text>
+<path d="M1148 2270v168" class="grid"/>
+<path d="M1208 2270v168" class="grid"/>
+<text x="1268" y="2461" class="axis" text-anchor="middle">20</text>
+<path d="M1268 2270v168" class="grid"/>
+<path d="M996 2270v168" class="end"/></g>
+<g id="scheme-10"><text x="15" y="2519" class="title">10　正向读取的振荡排序</text><text x="1272" y="2519" text-anchor="end">19 分 18 秒</text>
+<g id="s10-t1"><text x="56" y="2566" text-anchor="end">T1</text><rect class="lane" x="68" y="2546.45" width="1158" height="27.1"/>
+<rect data-op="W" x="69.403" y="2546.6" width="2.229" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M72.037 2560H72.731"/>
+<rect data-op="F" x="80.158" y="2546.6" width="7.95" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M88.109 2560H88.81"/>
+<rect data-op="W" x="89.69" y="2546.6" width="2.066" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M92.037 2560H92.73"/>
+<rect data-op="F" x="98.397" y="2546.6" width="7.326" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M105.723 2560H106.424"/>
+<rect data-op="W" x="109.506" y="2546.6" width="2.265" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M112.161 2560H112.854"/>
+<rect data-op="F" x="116.011" y="2546.6" width="6.547" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M122.557 2560H123.259"/>
+<rect data-op="W" x="128.617" y="2546.6" width="1.785" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M130.725 2560H131.419"/>
+<rect data-op="F" x="132.533" y="2546.6" width="7.95" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M140.484 2560H141.185"/>
+<rect data-op="W" x="148.39" y="2546.6" width="1.781" height="26.8" class="write"/>
+<rect data-op="W" x="150.591" y="2546.6" width="6.485" height="26.8" class="write"/>
+<rect data-op="W" x="157.575" y="2546.6" width="28.268" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.96" d="M189.448 2560H199.762"/>
+<rect data-op="F" x="200.262" y="2546.6" width="7.092" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M207.354 2560H208.057"/>
+<rect data-op="W" x="208.758" y="2546.6" width="2.186" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M211.221 2560H211.914"/>
+<rect data-op="F" x="217.409" y="2546.6" width="7.014" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M224.423 2560H225.124"/>
+<rect data-op="W" x="228.184" y="2546.6" width="2.023" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M230.425 2560H231.118"/>
+<rect data-op="F" x="234.555" y="2546.6" width="7.093" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M241.648 2560H242.349"/>
+<rect data-op="W" x="248.265" y="2546.6" width="2.291" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M250.884 2560H251.577"/>
+<rect data-op="F" x="252.481" y="2546.6" width="35.151" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M287.632 2560H290.671"/>
+<rect data-op="W" x="296.813" y="2546.6" width="2.113" height="26.8" class="write"/>
+<rect data-op="W" x="302.284" y="2546.6" width="7.17" height="26.8" class="write"/>
+<rect data-op="F" x="319.898" y="2546.6" width="6.703" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M326.601 2560H327.302"/>
+<rect data-op="W" x="328.846" y="2546.6" width="1.999" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M331.138 2560H331.831"/>
+<rect data-op="F" x="337.357" y="2546.6" width="5.845" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M343.202 2560H343.904"/>
+<rect data-op="W" x="347.813" y="2546.6" width="2.139" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M350.295 2560H350.988"/>
+<rect data-op="F" x="353.802" y="2546.6" width="35.774" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M389.576 2560H392.382"/>
+<rect data-op="W" x="396.583" y="2546.6" width="1.839" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M398.765 2560H399.459"/>
+<rect data-op="F" x="404.462" y="2546.6" width="7.092" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M411.554 2560H412.256"/>
+<rect data-op="W" x="419.01" y="2546.6" width="2.396" height="26.8" class="write"/>
+<rect data-op="W" x="421.811" y="2546.6" width="6.812" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M428.623 2560H432.091"/>
+<rect data-op="F" x="439.145" y="2546.6" width="6.937" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M446.082 2560H446.783"/>
+<rect data-op="W" x="447.984" y="2546.6" width="2.155" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M450.43 2560H451.124"/>
+<rect data-op="F" x="456.136" y="2546.6" width="35.618" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M491.754 2560H495.027"/>
+<rect data-op="W" x="497.034" y="2546.6" width="2.074" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M499.431 2560H500.124"/>
+<rect data-op="F" x="506.562" y="2546.6" width="7.092" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M513.654 2560H514.356"/>
+<rect data-op="W" x="519.461" y="2546.6" width="2.366" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M522.104 2560H522.797"/>
+<rect data-op="F" x="523.942" y="2546.6" width="7.171" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M531.113 2560H531.814"/>
+<rect data-op="W" x="539.21" y="2546.6" width="2.238" height="26.8" class="write"/>
+<rect data-op="W" x="541.822" y="2546.6" width="7.217" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M549.039 2560H552.234"/>
+<rect data-op="F" x="558.781" y="2546.6" width="152.994" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.076" d="M715.438 2560H725.927"/>
+<rect data-op="W" x="726.427" y="2546.6" width="2.382" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M729.078 2560H729.771"/>
+<rect data-op="F" x="770.152" y="2546.6" width="7.17" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M777.322 2560H778.023"/>
+<rect data-op="W" x="781.316" y="2546.6" width="1.828" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M783.316 2560H784.009"/>
+<rect data-op="F" x="787.922" y="2546.6" width="7.092" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M795.014 2560H795.715"/>
+<rect data-op="W" x="800.634" y="2546.6" width="1.765" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M802.629 2560H803.322"/>
+<rect data-op="F" x="805.069" y="2546.6" width="7.248" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M812.317 2560H813.018"/>
+<rect data-op="W" x="820.578" y="2546.6" width="6.547" height="26.8" class="write"/>
+<rect data-op="W" x="827.686" y="2546.6" width="28.198" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.843" d="M859.43 2560H869.569"/>
+<rect data-op="F" x="870.069" y="2546.6" width="6.703" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="880.201" y="2546.6" width="64.131" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.74" d="M947.827 2560H957.811"/>
+<rect data-op="W" x="970.349" y="2546.6" width="182.585" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.392" d="M1156.255 2560H1225.5"/>
+</g>
+<g id="s10-t2"><text x="56" y="2594" text-anchor="end">T2</text><rect class="lane" x="68" y="2574.45" width="1158" height="27.1"/>
+<rect data-op="W" x="71.632" y="2574.6" width="2.124" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M74.056 2588H74.75"/>
+<rect data-op="F" x="80.158" y="2574.6" width="7.95" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M88.109 2588H88.81"/>
+<rect data-op="W" x="91.756" y="2574.6" width="2.046" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M94.164 2588H94.858"/>
+<rect data-op="F" x="98.397" y="2574.6" width="7.326" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M105.723 2588H106.424"/>
+<rect data-op="W" x="111.771" y="2574.6" width="2.108" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M114.264 2588H114.958"/>
+<rect data-op="F" x="116.011" y="2574.6" width="6.547" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M122.557 2588H123.259"/>
+<rect data-op="W" x="130.402" y="2574.6" width="1.945" height="26.8" class="write"/>
+<rect data-op="W" x="132.564" y="2574.6" width="7.919" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M140.484 2588H143.952"/>
+<rect data-op="F" x="150.381" y="2574.6" width="35.462" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M185.843 2588H188.571"/>
+<rect data-op="W" x="188.571" y="2574.6" width="1.887" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M190.762 2588H191.455"/>
+<rect data-op="F" x="200.262" y="2574.6" width="7.092" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M207.354 2588H208.057"/>
+<rect data-op="W" x="210.944" y="2574.6" width="2.108" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M213.325 2588H214.018"/>
+<rect data-op="F" x="217.409" y="2574.6" width="7.014" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M224.423 2588H225.124"/>
+<rect data-op="W" x="230.206" y="2574.6" width="1.832" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M232.288 2588H232.981"/>
+<rect data-op="F" x="234.555" y="2574.6" width="7.093" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M241.648 2588H242.349"/>
+<rect data-op="W" x="250.556" y="2574.6" width="1.66" height="26.8" class="write"/>
+<rect data-op="W" x="252.746" y="2574.6" width="5.846" height="26.8" class="write"/>
+<rect data-op="W" x="258.841" y="2574.6" width="28.791" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.076" d="M291.295 2588H301.784"/>
+<rect data-op="F" x="302.284" y="2574.6" width="7.17" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M309.454 2588H310.157"/>
+<rect data-op="W" x="311.372" y="2574.6" width="2.179" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M313.843 2588H314.537"/>
+<rect data-op="F" x="319.898" y="2574.6" width="6.703" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M326.601 2588H327.302"/>
+<rect data-op="W" x="330.845" y="2574.6" width="1.972" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M333.086 2588H333.779"/>
+<rect data-op="F" x="337.357" y="2574.6" width="5.845" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M343.202 2588H343.904"/>
+<rect data-op="W" x="349.952" y="2574.6" width="2.097" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M352.361 2588H353.054"/>
+<rect data-op="F" x="353.802" y="2574.6" width="35.774" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M389.576 2588H392.382"/>
+<rect data-op="W" x="398.422" y="2574.6" width="2.003" height="26.8" class="write"/>
+<rect data-op="W" x="404.462" y="2574.6" width="7.092" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M411.554 2588H415.023"/>
+<rect data-op="F" x="421.609" y="2574.6" width="7.014" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M428.623 2588H429.324"/>
+<rect data-op="W" x="430.564" y="2574.6" width="2.136" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M433.026 2588H433.721"/>
+<rect data-op="F" x="439.145" y="2574.6" width="6.937" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M446.082 2588H446.783"/>
+<rect data-op="W" x="450.138" y="2574.6" width="2.194" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M452.582 2588H453.275"/>
+<rect data-op="F" x="456.136" y="2574.6" width="35.618" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M491.754 2588H495.027"/>
+<rect data-op="W" x="499.108" y="2574.6" width="1.859" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M501.224 2588H501.917"/>
+<rect data-op="F" x="506.562" y="2574.6" width="7.092" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M513.654 2588H514.356"/>
+<rect data-op="W" x="521.827" y="2574.6" width="1.687" height="26.8" class="write"/>
+<rect data-op="W" x="523.904" y="2574.6" width="7.209" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M531.113 2588H534.581"/>
+<rect data-op="F" x="541.635" y="2574.6" width="7.404" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M549.039 2588H549.74"/>
+<rect data-op="W" x="550.98" y="2574.6" width="1.964" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M553.177 2588H553.872"/>
+<rect data-op="F" x="558.781" y="2574.6" width="152.994" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.076" d="M715.438 2588H725.927"/>
+<rect data-op="W" x="728.809" y="2574.6" width="2.03" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M731.12 2588H731.813"/>
+<rect data-op="F" x="770.152" y="2574.6" width="7.17" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M777.322 2588H778.023"/>
+<rect data-op="W" x="783.144" y="2574.6" width="1.879" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M785.264 2588H785.957"/>
+<rect data-op="F" x="787.922" y="2574.6" width="7.092" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M795.014 2588H795.715"/>
+<rect data-op="W" x="802.399" y="2574.6" width="2.397" height="26.8" class="write"/>
+<rect data-op="W" x="805.341" y="2574.6" width="6.976" height="26.8" class="write"/>
+<rect data-op="F" x="820.578" y="2574.6" width="35.306" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M855.884 2588H859.781"/>
+<rect data-op="W" x="870.069" y="2574.6" width="6.703" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M876.772 2588H880.201"/>
+<rect data-op="F" x="880.201" y="2574.6" width="64.131" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M944.332 2588H946.74"/>
+</g>
+<g id="s10-t3"><text x="56" y="2622" text-anchor="end">T3</text><rect class="lane" x="68" y="2602.45" width="1158" height="27.1"/>
+<rect data-op="W" x="73.756" y="2602.6" width="2.237" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M76.292 2616H76.987"/>
+<rect data-op="F" x="80.158" y="2602.6" width="7.95" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M88.109 2616H88.81"/>
+<rect data-op="W" x="93.802" y="2602.6" width="1.753" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M95.832 2616H96.526"/>
+<rect data-op="F" x="98.397" y="2602.6" width="7.326" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M105.723 2616H106.424"/>
+<rect data-op="W" x="113.878" y="2602.6" width="1.999" height="26.8" class="write"/>
+<rect data-op="W" x="116.299" y="2602.6" width="6.259" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M122.557 2616H126.025"/>
+<rect data-op="F" x="132.533" y="2602.6" width="7.95" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M140.484 2616H141.185"/>
+<rect data-op="W" x="142.229" y="2602.6" width="1.894" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M144.513 2616H145.206"/>
+<rect data-op="F" x="150.381" y="2602.6" width="35.462" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M185.843 2616H188.571"/>
+<rect data-op="W" x="190.458" y="2602.6" width="2.089" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M192.889 2616H193.583"/>
+<rect data-op="F" x="200.262" y="2602.6" width="7.092" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M207.354 2616H208.057"/>
+<rect data-op="W" x="213.052" y="2602.6" width="2.225" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M215.429 2616H216.123"/>
+<rect data-op="F" x="217.409" y="2602.6" width="7.014" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M224.423 2616H225.124"/>
+<rect data-op="W" x="232.038" y="2602.6" width="2.315" height="26.8" class="write"/>
+<rect data-op="W" x="234.758" y="2602.6" width="6.89" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M241.648 2616H245.467"/>
+<rect data-op="F" x="252.481" y="2602.6" width="35.151" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M287.632 2616H290.671"/>
+<rect data-op="W" x="290.671" y="2602.6" width="1.813" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M292.761 2616H293.454"/>
+<rect data-op="F" x="302.284" y="2602.6" width="7.17" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M309.454 2616H310.157"/>
+<rect data-op="W" x="313.551" y="2602.6" width="1.882" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M315.651 2616H316.344"/>
+<rect data-op="F" x="319.898" y="2602.6" width="6.703" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M326.601 2616H327.302"/>
+<rect data-op="W" x="332.817" y="2602.6" width="1.968" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M335.089 2616H335.783"/>
+<rect data-op="F" x="337.357" y="2602.6" width="5.845" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M343.202 2616H343.904"/>
+<rect data-op="W" x="352.048" y="2602.6" width="1.527" height="26.8" class="write"/>
+<rect data-op="W" x="354.028" y="2602.6" width="5.869" height="26.8" class="write"/>
+<rect data-op="W" x="360.443" y="2602.6" width="29.133" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.193" d="M393.298 2616H403.962"/>
+<rect data-op="F" x="404.462" y="2602.6" width="7.092" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M411.554 2616H412.256"/>
+<rect data-op="W" x="413.464" y="2602.6" width="2.047" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M415.81 2616H416.504"/>
+<rect data-op="F" x="421.609" y="2602.6" width="7.014" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M428.623 2616H429.324"/>
+<rect data-op="W" x="432.699" y="2602.6" width="1.887" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M434.851 2616H435.544"/>
+<rect data-op="F" x="439.145" y="2602.6" width="6.937" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M446.082 2616H446.783"/>
+<rect data-op="W" x="452.332" y="2602.6" width="2.074" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M454.726 2616H455.419"/>
+<rect data-op="F" x="456.136" y="2602.6" width="35.618" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M491.754 2616H495.027"/>
+<rect data-op="W" x="500.966" y="2602.6" width="2.159" height="26.8" class="write"/>
+<rect data-op="W" x="506.562" y="2602.6" width="7.092" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M513.654 2616H517.123"/>
+<rect data-op="F" x="523.942" y="2602.6" width="7.171" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M531.113 2616H531.814"/>
+<rect data-op="W" x="533.272" y="2602.6" width="2.159" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M535.711 2616H536.405"/>
+<rect data-op="F" x="541.635" y="2602.6" width="7.404" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M549.039 2616H549.74"/>
+<rect data-op="W" x="552.944" y="2602.6" width="1.675" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M554.869 2616H555.562"/>
+<rect data-op="F" x="558.781" y="2602.6" width="152.994" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.076" d="M715.438 2616H725.927"/>
+<rect data-op="W" x="730.839" y="2602.6" width="2.03" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M733.177 2616H733.871"/>
+<rect data-op="F" x="770.152" y="2602.6" width="7.17" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M777.322 2616H778.023"/>
+<rect data-op="W" x="785.023" y="2602.6" width="1.948" height="26.8" class="write"/>
+<rect data-op="W" x="787.314" y="2602.6" width="7.7" height="26.8" class="write"/>
+<rect data-op="F" x="805.069" y="2602.6" width="7.248" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M812.317 2616H813.018"/>
+<rect data-op="W" x="814.272" y="2602.6" width="1.968" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M816.517 2616H817.211"/>
+<rect data-op="F" x="820.578" y="2602.6" width="35.306" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M855.884 2616H859.781"/>
+</g>
+<g id="s10-t4"><text x="56" y="2650" text-anchor="end">T4</text><rect class="lane" x="68" y="2630.45" width="1158" height="27.1"/>
+<rect data-op="W" x="75.992" y="2630.6" width="2.062" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M78.405 2644H79.098"/>
+<rect data-op="F" x="80.158" y="2630.6" width="7.95" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M88.109 2644H88.81"/>
+<rect data-op="W" x="95.555" y="2630.6" width="2.428" height="26.8" class="write"/>
+<rect data-op="W" x="98.342" y="2630.6" width="7.381" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M105.723 2644H109.191"/>
+<rect data-op="F" x="116.011" y="2630.6" width="6.547" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M122.557 2644H123.259"/>
+<rect data-op="W" x="124.397" y="2630.6" width="2.264" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M126.922 2644H127.616"/>
+<rect data-op="F" x="132.533" y="2630.6" width="7.95" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M140.484 2644H141.185"/>
+<rect data-op="W" x="144.123" y="2630.6" width="1.859" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M146.297 2644H146.991"/>
+<rect data-op="F" x="150.381" y="2630.6" width="35.462" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M185.843 2644H188.571"/>
+<rect data-op="W" x="192.546" y="2630.6" width="2.093" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M194.924 2644H195.617"/>
+<rect data-op="F" x="200.262" y="2630.6" width="7.092" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M207.354 2644H208.057"/>
+<rect data-op="W" x="215.277" y="2630.6" width="1.89" height="26.8" class="write"/>
+<rect data-op="W" x="217.65" y="2630.6" width="6.773" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M224.423 2644H227.891"/>
+<rect data-op="F" x="234.555" y="2630.6" width="7.093" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M241.648 2644H242.349"/>
+<rect data-op="W" x="243.76" y="2630.6" width="1.98" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M246.051 2644H246.745"/>
+<rect data-op="F" x="252.481" y="2630.6" width="35.151" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M287.632 2644H290.671"/>
+<rect data-op="W" x="292.484" y="2630.6" width="2.334" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M295.082 2644H295.777"/>
+<rect data-op="F" x="302.284" y="2630.6" width="7.17" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M309.454 2644H310.157"/>
+<rect data-op="W" x="315.433" y="2630.6" width="2.058" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M317.755 2644H318.449"/>
+<rect data-op="F" x="319.898" y="2630.6" width="6.703" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M326.601 2644H327.302"/>
+<rect data-op="W" x="334.785" y="2630.6" width="1.644" height="26.8" class="write"/>
+<rect data-op="W" x="336.881" y="2630.6" width="6.321" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M343.202 2644H346.671"/>
+<rect data-op="F" x="353.802" y="2630.6" width="35.774" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M389.576 2644H392.382"/>
+<rect data-op="W" x="392.382" y="2630.6" width="1.98" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M394.666 2644H395.359"/>
+<rect data-op="F" x="404.462" y="2630.6" width="7.092" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M411.554 2644H412.256"/>
+<rect data-op="W" x="415.51" y="2630.6" width="1.843" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M417.681 2644H418.374"/>
+<rect data-op="F" x="421.609" y="2630.6" width="7.014" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M428.623 2644H429.324"/>
+<rect data-op="W" x="434.586" y="2630.6" width="1.948" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M436.775 2644H437.47"/>
+<rect data-op="F" x="439.145" y="2630.6" width="6.937" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M446.082 2644H446.783"/>
+<rect data-op="W" x="454.406" y="2630.6" width="1.332" height="26.8" class="write"/>
+<rect data-op="W" x="456.066" y="2630.6" width="6.843" height="26.8" class="write"/>
+<rect data-op="W" x="463.548" y="2630.6" width="28.206" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.154" d="M495.456 2644H506.062"/>
+<rect data-op="F" x="506.562" y="2630.6" width="7.092" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M513.654 2644H514.356"/>
+<rect data-op="W" x="515.502" y="2630.6" width="1.77" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M517.536 2644H518.229"/>
+<rect data-op="F" x="523.942" y="2630.6" width="7.171" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M531.113 2644H531.814"/>
+<rect data-op="W" x="535.431" y="2630.6" width="1.605" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M537.348 2644H538.042"/>
+<rect data-op="F" x="541.635" y="2630.6" width="7.404" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M549.039 2644H549.74"/>
+<rect data-op="W" x="554.619" y="2630.6" width="1.715" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M556.521 2644H557.215"/>
+<rect data-op="F" x="558.781" y="2630.6" width="152.994" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 7.076" d="M715.438 2644H725.927"/>
+<rect data-op="W" x="732.869" y="2630.6" width="2.389" height="26.8" class="write"/>
+<rect data-op="W" x="770.152" y="2630.6" width="7.17" height="26.8" class="write"/>
+<rect data-op="F" x="787.922" y="2630.6" width="7.092" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M795.014 2644H795.715"/>
+<rect data-op="W" x="796.37" y="2630.6" width="1.995" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M798.677 2644H799.371"/>
+<rect data-op="F" x="805.069" y="2630.6" width="7.248" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M812.317 2644H813.018"/>
+<rect data-op="W" x="816.24" y="2630.6" width="1.84" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M818.333 2644H819.027"/>
+<rect data-op="F" x="820.578" y="2630.6" width="35.306" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M855.884 2644H859.781"/>
+<rect data-op="W" x="880.201" y="2630.6" width="64.131" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.254" d="M947.584 2644H969.849"/>
+<rect data-op="F" x="970.349" y="2630.6" width="182.585" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.346" d="M1156.231 2644H1178.816"/>
+</g>
+<g id="s10-t5"><text x="56" y="2678" text-anchor="end">T5</text><rect class="lane" x="68" y="2658.45" width="1158" height="27.1"/>
+<rect data-op="W" x="78.054" y="2658.6" width="1.972" height="26.8" class="write"/>
+<rect data-op="W" x="80.447" y="2658.6" width="7.662" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M88.109 2672H91.577"/>
+<rect data-op="F" x="98.397" y="2658.6" width="7.326" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M105.723 2672H106.424"/>
+<rect data-op="W" x="107.772" y="2658.6" width="1.734" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M109.721 2672H110.414"/>
+<rect data-op="F" x="116.011" y="2658.6" width="6.547" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M122.557 2672H123.259"/>
+<rect data-op="W" x="126.661" y="2658.6" width="1.956" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M128.893 2672H129.587"/>
+<rect data-op="F" x="132.533" y="2658.6" width="7.95" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M140.484 2672H141.185"/>
+<rect data-op="W" x="145.982" y="2658.6" width="2.409" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M148.48 2672H149.173"/>
+<rect data-op="F" x="150.381" y="2658.6" width="35.462" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M185.843 2672H188.571"/>
+<rect data-op="W" x="194.639" y="2658.6" width="2.069" height="26.8" class="write"/>
+<rect data-op="W" x="200.262" y="2658.6" width="7.092" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M207.354 2672H210.316"/>
+<rect data-op="F" x="217.409" y="2658.6" width="7.014" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M224.423 2672H225.124"/>
+<rect data-op="W" x="225.998" y="2658.6" width="2.186" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M228.374 2672H229.069"/>
+<rect data-op="F" x="234.555" y="2658.6" width="7.093" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M241.648 2672H242.349"/>
+<rect data-op="W" x="245.74" y="2658.6" width="2.151" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M247.891 2672H248.584"/>
+<rect data-op="F" x="252.481" y="2658.6" width="35.151" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M287.632 2672H290.671"/>
+<rect data-op="W" x="294.818" y="2658.6" width="1.995" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M296.992 2672H297.686"/>
+<rect data-op="F" x="302.284" y="2658.6" width="7.17" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M309.454 2672H310.157"/>
+<rect data-op="W" x="317.49" y="2658.6" width="2.619" height="26.8" class="write"/>
+<rect data-op="W" x="320.467" y="2658.6" width="6.134" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M326.601 2672H330.81"/>
+<rect data-op="F" x="337.357" y="2658.6" width="5.845" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M343.202 2672H343.904"/>
+<rect data-op="W" x="345.572" y="2658.6" width="2.241" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M348.089 2672H348.783"/>
+<rect data-op="F" x="353.802" y="2658.6" width="35.774" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M389.576 2672H392.382"/>
+<rect data-op="W" x="394.361" y="2658.6" width="2.175" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M396.536 2672H397.229"/>
+<rect data-op="F" x="404.462" y="2658.6" width="7.092" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M411.554 2672H412.256"/>
+<rect data-op="W" x="417.353" y="2658.6" width="1.656" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M419.286 2672H419.98"/>
+<rect data-op="F" x="421.609" y="2658.6" width="7.014" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M428.623 2672H429.324"/>
+<rect data-op="W" x="436.534" y="2658.6" width="2.027" height="26.8" class="write"/>
+<rect data-op="W" x="438.95" y="2658.6" width="7.132" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M446.082 2672H449.55"/>
+<rect data-op="F" x="456.136" y="2658.6" width="35.618" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M491.754 2672H495.027"/>
+<rect data-op="W" x="495.027" y="2658.6" width="2.007" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M497.124 2672H497.818"/>
+<rect data-op="F" x="506.562" y="2658.6" width="7.092" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M513.654 2672H514.356"/>
+<rect data-op="W" x="517.271" y="2658.6" width="2.097" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M519.368 2672H520.061"/>
+<rect data-op="F" x="523.942" y="2658.6" width="7.171" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M531.113 2672H531.814"/>
+<rect data-op="W" x="537.036" y="2658.6" width="2.104" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M539.14 2672H539.835"/>
+<rect data-op="F" x="541.635" y="2658.6" width="7.404" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M549.039 2672H549.74"/>
+<rect data-op="W" x="556.334" y="2658.6" width="2.214" height="26.8" class="write"/>
+<rect data-op="W" x="559.015" y="2658.6" width="6.438" height="26.8" class="write"/>
+<rect data-op="W" x="565.983" y="2658.6" width="28.697" height="26.8" class="write"/>
+<rect data-op="W" x="595.295" y="2658.6" width="116.48" height="26.8" class="write"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.236" d="M715.018 2672H769.652"/>
+<rect data-op="F" x="770.152" y="2658.6" width="7.17" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M777.322 2672H778.023"/>
+<rect data-op="W" x="778.974" y="2658.6" width="2.342" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M781.484 2672H782.177"/>
+<rect data-op="F" x="787.922" y="2658.6" width="7.092" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M795.014 2672H795.715"/>
+<rect data-op="W" x="798.365" y="2658.6" width="2.269" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M800.727 2672H801.421"/>
+<rect data-op="F" x="805.069" y="2658.6" width="7.248" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="short" d="M812.317 2672H813.018"/>
+<rect data-op="W" x="818.08" y="2658.6" width="1.804" height="26.8" class="write"/>
+<path data-op="R" class="short" d="M819.884 2672H820.578"/>
+<rect data-op="F" x="820.578" y="2658.6" width="35.306" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="880.201" y="2658.6" width="64.131" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="970.349" y="2658.6" width="182.585" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.42" d="M1156.269 2672H1212.467"/>
+</g>
+<g id="s10-t6"><text x="56" y="2706" text-anchor="end">T6</text><rect class="lane" x="68" y="2686.45" width="1158" height="27.1"/>
+<rect data-op="F" x="68" y="2686.6" width="9.821" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="88.109" y="2686.6" width="7.014" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="105.723" y="2686.6" width="7.638" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="122.557" y="2686.6" width="7.56" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="140.484" y="2686.6" width="7.56" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="185.843" y="2686.6" width="1.325" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="188.649" y="2686.6" width="5.612" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="207.354" y="2686.6" width="7.716" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="224.423" y="2686.6" width="7.794" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="241.648" y="2686.6" width="8.495" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="287.632" y="2686.6" width="1.48" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="290.749" y="2686.6" width="6.158" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="309.454" y="2686.6" width="7.794" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="326.601" y="2686.6" width="8.105" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="343.202" y="2686.6" width="8.184" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="389.576" y="2686.6" width="1.169" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="392.616" y="2686.6" width="6.313" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="411.554" y="2686.6" width="7.327" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="428.623" y="2686.6" width="7.794" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="446.082" y="2686.6" width="7.871" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="491.754" y="2686.6" width="1.558" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="495.261" y="2686.6" width="5.3" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="513.654" y="2686.6" width="7.794" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="531.113" y="2686.6" width="7.404" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="549.039" y="2686.6" width="7.092" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="711.775" y="2686.6" width="1.403" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="726.427" y="2686.6" width="6.314" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="777.322" y="2686.6" width="7.482" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="795.014" y="2686.6" width="7.404" height="26.8" fill="url(#fwd)"/>
+<rect data-op="F" x="812.317" y="2686.6" width="5.768" height="26.8" fill="url(#fwd)"/>
+<path data-op="R" class="wait" style="stroke-dasharray:.25 6.361" d="M821.39 2700H890.301"/>
+<g data-op="C" class="change"><circle cx="894.551" cy="2700" r="2.8"/><circle cx="902.051" cy="2700" r="2.8"/><circle cx="909.551" cy="2700" r="2.8"/><circle cx="917.051" cy="2700" r="2.8"/></g>
+</g>
+<text x="68" y="2737" class="axis" text-anchor="middle">0</text>
+<path d="M68 2546v168" class="grid"/>
+<path d="M128 2546v168" class="grid"/>
+<text x="188" y="2737" class="axis" text-anchor="middle">2</text>
+<path d="M188 2546v168" class="grid"/>
+<path d="M248 2546v168" class="grid"/>
+<text x="308" y="2737" class="axis" text-anchor="middle">4</text>
+<path d="M308 2546v168" class="grid"/>
+<path d="M368 2546v168" class="grid"/>
+<text x="428" y="2737" class="axis" text-anchor="middle">6</text>
+<path d="M428 2546v168" class="grid"/>
+<path d="M488 2546v168" class="grid"/>
+<text x="548" y="2737" class="axis" text-anchor="middle">8</text>
+<path d="M548 2546v168" class="grid"/>
+<path d="M608 2546v168" class="grid"/>
+<text x="668" y="2737" class="axis" text-anchor="middle">10</text>
+<path d="M668 2546v168" class="grid"/>
+<path d="M728 2546v168" class="grid"/>
+<text x="788" y="2737" class="axis" text-anchor="middle">12</text>
+<path d="M788 2546v168" class="grid"/>
+<path d="M848 2546v168" class="grid"/>
+<text x="908" y="2737" class="axis" text-anchor="middle">14</text>
+<path d="M908 2546v168" class="grid"/>
+<path d="M968 2546v168" class="grid"/>
+<text x="1028" y="2737" class="axis" text-anchor="middle">16</text>
+<path d="M1028 2546v168" class="grid"/>
+<path d="M1088 2546v168" class="grid"/>
+<text x="1148" y="2737" class="axis" text-anchor="middle">18</text>
+<path d="M1148 2546v168" class="grid"/>
+<path d="M1208 2546v168" class="grid"/>
+<text x="1268" y="2737" class="axis" text-anchor="middle">20</text>
+<path d="M1268 2546v168" class="grid"/>
+<path d="M1226 2546v168" class="end"/></g>
+</svg>

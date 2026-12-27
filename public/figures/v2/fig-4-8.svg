@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 340" width="680" height="263" role="img" aria-labelledby="title desc">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  text { font-family: 'Times New Roman','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',sans-serif; font-size:18px; text-anchor:middle; }
+  .sub { font-size:13px; baseline-shift:sub; }
+  svg { color: var(--fg); fill: var(--fg); }
+</style><title id="title">图8 高精度乘法的图姆-库克算法</title><desc id="desc">T1到T2到T3；k大于0到T4到T5再回T3，k等于0到T10；T10依code-3到T6再回T3，依code-2到T7到T8到T9再回T10，依code-1退出。</desc>
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+    <path d="M1 1L9 5L1 9" fill="none" stroke="var(--fg)" stroke-width="1.5"/>
+  </marker>
+</defs>
+<g fill="none" stroke="var(--fg)" stroke-width="1.5" marker-end="url(#arrow)">
+  <path d="M88 12V44"/>
+  <path d="M158 71H186"/>
+  <path d="M322 71H390"/>
+  <path d="M397 89.14Q320 110 286 144"/>
+  <path d="M322 171H390"/>
+  <path d="M456 144V98"/>
+  <path d="M597 144L515 89.14"/>
+  <path d="M522 71H784Q806 71 806 93V227"/>
+  <path d="M766 227Q700 219 677 198"/>
+  <path d="M774 272Q774 303 743 303H285Q254 303 254 272"/>
+  <path d="M325 249.5H358"/>
+  <path d="M519 249.5H552"/>
+  <path d="M719 249.5H752"/>
+  <path d="M823 272V306"/>
+</g>
+<g fill="none" stroke="var(--fg)" stroke-width="1.5">
+  <rect x="18" y="44" width="140" height="54"/>
+  <rect x="186" y="44" width="136" height="54"/>
+  <rect x="390" y="44" width="132" height="54" rx="27"/>
+  <rect x="186" y="144" width="136" height="54"/>
+  <rect x="390" y="144" width="132" height="54"/>
+  <rect x="588" y="144" width="120" height="54"/>
+  <rect x="183" y="227" width="142" height="45"/>
+  <rect x="358" y="227" width="161" height="45"/>
+  <rect x="552" y="227" width="167" height="45"/>
+  <rect x="752" y="227" width="108" height="45"/>
+</g>
+<g>
+  <text x="88" y="66">T1. 建立 <tspan font-style="italic">q, r</tspan></text>
+  <text x="88" y="88">数据表</text>
+  <text x="254" y="66">T2. 将 <tspan font-style="italic">u, v</tspan></text>
+  <text x="254" y="88">放入栈</text>
+  <text x="456" y="66">T3. 检查</text>
+  <text x="456" y="88">递归进度</text>
+  <text x="254" y="166">T4. 分拆为</text>
+  <text x="254" y="188"><tspan font-style="italic">r</tspan> + 1 块</text>
+  <text x="456" y="177">T5. 递归</text>
+  <text x="648" y="166">T6. 保存</text>
+  <text x="648" y="188">乘积</text>
+  <text x="254" y="255">T7. 求 <tspan font-style="italic">a</tspan><tspan class="sub" font-style="italic">j</tspan> 的值</text>
+  <text x="438.5" y="255">T8. 求 <tspan font-style="italic">W</tspan>(<tspan font-style="italic">j</tspan>) 的值</text>
+  <text x="635.5" y="255">T9. 保存计算结果</text>
+  <text x="806" y="255">T10. 返回</text>
+  <text x="562" y="58"><tspan font-style="italic">k</tspan> = 0</text>
+  <text x="359" y="145"><tspan font-style="italic">k</tspan> &gt; 0</text>
+  <text x="749" y="197">code-3</text>
+  <text x="748" y="326">code-2</text>
+  <text x="823" y="326">code-1</text>
+</g>
+</svg>

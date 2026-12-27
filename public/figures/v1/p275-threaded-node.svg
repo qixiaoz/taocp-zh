@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title" viewBox="0 0 330 78" width="266" height="63">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style>
+<title id="title">两个 MIX 字。第一字依次为 LTAG、LLINK、INFO1；第二字为 RTAG、RLINK、INFO2。</title>
+<rect x="2" y="2" width="324" height="72" fill="var(--bg-surface)" stroke="var(--fg)" />
+<path d="M56 2v72 M164 2v72 M2 38h324 M110 2v5 M110 33v10 M110 69v5 M218 2v5 M218 33v10 M218 69v5 M272 2v5 M272 33v10 M272 69v5" fill="none" stroke="var(--fg)" />
+<g font-family="monospace" font-size="18" fill="var(--fg)" text-anchor="middle"><text x="29" y="26">LTAG</text><text x="110" y="26">LLINK</text><text x="245" y="26">INFO1</text><text x="29" y="62">RTAG</text><text x="110" y="62">RLINK</text><text x="245" y="62">INFO2</text></g>
+</svg>

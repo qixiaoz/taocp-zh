@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="80" viewBox="0 0 108 90" role="img" aria-labelledby="title desc">
+  <title id="title">145和236不允许的单交叉图形</title>
+  <desc id="desc">不允许的反例。第二、三、六根竖线虽相连，却不等高。</desc>
+  <style>
+    :root { color: #1f2328 }
+    @media (prefers-color-scheme: dark) { :root { color: #e6edf3 } }
+  </style>
+  <g fill="none" stroke="currentColor" stroke-width="8" stroke-linecap="square">
+    <g transform="translate(14 13)">
+      <title>第1图，分划145|236（不等高的反例）</title>
+      <line x1="0" y1="16" x2="0" y2="64"/>
+      <line x1="16" y1="32" x2="16" y2="64"/>
+      <line x1="32" y1="0" x2="32" y2="64"/>
+      <line x1="48" y1="16" x2="48" y2="64"/>
+      <line x1="64" y1="16" x2="64" y2="64"/>
+      <line x1="80" y1="0" x2="80" y2="64"/>
+      <line x1="32" y1="0" x2="80" y2="0"/>
+      <line x1="0" y1="16" x2="64" y2="16"/>
+      <line x1="16" y1="32" x2="32" y2="32"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="8 4 484 84" width="632" height="110" role="img" aria-label="式 (2) 六个四分形瓦片">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #475569;
+      --shade: #e2e8f0;
+      --shade-soft: #f1f5f9;
+      --shade-strong: #94a3b8;
+      --bg: #ffffff;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #2d3748;
+        --shade-soft: #21262d;
+        --shade-strong: #64748b;
+        --bg: #161b22;
+        --accent: #60a5fa;
+        --accent-soft: #1e3a5f;
+      }
+    }
+    .ink { stroke: var(--ink); fill: none; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.15; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.45; }
+    .bold { stroke: var(--ink); fill: none; stroke-width: 2.0; }
+    .dash { stroke: var(--ink); fill: none; stroke-width: 1.15; stroke-dasharray: 5,3.5; }
+    .muted-line { stroke: var(--muted); fill: none; stroke-width: 1.05; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .sh { stroke: var(--ink); fill: var(--shade); stroke-width: 1.15; }
+    .sh-soft { stroke: var(--ink); fill: var(--shade-soft); stroke-width: 1.15; }
+    .sh-nb { stroke: none; fill: var(--shade); }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .txt-m { fill: var(--muted); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .serif { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .mono { fill: var(--ink); font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Consolas', monospace; }
+    .dot { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-rev" viewBox="0 0 10 10" refX="1.8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9,1.5 L1.5,5 L9,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-solid" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0.5,1.2 L8.8,5 L0.5,8.8 L2.6,5 Z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arr-solid-rev" viewBox="0 0 10 10" refX="2.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,1.2 L1.2,5 L9.5,8.8 L7.4,5 Z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+<rect x="18.0" y="14.0" width="64.0" height="64.0" class="box"/>
+<line x1="18.0" y1="14.0" x2="82.0" y2="78.0" class="thin"/>
+<line x1="82.0" y1="14.0" x2="18.0" y2="78.0" class="thin"/>
+<text x="50.0" y="26.8" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">1</text>
+<text x="69.2" y="46.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">1</text>
+<text x="50.0" y="65.2" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">2</text>
+<text x="30.8" y="46.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">3</text>
+<rect x="98.0" y="14.0" width="64.0" height="64.0" class="box"/>
+<line x1="98.0" y1="14.0" x2="162.0" y2="78.0" class="thin"/>
+<line x1="162.0" y1="14.0" x2="98.0" y2="78.0" class="thin"/>
+<text x="130.0" y="26.8" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">11</text>
+<text x="149.2" y="46.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">2</text>
+<text x="130.0" y="65.2" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">12</text>
+<text x="110.8" y="46.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">1</text>
+<rect x="178.0" y="14.0" width="64.0" height="64.0" class="box"/>
+<line x1="178.0" y1="14.0" x2="242.0" y2="78.0" class="thin"/>
+<line x1="242.0" y1="14.0" x2="178.0" y2="78.0" class="thin"/>
+<text x="210.0" y="26.8" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">21</text>
+<text x="229.2" y="46.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">3</text>
+<text x="210.0" y="65.2" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">22</text>
+<text x="190.8" y="46.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">2</text>
+<rect x="258.0" y="14.0" width="64.0" height="64.0" class="box"/>
+<line x1="258.0" y1="14.0" x2="322.0" y2="78.0" class="thin"/>
+<line x1="322.0" y1="14.0" x2="258.0" y2="78.0" class="thin"/>
+<text x="290.0" y="26.8" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">2</text>
+<text x="309.2" y="46.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">11</text>
+<text x="290.0" y="65.2" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">1</text>
+<text x="270.8" y="46.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">13</text>
+<rect x="338.0" y="14.0" width="64.0" height="64.0" class="box"/>
+<line x1="338.0" y1="14.0" x2="402.0" y2="78.0" class="thin"/>
+<line x1="402.0" y1="14.0" x2="338.0" y2="78.0" class="thin"/>
+<text x="370.0" y="26.8" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">12</text>
+<text x="389.2" y="46.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">12</text>
+<text x="370.0" y="65.2" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">11</text>
+<text x="350.8" y="46.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">11</text>
+<rect x="418.0" y="14.0" width="64.0" height="64.0" class="box"/>
+<line x1="418.0" y1="14.0" x2="482.0" y2="78.0" class="thin"/>
+<line x1="482.0" y1="14.0" x2="418.0" y2="78.0" class="thin"/>
+<text x="450.0" y="26.8" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">22</text>
+<text x="469.2" y="46.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">13</text>
+<text x="450.0" y="65.2" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">21</text>
+<text x="430.8" y="46.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.0">12</text>
+</svg>

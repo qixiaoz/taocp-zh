@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 150 140" width="85" height="80">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style><rect width="150" height="140" fill="none" /><g stroke="var(--fg)" stroke-width="2" fill="var(--bg-surface)" font-family="Times New Roman,serif" font-size="26" text-anchor="middle"><line x1="75.0" y1="25.0" x2="75.0" y2="95.0" /><text x="50.0" y="58.0" stroke="none" fill="var(--fg)" font-size="25" font-style="italic">A</text><rect x="58.0" y="78.0" width="34" height="34" /></g></svg>

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 200" width="740" height="200" role="img" aria-label="图 38 不使用辅助栈空间的标记算法 E">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #475569;
+      --shade: #e2e8f0;
+      --shade-soft: #f1f5f9;
+      --shade-strong: #94a3b8;
+      --bg: #ffffff;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #2d3748;
+        --shade-soft: #21262d;
+        --shade-strong: #64748b;
+        --bg: #161b22;
+        --accent: #60a5fa;
+        --accent-soft: #1e3a5f;
+      }
+    }
+    .ink { stroke: var(--ink); fill: none; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.15; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.45; }
+    .bold { stroke: var(--ink); fill: none; stroke-width: 2.0; }
+    .dash { stroke: var(--ink); fill: none; stroke-width: 1.15; stroke-dasharray: 5,3.5; }
+    .muted-line { stroke: var(--muted); fill: none; stroke-width: 1.05; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .sh { stroke: var(--ink); fill: var(--shade); stroke-width: 1.15; }
+    .sh-soft { stroke: var(--ink); fill: var(--shade-soft); stroke-width: 1.15; }
+    .sh-nb { stroke: none; fill: var(--shade); }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .txt-m { fill: var(--muted); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .serif { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .mono { fill: var(--ink); font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Consolas', monospace; }
+    .dot { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-rev" viewBox="0 0 10 10" refX="1.8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9,1.5 L1.5,5 L9,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-solid" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0.5,1.2 L8.8,5 L0.5,8.8 L2.6,5 Z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arr-solid-rev" viewBox="0 0 10 10" refX="2.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,1.2 L1.2,5 L9.5,8.8 L7.4,5 Z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+<line x1="48.0" y1="44.0" x2="48.0" y2="90.0" class="med" marker-end="url(#arr)"/>
+<rect x="12.0" y="90.0" width="72.0" height="48.0" class="box"/>
+<text x="48.0" y="105.2" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">E1.</text>
+<text x="48.0" y="122.8" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">初始化</text>
+<line x1="84.0" y1="114.0" x2="114.0" y2="114.0" class="med" marker-end="url(#arr)"/>
+<rect x="114.0" y="90.0" width="56.0" height="48.0" class="box"/>
+<text x="142.0" y="105.2" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">E2.</text>
+<text x="142.0" y="122.8" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">标记</text>
+<line x1="170.0" y1="114.0" x2="204.0" y2="114.0" class="med" marker-end="url(#arr)"/>
+<circle cx="236.0" cy="114.0" r="32.0" class="box"/>
+<text x="236.0" y="105.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5">E3.</text>
+<text x="236.0" y="123.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">原子?</text>
+<line x1="268.0" y1="114.0" x2="304.0" y2="114.0" class="med" marker-end="url(#arr)"/>
+<text x="286.0" y="102.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">否</text>
+<rect x="304.0" y="84.0" width="84.0" height="60.0" class="box"/>
+<text x="346.0" y="97.2" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">E4.</text>
+<text x="346.0" y="114.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">沿 ALINK</text>
+<text x="346.0" y="130.8" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">向下</text>
+<line x1="388.0" y1="114.0" x2="464.0" y2="114.0" class="med" marker-end="url(#arr)"/>
+<text x="426.0" y="128.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">已标记</text>
+<rect x="464.0" y="84.0" width="84.0" height="60.0" class="box"/>
+<text x="506.0" y="97.2" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">E5.</text>
+<text x="506.0" y="114.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">沿 BLINK</text>
+<text x="506.0" y="130.8" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">向下</text>
+<line x1="548.0" y1="114.0" x2="624.0" y2="114.0" class="med" marker-end="url(#arr)"/>
+<text x="586.0" y="128.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">已标记</text>
+<rect x="624.0" y="90.0" width="96.0" height="48.0" class="box"/>
+<text x="672.0" y="114.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">E6. 向上</text>
+<line x1="690.0" y1="138.0" x2="690.0" y2="184.0" class="med" marker-end="url(#arr)"/>
+<path d="M 236,146 L 236,164 L 648,164 L 648,138" class="med" marker-end="url(#arr)"/>
+<text x="250.0" y="154.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">是</text>
+<path d="M 346,84 L 346,66 L 154,66 L 154,90" class="med" marker-end="url(#arr)"/>
+<path d="M 492,84 L 492,50 L 132,50 L 132,90" class="med" marker-end="url(#arr)"/>
+<path d="M 646,90 L 646,50 L 518,50 L 518,82" class="med" marker-end="url(#arr)"/>
+<text x="582.0" y="20.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">在 ALINK</text>
+<text x="582.0" y="37.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">之后</text>
+<path d="M 702,90 L 702,50 L 664,50 L 664,90" class="med" marker-end="url(#arr)"/>
+<text x="686.0" y="20.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">在 BLINK</text>
+<text x="686.0" y="37.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">之后</text>
+</svg>

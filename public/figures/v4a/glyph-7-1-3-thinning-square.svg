@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="144" viewBox="-2 -2 36 36" role="img" aria-labelledby="title desc">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style>
+<title id="title">细化的四黑像素示例</title><desc id="desc">四乘四网格的中央二乘二方块为黑色。</desc>
+<g transform="scale(2)"><rect x="-1" y="-1" width="18" height="18" fill="none" />
+<path d="M4 4h4v4h-4z M8 4h4v4h-4z M4 8h4v4h-4z M8 8h4v4h-4z" fill="var(--fg)" />
+<path d="M0 0h16 M0 0v16 M0 4h16 M4 0v16 M0 8h16 M8 0v16 M0 12h16 M12 0v16 M0 16h16 M16 0v16" fill="none" stroke="var(--fg-muted)" stroke-width=".22" />
+</g></svg>

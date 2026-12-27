@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-15 -12 696 208" width="716" height="214" role="img" aria-label="一棵二叉树，十三个叶结点从左至右依次标注从 2 到 41 的素数">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #475569;
+      --shade: #e2e8f0;
+      --shade-soft: #f1f5f9;
+      --shade-strong: #94a3b8;
+      --bg: #ffffff;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #2d3748;
+        --shade-soft: #21262d;
+        --shade-strong: #64748b;
+        --bg: #161b22;
+        --accent: #60a5fa;
+        --accent-soft: #1e3a5f;
+      }
+    }
+    .ink { stroke: var(--ink); fill: none; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.15; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.45; }
+    .bold { stroke: var(--ink); fill: none; stroke-width: 2.0; }
+    .dash { stroke: var(--ink); fill: none; stroke-width: 1.15; stroke-dasharray: 5,3.5; }
+    .muted-line { stroke: var(--muted); fill: none; stroke-width: 1.05; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .sh { stroke: var(--ink); fill: var(--shade); stroke-width: 1.15; }
+    .sh-soft { stroke: var(--ink); fill: var(--shade-soft); stroke-width: 1.15; }
+    .sh-nb { stroke: none; fill: var(--shade); }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .txt-m { fill: var(--muted); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .serif { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .mono { fill: var(--ink); font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Consolas', monospace; }
+    .dot { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-rev" viewBox="0 0 10 10" refX="1.8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9,1.5 L1.5,5 L9,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-solid" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0.5,1.2 L8.8,5 L0.5,8.8 L2.6,5 Z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arr-solid-rev" viewBox="0 0 10 10" refX="2.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,1.2 L1.2,5 L9.5,8.8 L7.4,5 Z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+<line x1="412" y1="-2" x2="276" y2="22" class="med"/>
+<line x1="412" y1="-2" x2="548" y2="22" class="med"/>
+<circle cx="412" cy="-2" r="2.6" class="dot"/>
+<line x1="276" y1="22" x2="198" y2="46" class="med"/>
+<line x1="276" y1="22" x2="354" y2="46" class="med"/>
+<line x1="354" y1="46" x2="322" y2="74" class="med"/>
+<line x1="354" y1="46" x2="386" y2="74" class="med"/>
+<line x1="198" y1="46" x2="136" y2="70" class="med"/>
+<line x1="198" y1="46" x2="260" y2="70" class="med"/>
+<line x1="260" y1="70" x2="228" y2="96" class="med"/>
+<line x1="260" y1="70" x2="292" y2="96" class="med"/>
+<line x1="136" y1="70" x2="104" y2="96" class="med"/>
+<line x1="136" y1="70" x2="166" y2="96" class="med"/>
+<line x1="104" y1="96" x2="74" y2="122" class="med"/>
+<line x1="104" y1="96" x2="136" y2="122" class="med"/>
+<line x1="74" y1="122" x2="44" y2="148" class="med"/>
+<line x1="74" y1="122" x2="104" y2="148" class="med"/>
+<line x1="44" y1="148" x2="16" y2="174" class="med"/>
+<line x1="44" y1="148" x2="74" y2="174" class="med"/>
+<circle cx="276" cy="22" r="2.6" class="dot"/>
+<circle cx="198" cy="46" r="2.6" class="dot"/>
+<circle cx="354" cy="46" r="2.6" class="dot"/>
+<circle cx="136" cy="70" r="2.6" class="dot"/>
+<circle cx="260" cy="70" r="2.6" class="dot"/>
+<circle cx="322" cy="74" r="2.6" class="dot"/>
+<text x="322.0" y="88.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5">19</text>
+<circle cx="386" cy="74" r="2.6" class="dot"/>
+<text x="386.0" y="88.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5">23</text>
+<circle cx="104" cy="96" r="2.6" class="dot"/>
+<circle cx="166" cy="96" r="2.6" class="dot"/>
+<text x="178.0" y="96.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5">11</text>
+<circle cx="228" cy="96" r="2.6" class="dot"/>
+<text x="228.0" y="110.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5">13</text>
+<circle cx="292" cy="96" r="2.6" class="dot"/>
+<text x="292.0" y="110.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5">17</text>
+<circle cx="74" cy="122" r="2.6" class="dot"/>
+<circle cx="136" cy="122" r="2.6" class="dot"/>
+<text x="148.0" y="122.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5">7</text>
+<circle cx="44" cy="148" r="2.6" class="dot"/>
+<circle cx="104" cy="148" r="2.6" class="dot"/>
+<text x="116.0" y="148.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5">5</text>
+<circle cx="16" cy="174" r="2.6" class="dot"/>
+<text x="4.0" y="174.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5">2</text>
+<circle cx="74" cy="174" r="2.6" class="dot"/>
+<text x="86.0" y="174.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5">3</text>
+<line x1="548" y1="22" x2="484" y2="46" class="med"/>
+<line x1="548" y1="22" x2="612" y2="46" class="med"/>
+<line x1="484" y1="46" x2="452" y2="74" class="med"/>
+<line x1="484" y1="46" x2="516" y2="74" class="med"/>
+<line x1="612" y1="46" x2="580" y2="74" class="med"/>
+<line x1="612" y1="46" x2="644" y2="74" class="med"/>
+<circle cx="548" cy="22" r="2.6" class="dot"/>
+<circle cx="484" cy="46" r="2.6" class="dot"/>
+<circle cx="612" cy="46" r="2.6" class="dot"/>
+<circle cx="452" cy="74" r="2.6" class="dot"/>
+<text x="452.0" y="88.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5">29</text>
+<circle cx="516" cy="74" r="2.6" class="dot"/>
+<text x="516.0" y="88.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5">31</text>
+<circle cx="580" cy="74" r="2.6" class="dot"/>
+<text x="580.0" y="88.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5">37</text>
+<circle cx="644" cy="74" r="2.6" class="dot"/>
+<text x="644.0" y="88.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5">41</text>
+</svg>

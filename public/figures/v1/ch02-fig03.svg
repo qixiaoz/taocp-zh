@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="680" height="358" role="img" aria-label="图 3 线性表的三种重要类型">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #475569;
+      --shade: #e2e8f0;
+      --shade-strong: #94a3b8;
+      --bg: #ffffff;
+      --yellow: #475569;
+      --red: #cbd5e1;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #2d3748;
+        --shade-strong: #64748b;
+        --bg: #161b22;
+        --yellow: #94a3b8;
+        --red: #334155;
+      }
+    }
+    .ink { stroke: var(--ink); fill: none; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.1; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.4; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .sh { stroke: var(--ink); fill: var(--shade); stroke-width: 1.1; }
+    .sh-nb { stroke: none; fill: var(--shade); }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .serif { fill: var(--ink); font-family: 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .mono { fill: var(--ink); font-family: 'JetBrains Mono', 'Consolas', 'Courier New', monospace; }
+    .dot { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-rev" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9,1.5 L1.5,5 L9,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-solid" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,1 L9,5 L0,9 L2.5,5 Z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arr-solid-rev" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M10,1 L1,5 L10,9 L7.5,5 Z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+
+<rect x="88" y="26" width="78" height="36" class="sh"/>
+<text x="176" y="49.0" class="txt" font-size="14">栈顶</text>
+<line x1="127.0" y1="62" x2="127.0" y2="93" class="thin" marker-end="url(#arr)"/>
+<rect x="88" y="94" width="78" height="36" class="sh"/>
+<text x="176" y="117.0" class="txt" font-size="14">紧邻栈顶</text>
+<line x1="127.0" y1="130" x2="127.0" y2="161" class="thin" marker-end="url(#arr)"/>
+<rect x="88" y="162" width="78" height="36" class="sh"/>
+<text x="176" y="185.0" class="txt" font-size="14">栈顶第三个</text>
+<line x1="127.0" y1="198" x2="127.0" y2="229" class="thin" marker-end="url(#arr)"/>
+<rect x="88" y="230" width="78" height="36" class="sh"/>
+<text x="176" y="253.0" class="txt" font-size="14">栈顶第四个</text>
+<line x1="127.0" y1="266" x2="127.0" y2="297" class="thin" marker-end="url(#arr)"/>
+<rect x="88" y="298" width="78" height="36" class="sh"/>
+<text x="176" y="321.0" class="txt" font-size="14">栈底</text>
+<line x1="22" y1="268" x2="87" y2="63" class="thin" marker-end="url(#arr)"/>
+<text x="48" y="168" class="txt" font-size="13" text-anchor="middle" transform="rotate(-74 48 168)">插入或删除</text>
+<text x="127.0" y="368" class="txt" font-size="15" text-anchor="middle">(a) 栈</text>
+<rect x="340" y="64" width="78" height="36" class="sh"/>
+<text x="379.0" y="120" class="txt" font-size="14" text-anchor="middle">头</text>
+<line x1="418" y1="82.0" x2="445" y2="82.0" class="thin" marker-end="url(#arr)"/>
+<rect x="446" y="64" width="78" height="36" class="sh"/>
+<text x="485.0" y="120" class="txt" font-size="14" text-anchor="middle">第二个</text>
+<line x1="524" y1="82.0" x2="551" y2="82.0" class="thin" marker-end="url(#arr)"/>
+<rect x="552" y="64" width="78" height="36" class="sh"/>
+<text x="591.0" y="120" class="txt" font-size="14" text-anchor="middle">第三个</text>
+<line x1="630" y1="82.0" x2="657" y2="82.0" class="thin" marker-end="url(#arr)"/>
+<rect x="658" y="64" width="78" height="36" class="sh"/>
+<text x="697.0" y="120" class="txt" font-size="14" text-anchor="middle">尾</text>
+<text x="379.0" y="22" class="txt" font-size="14" text-anchor="middle">删除</text>
+<line x1="379.0" y1="28" x2="379.0" y2="63" class="thin" marker-end="url(#arr)"/>
+<text x="697.0" y="22" class="txt" font-size="14" text-anchor="middle">插入</text>
+<line x1="697.0" y1="28" x2="697.0" y2="63" class="thin" marker-end="url(#arr)"/>
+<text x="538.0" y="152" class="txt" font-size="15" text-anchor="middle">(b) 队列</text>
+<rect x="340" y="248" width="78" height="36" class="sh"/>
+<text x="379.0" y="238" class="txt" font-size="14" text-anchor="middle">左端</text>
+<line x1="420" y1="266.0" x2="444" y2="266.0" class="thin" marker-start="url(#arr-rev)" marker-end="url(#arr)"/>
+<rect x="446" y="248" width="78" height="36" class="sh"/>
+<text x="485.0" y="222" class="txt" font-size="14" text-anchor="middle">左端</text>
+<text x="485.0" y="240" class="txt" font-size="14" text-anchor="middle">第二个</text>
+<line x1="526" y1="266.0" x2="550" y2="266.0" class="thin" marker-start="url(#arr-rev)" marker-end="url(#arr)"/>
+<rect x="552" y="248" width="78" height="36" class="sh"/>
+<text x="591.0" y="222" class="txt" font-size="14" text-anchor="middle">右端</text>
+<text x="591.0" y="240" class="txt" font-size="14" text-anchor="middle">第二个</text>
+<line x1="632" y1="266.0" x2="656" y2="266.0" class="thin" marker-start="url(#arr-rev)" marker-end="url(#arr)"/>
+<rect x="658" y="248" width="78" height="36" class="sh"/>
+<text x="697.0" y="238" class="txt" font-size="14" text-anchor="middle">右端</text>
+<line x1="379.0" y1="318" x2="379.0" y2="286" class="thin" marker-end="url(#arr)"/>
+<text x="379.0" y="338" class="txt" font-size="14" text-anchor="middle">插入</text>
+<text x="379.0" y="356" class="txt" font-size="14" text-anchor="middle">或删除</text>
+<line x1="697.0" y1="318" x2="697.0" y2="286" class="thin" marker-end="url(#arr)"/>
+<text x="697.0" y="338" class="txt" font-size="14" text-anchor="middle">插入</text>
+<text x="697.0" y="356" class="txt" font-size="14" text-anchor="middle">或删除</text>
+<text x="538.0" y="368" class="txt" font-size="15" text-anchor="middle">(c) 双端队列</text>
+</svg>

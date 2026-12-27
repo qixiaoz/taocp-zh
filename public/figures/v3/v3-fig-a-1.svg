@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="164" viewBox="0 0 1124 242" role="img" aria-labelledby="title">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+
+  text { font-family: 'Times New Roman', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; font-size: 18px; text-anchor: middle; dominant-baseline: central; }
+  circle, rect { fill: var(--bg-surface); stroke: var(--fg); stroke-width: 1.5; }
+  line { stroke: var(--fg); stroke-width: 1.5; }
+</style>
+<title id="title">图A-1　二值键的比较树</title>
+<line data-parent="0" data-child="0.0" x1="562" y1="31" x2="137" y2="91" />
+<line data-parent="0" data-child="0.1" x1="562" y1="31" x2="562" y2="91" />
+<line data-parent="0" data-child="0.2" x1="562" y1="31" x2="987" y2="91" />
+<line data-parent="0.0" data-child="0.0.0" x1="137" y1="91" x2="63" y2="151" />
+<line data-parent="0.0" data-child="0.0.1" x1="137" y1="91" x2="137" y2="151" />
+<line data-parent="0.0" data-child="0.0.2" x1="137" y1="91" x2="211" y2="151" />
+<line data-parent="0.1" data-child="0.1.0" x1="562" y1="91" x2="303" y2="151" />
+<line data-parent="0.1" data-child="0.1.1" x1="562" y1="91" x2="562" y2="151" />
+<line data-parent="0.1" data-child="0.1.2" x1="562" y1="91" x2="821" y2="151" />
+<line data-parent="0.2" data-child="0.2.0" x1="987" y1="91" x2="913" y2="151" />
+<line data-parent="0.2" data-child="0.2.1" x1="987" y1="91" x2="987" y2="151" />
+<line data-parent="0.2" data-child="0.2.2" x1="987" y1="91" x2="1061" y2="151" />
+<line data-parent="0.0.1" data-child="0.0.1.0" x1="137" y1="151" x2="63" y2="211" />
+<line data-parent="0.0.1" data-child="0.0.1.1" x1="137" y1="151" x2="155" y2="211" />
+<line data-parent="0.0.1" data-child="0.0.1.2" x1="137" y1="151" x2="211" y2="211" />
+<line data-parent="0.1.0" data-child="0.1.0.0" x1="303" y1="151" x2="232" y2="211" />
+<line data-parent="0.1.0" data-child="0.1.0.1" x1="303" y1="151" x2="285" y2="211" />
+<line data-parent="0.1.0" data-child="0.1.0.2" x1="303" y1="151" x2="377" y2="211" />
+<line data-parent="0.1.1" data-child="0.1.1.0" x1="562" y1="151" x2="469" y2="211" />
+<line data-parent="0.1.1" data-child="0.1.1.1" x1="562" y1="151" x2="562" y2="211" />
+<line data-parent="0.1.1" data-child="0.1.1.2" x1="562" y1="151" x2="655" y2="211" />
+<line data-parent="0.1.2" data-child="0.1.2.0" x1="821" y1="151" x2="747" y2="211" />
+<line data-parent="0.1.2" data-child="0.1.2.1" x1="821" y1="151" x2="839" y2="211" />
+<line data-parent="0.1.2" data-child="0.1.2.2" x1="821" y1="151" x2="892" y2="211" />
+<line data-parent="0.2.1" data-child="0.2.1.0" x1="987" y1="151" x2="913" y2="211" />
+<line data-parent="0.2.1" data-child="0.2.1.1" x1="987" y1="151" x2="969" y2="211" />
+<line data-parent="0.2.1" data-child="0.2.1.2" x1="987" y1="151" x2="1061" y2="211" />
+<circle cx="562" cy="31" r="20" />
+<text data-node="0" x="562" y="31">1:2</text>
+<circle cx="137" cy="91" r="20" />
+<text data-node="0.0" x="137" y="91">3:4</text>
+<circle cx="562" cy="91" r="20" />
+<text data-node="0.1" x="562" y="91">3:4</text>
+<circle cx="987" cy="91" r="20" />
+<text data-node="0.2" x="987" y="91">3:4</text>
+<rect x="19.5" y="137" width="87" height="28" />
+<text data-node="0.0.0" x="63" y="151">1=3&lt;2=4</text>
+<circle cx="137" cy="151" r="20" />
+<text data-node="0.0.1" x="137" y="151">1:3</text>
+<rect x="167.5" y="137" width="87" height="28" />
+<text data-node="0.0.2" x="211" y="151">1=4&lt;2=3</text>
+<circle cx="303" cy="151" r="20" />
+<text data-node="0.1.0" x="303" y="151">1:3</text>
+<circle cx="562" cy="151" r="20" />
+<text data-node="0.1.1" x="562" y="151">1:3</text>
+<circle cx="821" cy="151" r="20" />
+<text data-node="0.1.2" x="821" y="151">1:3</text>
+<rect x="869.5" y="137" width="87" height="28" />
+<text data-node="0.2.0" x="913" y="151">2=3&lt;1=4</text>
+<circle cx="987" cy="151" r="20" />
+<text data-node="0.2.1" x="987" y="151">1:3</text>
+<rect x="1017.5" y="137" width="87" height="28" />
+<text data-node="0.2.2" x="1061" y="151">2=4&lt;1=3</text>
+<rect x="19.5" y="197" width="87" height="28" />
+<text data-node="0.0.1.0" x="63" y="211">1&lt;2=3=4</text>
+<rect x="111.5" y="197" width="87" height="28" />
+<text data-node="0.0.1.1" x="155" y="211">1=3=4&lt;2</text>
+<rect x="203" y="197" width="16" height="28" />
+<text data-node="0.0.1.2" x="211" y="211">*</text>
+<rect x="224" y="197" width="16" height="28" />
+<text data-node="0.1.0.0" x="232" y="211">*</text>
+<rect x="241.5" y="197" width="87" height="28" />
+<text data-node="0.1.0.1" x="285" y="211">1=2=3&lt;4</text>
+<rect x="333.5" y="197" width="87" height="28" />
+<text data-node="0.1.0.2" x="377" y="211">3&lt;1=2=4</text>
+<rect x="425.5" y="197" width="87" height="28" />
+<text data-node="0.1.1.0" x="469" y="211">1=2&lt;3=4</text>
+<rect x="518.5" y="197" width="87" height="28" />
+<text data-node="0.1.1.1" x="562" y="211">1=2=3=4</text>
+<rect x="611.5" y="197" width="87" height="28" />
+<text data-node="0.1.1.2" x="655" y="211">3=4&lt;1=2</text>
+<rect x="703.5" y="197" width="87" height="28" />
+<text data-node="0.1.2.0" x="747" y="211">1=2=4&lt;3</text>
+<rect x="795.5" y="197" width="87" height="28" />
+<text data-node="0.1.2.1" x="839" y="211">4&lt;1=2=3</text>
+<rect x="884" y="197" width="16" height="28" />
+<text data-node="0.1.2.2" x="892" y="211">*</text>
+<rect x="905" y="197" width="16" height="28" />
+<text data-node="0.2.1.0" x="913" y="211">*</text>
+<rect x="925.5" y="197" width="87" height="28" />
+<text data-node="0.2.1.1" x="969" y="211">2&lt;1=3=4</text>
+<rect x="1017.5" y="197" width="87" height="28" />
+<text data-node="0.2.1.2" x="1061" y="211">2=3=4&lt;1</text>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 332" width="726" height="324" role="img" aria-label="图 27 一个环结构。叶子的左链回到自身，末兄弟的右链回到双亲。">
+  <style>
+    :root { --ink: #1e293b; --muted: #475569; --shade: #dbe5f1; --bg: #fff; --highlight: #18537d; }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e6edf3; --muted: #b3c0ce; --shade: #34485e; --bg: #1b1b1f; --highlight: #94cbff; }
+    }
+    text { fill: var(--ink); font-family: "Times New Roman", "Microsoft YaHei", serif; text-anchor: middle; dominant-baseline: central; font-size: 16px; }
+    .word { font-family: "Cascadia Mono", Consolas, monospace; font-size: 14px; }
+    .cn { font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; font-size: 14px; }
+    .root { fill: var(--highlight); font-weight: bold; }
+    .edge { fill: none; stroke: var(--muted); stroke-width: 1.25; stroke-linejoin: round; stroke-linecap: round; }
+    .node { fill: var(--bg); stroke: var(--ink); stroke-width: 1.4; }
+    .pt { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 9 10" markerWidth="9" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.6 8 5 1 8.4" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <g transform="translate(17 8)">
+  <rect x="46" y="53" width="66" height="28" class="node"/>
+  <path d="M65 53v28 M93 53v28" class="edge"/>
+  <text x="79" y="67" font-style="italic">A</text>
+  <circle cx="103" cy="67" r="3.1" class="pt"/>
+  <circle cx="55" cy="67" r="3.1" class="pt"/>
+  <rect x="46" y="151" width="66" height="28" class="node"/>
+  <path d="M65 151v28 M93 151v28" class="edge"/>
+  <text x="79" y="165" font-style="italic">B</text>
+  <circle cx="103" cy="165" r="3.1" class="pt"/>
+  <circle cx="55" cy="165" r="3.1" class="pt"/>
+  <rect x="189" y="151" width="66" height="28" class="node"/>
+  <path d="M208 151v28 M236 151v28" class="edge"/>
+  <text x="222" y="165" font-style="italic">C</text>
+  <circle cx="246" cy="165" r="3.1" class="pt"/>
+  <circle cx="198" cy="165" r="3.1" class="pt"/>
+  <rect x="189" y="249" width="66" height="28" class="node"/>
+  <path d="M208 249v28 M236 249v28" class="edge"/>
+  <text x="222" y="263" font-style="italic">K</text>
+  <circle cx="246" cy="263" r="3.1" class="pt"/>
+  <circle cx="198" cy="263" r="3.1" class="pt"/>
+  <rect x="331" y="53" width="66" height="28" class="node"/>
+  <path d="M350 53v28 M378 53v28" class="edge"/>
+  <text x="364" y="67" font-style="italic">D</text>
+  <circle cx="388" cy="67" r="3.1" class="pt"/>
+  <circle cx="340" cy="67" r="3.1" class="pt"/>
+  <rect x="331" y="151" width="66" height="28" class="node"/>
+  <path d="M350 151v28 M378 151v28" class="edge"/>
+  <text x="364" y="165" font-style="italic">E</text>
+  <circle cx="388" cy="165" r="3.1" class="pt"/>
+  <circle cx="340" cy="165" r="3.1" class="pt"/>
+  <rect x="473" y="151" width="66" height="28" class="node"/>
+  <path d="M492 151v28 M520 151v28" class="edge"/>
+  <text x="506" y="165" font-style="italic">F</text>
+  <circle cx="530" cy="165" r="3.1" class="pt"/>
+  <circle cx="482" cy="165" r="3.1" class="pt"/>
+  <rect x="615" y="151" width="66" height="28" class="node"/>
+  <path d="M634 151v28 M662 151v28" class="edge"/>
+  <text x="648" y="165" font-style="italic">G</text>
+  <circle cx="672" cy="165" r="3.1" class="pt"/>
+  <circle cx="624" cy="165" r="3.1" class="pt"/>
+  <rect x="331" y="249" width="66" height="28" class="node"/>
+  <path d="M350 249v28 M378 249v28" class="edge"/>
+  <text x="364" y="263" font-style="italic">H</text>
+  <circle cx="388" cy="263" r="3.1" class="pt"/>
+  <circle cx="340" cy="263" r="3.1" class="pt"/>
+  <rect x="473" y="249" width="66" height="28" class="node"/>
+  <path d="M492 249v28 M520 249v28" class="edge"/>
+  <text x="506" y="263" font-style="italic">J</text>
+  <circle cx="530" cy="263" r="3.1" class="pt"/>
+  <circle cx="482" cy="263" r="3.1" class="pt"/>
+  <path d="M55 67v81" class="edge" marker-end="url(#arr)"/>
+  <path d="M103 67 H328" class="edge" marker-end="url(#arr)"/>
+  <path d="M55 165 v22 C55 216 17 210 17 171 C17 121 55 122 55 148" class="edge" marker-end="url(#arr)"/>
+  <path d="M103 165 H186" class="edge" marker-end="url(#arr)"/>
+  <path d="M198 165v81" class="edge" marker-end="url(#arr)"/>
+  <path d="M246 165 C297 165 292 113 238 113 H71 C-8 113 -14 21 28 21 Q55 21 55 50" class="edge" marker-end="url(#arr)"/>
+  <path d="M198 263 v22 C198 314 160 308 160 269 C160 219 198 220 198 246" class="edge" marker-end="url(#arr)"/>
+  <path d="M246 263 C297 263 292 211 238 211 H214 C135 211 129 119 171 119 Q198 119 198 148" class="edge" marker-end="url(#arr)"/>
+  <path d="M340 67v81" class="edge" marker-end="url(#arr)"/>
+  <path d="M388 67 C457 67 442 10 366 10 H93 C-38 10 -12 67 43 67" class="edge" marker-end="url(#arr)"/>
+  <path d="M340 165v81" class="edge" marker-end="url(#arr)"/>
+  <path d="M388 165 H470" class="edge" marker-end="url(#arr)"/>
+  <path d="M482 165v81" class="edge" marker-end="url(#arr)"/>
+  <path d="M530 165 H612" class="edge" marker-end="url(#arr)"/>
+  <path d="M624 165 v22 C624 216 586 210 586 171 C586 121 624 122 624 148" class="edge" marker-end="url(#arr)"/>
+  <path d="M672 165 C723 165 718 113 664 113 H356 C277 113 271 21 313 21 Q340 21 340 50" class="edge" marker-end="url(#arr)"/>
+  <path d="M340 263 v22 C340 314 302 308 302 269 C302 219 340 220 340 246" class="edge" marker-end="url(#arr)"/>
+  <path d="M388 263 C439 263 434 211 380 211 H356 C277 211 271 119 313 119 Q340 119 340 148" class="edge" marker-end="url(#arr)"/>
+  <path d="M482 263 v22 C482 314 444 308 444 269 C444 219 482 220 482 246" class="edge" marker-end="url(#arr)"/>
+  <path d="M530 263 C581 263 576 211 522 211 H498 C419 211 413 119 455 119 Q482 119 482 148" class="edge" marker-end="url(#arr)"/>
+  </g>
+</svg>

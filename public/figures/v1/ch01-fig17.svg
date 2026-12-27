@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 280" width="239" height="239" role="img" aria-label="图 17 约瑟夫问题，n = 8，m = 4">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 9 5 L 1 8.5" fill="none" stroke="var(--ink, #1a1a1a)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <style>
+    :root { --ink: #1a1a1a; }
+    @media (prefers-color-scheme: dark) { :root { --ink: #e8e8e8; } }
+    .ink { stroke: var(--ink); fill: none; }
+    .node { stroke: var(--ink); fill: none; }
+    .lbl { fill: var(--ink); font-family: "KaTeX_Main", "Times New Roman", Georgia, serif; }
+  </style>
+
+  <!-- Directed arcs between 8 nodes on circle centered at (140, 140), R=104, node r=18 -->
+  <!-- Angles clockwise from top (-90°): -90, -45, 0, 45, 90, 135, 180, 225 -->
+  <!-- Arc spans ~24° inside each 45° sector (trim ~10.5° each end for node radius 18) -->
+  <g class="ink" stroke-width="1.5" marker-end="url(#arr)">
+    <path d="M 159.0 37.8 A 104 104 0 0 1 199.9 54.7"/>
+    <path d="M 225.3 80.1 A 104 104 0 0 1 242.2 121.0"/>
+    <path d="M 242.2 159.0 A 104 104 0 0 1 225.3 199.9"/>
+    <path d="M 199.9 225.3 A 104 104 0 0 1 159.0 242.2"/>
+    <path d="M 121.0 242.2 A 104 104 0 0 1 80.1 225.3"/>
+    <path d="M 54.7 199.9 A 104 104 0 0 1 37.8 159.0"/>
+    <path d="M 37.8 121.0 A 104 104 0 0 1 54.7 80.1"/>
+    <path d="M 80.1 54.7 A 104 104 0 0 1 121.0 37.8"/>
+  </g>
+
+  <!-- START label and upward arrow to top node (5) -->
+  <text x="140" y="114" text-anchor="middle" class="lbl" font-size="16" letter-spacing="1.5">START</text>
+  <line x1="140" y1="96" x2="140" y2="57" class="ink" stroke-width="1.5" marker-end="url(#arr)"/>
+
+  <!-- 8 numbered circles: 5, 4, 6, 1, 3, 8, 7, 2 -->
+  <g stroke-width="1.5">
+    <circle cx="140.0" cy="36.0" r="18" class="node"/>
+    <circle cx="213.5" cy="66.5" r="18" class="node"/>
+    <circle cx="244.0" cy="140.0" r="18" class="node"/>
+    <circle cx="213.5" cy="213.5" r="18" class="node"/>
+    <circle cx="140.0" cy="244.0" r="18" class="node"/>
+    <circle cx="66.5" cy="213.5" r="18" class="node"/>
+    <circle cx="36.0" cy="140.0" r="18" class="node"/>
+    <circle cx="66.5" cy="66.5" r="18" class="node"/>
+  </g>
+
+  <g class="lbl" font-size="18" text-anchor="middle" dominant-baseline="central">
+    <text x="140.0" y="36.5">5</text>
+    <text x="213.5" y="67.0">4</text>
+    <text x="244.0" y="140.5">6</text>
+    <text x="213.5" y="214.0">1</text>
+    <text x="140.0" y="244.5">3</text>
+    <text x="66.5" y="214.0">8</text>
+    <text x="36.0" y="140.5">7</text>
+    <text x="66.5" y="67.0">2</text>
+  </g>
+</svg>

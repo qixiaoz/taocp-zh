@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 74" width="680" height="68" role="img" aria-label="存储布局：A、B、C 三类保留块分布">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #64748b;
+      --shade: #cbd5e1;
+      --shade-mid: #94a3b8;
+      --dark-blk: #1e293b;
+      --bg: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #3b4656;
+        --shade-mid: #64748b;
+        --dark-blk: #cbd5e1;
+        --bg: #161b22;
+      }
+    }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.4; }
+    .sh { stroke: none; fill: var(--shade); }
+    .sh-mid { stroke: none; fill: var(--shade-mid); }
+    .solid { stroke: none; fill: var(--dark-blk); }
+    .line { stroke: var(--ink); fill: none; stroke-width: 1.4; }
+    .math { fill: var(--ink); font-family: 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .serif { fill: var(--ink); font-family: 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+  </style>
+  <line x1="18" y1="28" x2="18" y2="66" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="52" y="32" width="32" height="30" class="sh-mid"/>
+  <text x="68.0" y="22" class="math" font-weight="bold" font-size="18" text-anchor="middle">A</text>
+  <line x1="52" y1="28" x2="52" y2="66" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="84" y1="28" x2="84" y2="66" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="124" y="32" width="48" height="30" class="sh-mid"/>
+  <text x="148.0" y="22" class="math" font-weight="bold" font-size="18" text-anchor="middle">B</text>
+  <line x1="124" y1="28" x2="124" y2="66" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="172" y="32" width="52" height="30" class="sh-mid"/>
+  <text x="198.0" y="22" class="math" font-weight="bold" font-size="18" text-anchor="middle">C</text>
+  <line x1="172" y1="28" x2="172" y2="66" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="224" y="32" width="32" height="30" class="sh-mid"/>
+  <text x="240.0" y="22" class="math" font-weight="bold" font-size="18" text-anchor="middle">C</text>
+  <line x1="224" y1="28" x2="224" y2="66" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="256" y="32" width="38" height="30" class="sh-mid"/>
+  <text x="275.0" y="22" class="math" font-weight="bold" font-size="18" text-anchor="middle">B</text>
+  <line x1="256" y1="28" x2="256" y2="66" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="294" y1="28" x2="294" y2="66" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="344" y="32" width="34" height="30" class="sh-mid"/>
+  <text x="361.0" y="22" class="math" font-weight="bold" font-size="18" text-anchor="middle">A</text>
+  <line x1="344" y1="28" x2="344" y2="66" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="378" y1="28" x2="378" y2="66" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="414" y="32" width="44" height="30" class="sh-mid"/>
+  <text x="436.0" y="22" class="math" font-weight="bold" font-size="18" text-anchor="middle">B</text>
+  <line x1="414" y1="28" x2="414" y2="66" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="458" y="32" width="44" height="30" class="sh-mid"/>
+  <text x="480.0" y="22" class="math" font-weight="bold" font-size="18" text-anchor="middle">B</text>
+  <line x1="458" y1="28" x2="458" y2="66" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="502" y1="28" x2="502" y2="66" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="530" y="32" width="54" height="30" class="sh-mid"/>
+  <text x="557.0" y="22" class="math" font-weight="bold" font-size="18" text-anchor="middle">B</text>
+  <line x1="530" y1="28" x2="530" y2="66" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="584" y="32" width="26" height="30" class="sh-mid"/>
+  <text x="597.0" y="22" class="math" font-weight="bold" font-size="18" text-anchor="middle">C</text>
+  <line x1="584" y1="28" x2="584" y2="66" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="610" y="32" width="46" height="30" class="sh-mid"/>
+  <text x="633.0" y="22" class="math" font-weight="bold" font-size="18" text-anchor="middle">B</text>
+  <line x1="610" y1="28" x2="610" y2="66" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="656" y1="28" x2="656" y2="66" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+  <rect x="696" y="32" width="28" height="30" class="sh-mid"/>
+  <text x="710.0" y="22" class="math" font-weight="bold" font-size="18" text-anchor="middle">B</text>
+  <line x1="696" y1="28" x2="696" y2="66" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="724" y1="28" x2="724" y2="66" stroke="var(--ink)" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

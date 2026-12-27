@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 160" width="680" height="139" role="img" aria-label="题14b：环核BDD的三种中间状态">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style><rect width="780" height="160" fill="none" /><g font-family="serif" font-size="19" text-anchor="middle" stroke="var(--fg)" stroke-width="1.1" fill="var(--fg)">
+<path d="M180,64 L45,126" fill="none" stroke-dasharray="3 3" />
+<path d="M180,64 L600,126" fill="none" />
+<path d="M390,64 L180,126" fill="none" stroke-dasharray="3 3" />
+<path d="M390,64 L600,126" fill="none" />
+<path d="M600,64 L390,126" fill="none" stroke-dasharray="3 3" />
+<path d="M600,64 L735,126" fill="none" />
+<circle cx="180" cy="64" r="12" fill="var(--bg-surface)" /><text x="180" y="70" stroke="none" font-style="italic">j</text>
+<circle cx="390" cy="64" r="12" fill="var(--bg-surface)" /><text x="390" y="70" stroke="none" font-style="italic">j</text>
+<circle cx="600" cy="64" r="12" fill="var(--bg-surface)" /><text x="600" y="70" stroke="none" font-style="italic">j</text>
+<rect x="34" y="115" width="22" height="22" fill="var(--bg-surface)" /><text x="45" y="133" stroke="none" font-size="23">⊥</text>
+<rect x="724" y="115" width="22" height="22" fill="var(--bg-surface)" /><text x="735" y="133" stroke="none" font-size="23">⊥</text>
+<rect x="104" y="8" width="152" height="23" fill="var(--bg-surface)" stroke="none" /><text x="180" y="25" stroke="none" font-size="17">(<tspan font-style="italic">x</tspan><tspan dy="5" font-size="12">j−2</tspan><tspan dy="-5" font-style="italic">x</tspan><tspan dy="5" font-size="12">j−1</tspan><tspan dy="-5"> = 00)</tspan></text>
+<rect x="314" y="8" width="152" height="23" fill="var(--bg-surface)" stroke="none" /><text x="390" y="25" stroke="none" font-size="17">(<tspan font-style="italic">x</tspan><tspan dy="5" font-size="12">j−2</tspan><tspan dy="-5" font-style="italic">x</tspan><tspan dy="5" font-size="12">j−1</tspan><tspan dy="-5"> = 10)</tspan></text>
+<rect x="524" y="8" width="152" height="23" fill="var(--bg-surface)" stroke="none" /><text x="600" y="25" stroke="none" font-size="17">(<tspan font-style="italic">x</tspan><tspan dy="5" font-size="12">j−1</tspan><tspan dy="-5"> = 1)</tspan></text>
+<rect x="104" y="124" width="152" height="23" fill="var(--bg-surface)" stroke="none" /><text x="180" y="141" stroke="none" font-size="17">(<tspan font-style="italic">x</tspan><tspan dy="5" font-size="12">j−1</tspan><tspan dy="-5" font-style="italic">x</tspan><tspan dy="5" font-size="12">j</tspan><tspan dy="-5"> = 00)</tspan></text>
+<rect x="314" y="124" width="152" height="23" fill="var(--bg-surface)" stroke="none" /><text x="390" y="141" stroke="none" font-size="17">(<tspan font-style="italic">x</tspan><tspan dy="5" font-size="12">j−1</tspan><tspan dy="-5" font-style="italic">x</tspan><tspan dy="5" font-size="12">j</tspan><tspan dy="-5"> = 10)</tspan></text>
+<rect x="524" y="124" width="152" height="23" fill="var(--bg-surface)" stroke="none" /><text x="600" y="141" stroke="none" font-size="17">(<tspan font-style="italic">x</tspan><tspan dy="5" font-size="12">j</tspan><tspan dy="-5"> = 1)</tspan></text>
+<text x="764" y="134" stroke="none">，</text>
+</g></svg>

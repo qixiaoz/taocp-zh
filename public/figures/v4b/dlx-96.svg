@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 150" width="384" height="128" role="img" aria-labelledby="t">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style><title id="t">式 (96) 的两种分支次序</title><path d="M177 8L42 35" stroke="var(--fg)" fill="none" /><path d="M177 8L130 35" stroke="var(--fg)" fill="none" /><path d="M177 8L306 35" stroke="var(--fg)" fill="none" /><circle cx="177" cy="8" r="3" fill="var(--fg)" /><text text-anchor="middle" font-size="17" font-family="serif" fill="var(--fg)" x="42" y="54">T<tspan dy="4" font-size="12">1</tspan><tspan dy="-4"> ⊕ T′</tspan></text><text text-anchor="middle" font-size="17" font-family="serif" fill="var(--fg)" x="130" y="54">T<tspan dy="4" font-size="12">2</tspan><tspan dy="-4"> ⊕ T′</tspan></text><text text-anchor="middle" font-size="17" font-family="serif" fill="var(--fg)" x="213" y="54">…</text><text text-anchor="middle" font-size="17" font-family="serif" fill="var(--fg)" x="306" y="54">T<tspan dy="4" font-size="12" font-style="italic">d</tspan><tspan dy="-4"> ⊕ T′</tspan></text><text text-anchor="middle" font-size="17" font-family="serif" fill="var(--fg)" x="401" y="46">d ≤ d′</text><path d="M177 82L42 109" stroke="var(--fg)" fill="none" /><path d="M177 82L130 109" stroke="var(--fg)" fill="none" /><path d="M177 82L306 109" stroke="var(--fg)" fill="none" /><circle cx="177" cy="82" r="3" fill="var(--fg)" /><text text-anchor="middle" font-size="17" font-family="serif" fill="var(--fg)" x="42" y="128">T ⊕ T′<tspan dy="4" dx="-3" font-size="12">1</tspan></text><text text-anchor="middle" font-size="17" font-family="serif" fill="var(--fg)" x="130" y="128">T ⊕ T′<tspan dy="4" dx="-3" font-size="12">2</tspan></text><text text-anchor="middle" font-size="17" font-family="serif" fill="var(--fg)" x="213" y="128">…</text><text text-anchor="middle" font-size="17" font-family="serif" fill="var(--fg)" x="306" y="128">T ⊕ T′<tspan dy="4" dx="-3" font-size="12" font-style="italic">d′</tspan></text><text text-anchor="middle" font-size="17" font-family="serif" fill="var(--fg)" x="401" y="120">d &gt; d′</text></svg>

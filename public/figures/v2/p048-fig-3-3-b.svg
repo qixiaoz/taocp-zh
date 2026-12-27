@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 398 254" width="398" height="254" role="img" aria-labelledby="title desc">
+  <title id="title">图 3(b)：均匀随机实数的分布函数</title>
+  <desc id="desc">横轴标出 0、二分之一和 1。分布函数在 0 和 1 之间从 0 线性增长到 1。</desc>
+  <style>
+    :root { --ink: #1e293b; --grid: #8997ab; --curve: #355f8e; }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e6edf3; --grid: #66768d; --curve: #9bc5fd; }
+    }
+    text { fill: var(--ink); font: 16px 'Times New Roman','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif; text-anchor: middle; }
+    .axis, .grid, .curve { fill: none; stroke: var(--ink); stroke-width: 1.2; }
+    .grid { stroke: var(--grid); stroke-width: 1; }
+    .curve { stroke-width: 2.4; stroke-linejoin: round; }
+  </style>
+  <path class="grid" d="M54 16V200M210 16V200M288 16V200M366 16V200M18 44H66M120 44H380M18 116H66M120 116H380"/>
+  <path class="axis" d="M18 188H380M132 16V200"/>
+  <path class="curve" d="M18 188H132L288 44H380"/>
+  <text x="93" y="49"><tspan font-style="italic">y</tspan> = 1</text>
+  <text x="85" y="121"><tspan font-style="italic">y</tspan> =</text>
+  <text x="104" y="113" style="font-size:13px">1</text>
+  <path class="axis" d="M97 117h14"/>
+  <text x="104" y="130" style="font-size:13px">2</text>
+  <text x="132" y="225"><tspan font-style="italic">x</tspan> = 0</text>
+  <text x="202" y="225"><tspan font-style="italic">x</tspan> =</text>
+  <text x="221" y="217" style="font-size:13px">1</text>
+  <path class="axis" d="M214 221h14"/>
+  <text x="221" y="234" style="font-size:13px">2</text>
+  <text x="288" y="225"><tspan font-style="italic">x</tspan> = 1</text>
+</svg>

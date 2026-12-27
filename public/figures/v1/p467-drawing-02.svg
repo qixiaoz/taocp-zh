@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="20 0 464 290" width="630" height="394" role="img" aria-label="线索二叉树前驱与后继链示意图">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #475569;
+      --shade: #e2e8f0;
+      --shade-soft: #f1f5f9;
+      --shade-strong: #94a3b8;
+      --bg: #ffffff;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #2d3748;
+        --shade-soft: #21262d;
+        --shade-strong: #64748b;
+        --bg: #161b22;
+        --accent: #60a5fa;
+        --accent-soft: #1e3a5f;
+      }
+    }
+    .ink { stroke: var(--ink); fill: none; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.15; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.45; }
+    .bold { stroke: var(--ink); fill: none; stroke-width: 2.0; }
+    .dash { stroke: var(--ink); fill: none; stroke-width: 1.15; stroke-dasharray: 5,3.5; }
+    .muted-line { stroke: var(--muted); fill: none; stroke-width: 1.05; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .sh { stroke: var(--ink); fill: var(--shade); stroke-width: 1.15; }
+    .sh-soft { stroke: var(--ink); fill: var(--shade-soft); stroke-width: 1.15; }
+    .sh-nb { stroke: none; fill: var(--shade); }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .txt-m { fill: var(--muted); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .serif { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .mono { fill: var(--ink); font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Consolas', monospace; }
+    .dot { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-rev" viewBox="0 0 10 10" refX="1.8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9,1.5 L1.5,5 L9,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-solid" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0.5,1.2 L8.8,5 L0.5,8.8 L2.6,5 Z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arr-solid-rev" viewBox="0 0 10 10" refX="2.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,1.2 L1.2,5 L9.5,8.8 L7.4,5 Z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+<path d="M 52,14 C 52,160 60,214 84,204" class="dash"/>
+<path d="M 106,202 C 124,202 128,186 122,175" class="dash"/>
+<path d="M 128,168 C 146,168 150,152 144,141" class="dash"/>
+<path d="M 150,134 C 168,134 172,118 166,107" class="dash"/>
+<path d="M 172,100 C 180,100 180,87 180,73" class="dash"/>
+<path d="M 194,100 C 188,100 188,87 188,73" class="dash"/>
+<path d="M 214,134 C 198,134 194,118 200,107" class="dash"/>
+<path d="M 234,168 C 218,168 214,152 220,141" class="dash"/>
+<path d="M 254,202 C 238,202 234,186 240,175" class="dash"/>
+<path d="M 276,204 C 314,218 310,126 302,42" class="dash"/>
+<path d="M 362,132 C 330,140 314,88 306,40" class="dash"/>
+<path d="M 426,64 C 446,64 452,40 452,14" class="dash"/>
+<path d="M 406,96 C 424,96 426,84 420,74" class="dash"/>
+<path d="M 406,160 C 424,148 420,114 404,104" class="dash"/>
+<path d="M 362,192 C 350,180 356,144 366,136" class="dash"/>
+<path d="M 406,226 C 424,210 420,178 404,168" class="dash"/>
+<path d="M 362,262 C 350,248 356,210 366,200" class="dash"/>
+<path d="M 384,268 C 408,274 414,248 404,234" class="dash"/>
+<line x1="288.9" y1="33.1" x2="195.1" y2="58.9" class="thin"/>
+<line x1="311.0" y1="33.3" x2="403.0" y2="60.7" class="thin"/>
+<line x1="177.8" y1="71.7" x2="168.2" y2="86.3" class="thin"/>
+<line x1="155.8" y1="105.7" x2="146.2" y2="120.3" class="thin"/>
+<line x1="133.8" y1="139.7" x2="124.2" y2="154.3" class="thin"/>
+<line x1="111.8" y1="173.7" x2="102.2" y2="188.3" class="thin"/>
+<line x1="189.8" y1="71.9" x2="198.2" y2="86.1" class="thin"/>
+<line x1="209.8" y1="105.9" x2="218.2" y2="120.1" class="thin"/>
+<line x1="229.8" y1="139.9" x2="238.2" y2="154.1" class="thin"/>
+<line x1="249.8" y1="173.9" x2="258.2" y2="188.1" class="thin"/>
+<line x1="407.9" y1="73.8" x2="400.1" y2="86.2" class="thin"/>
+<line x1="387.9" y1="105.8" x2="380.1" y2="118.2" class="thin"/>
+<line x1="380.1" y1="137.8" x2="387.9" y2="150.2" class="thin"/>
+<line x1="387.9" y1="169.8" x2="380.1" y2="182.2" class="thin"/>
+<line x1="379.8" y1="201.9" x2="388.2" y2="216.1" class="thin"/>
+<line x1="388.2" y1="235.9" x2="379.8" y2="250.1" class="thin"/>
+<circle cx="300.0" cy="30.0" r="11.5" class="box"/>
+<circle cx="184.0" cy="62.0" r="11.5" class="box"/>
+<text x="184.0" y="62.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="12.0">P</text>
+<circle cx="162.0" cy="96.0" r="11.5" class="box"/>
+<circle cx="140.0" cy="130.0" r="11.5" class="box"/>
+<circle cx="118.0" cy="164.0" r="11.5" class="box"/>
+<circle cx="96.0" cy="198.0" r="11.5" class="box"/>
+<circle cx="204.0" cy="96.0" r="11.5" class="box"/>
+<circle cx="224.0" cy="130.0" r="11.5" class="box"/>
+<circle cx="244.0" cy="164.0" r="11.5" class="box"/>
+<circle cx="264.0" cy="198.0" r="11.5" class="box"/>
+<circle cx="414.0" cy="64.0" r="11.5" class="box"/>
+<circle cx="394.0" cy="96.0" r="11.5" class="box"/>
+<circle cx="374.0" cy="128.0" r="11.5" class="box"/>
+<circle cx="394.0" cy="160.0" r="11.5" class="box"/>
+<circle cx="374.0" cy="192.0" r="11.5" class="box"/>
+<circle cx="394.0" cy="226.0" r="11.5" class="box"/>
+<circle cx="374.0" cy="260.0" r="11.5" class="box"/>
+<text x="374.0" y="260.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="11.0"><tspan class="math">P</tspan><tspan font-family="Cambria Math, Segoe UI Symbol, serif">♯</tspan></text>
+</svg>

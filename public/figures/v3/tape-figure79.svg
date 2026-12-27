@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 360" width="680" height="185">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style><rect width="1320" height="360" fill="none" /><defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M1 1 L7 4 L1 7" fill="none" stroke="var(--fg)" /></marker></defs><g stroke="var(--fg)" stroke-width="2"><ellipse cx="1110" cy="225" rx="160" ry="78" fill="var(--bg-surface)" /><path d="M950 160 V225 C950 330 1270 330 1270 225 V160" fill="none" /><ellipse cx="1110" cy="160" rx="160" ry="78" fill="var(--bg-surface)" /><ellipse cx="1110" cy="165" rx="140" ry="61" fill="none" stroke-dasharray="2 5" /><path d="M990 168 V228 C990 300 1230 300 1230 228 V168" fill="var(--surface)" /><ellipse cx="1110" cy="168" rx="120" ry="52" fill="var(--surface)" /><ellipse cx="1110" cy="168" rx="60" ry="24" fill="var(--surface-mid)" /><path d="M1050 168 V195 C1050 224 1170 224 1170 195 V168" fill="var(--surface-mid)" /><ellipse cx="1110" cy="195" rx="59" ry="21" fill="var(--bg-surface)" /><rect x="30" y="255" width="190" height="42" fill="var(--surface)" /><rect x="220" y="255" width="210" height="42" fill="var(--surface-mid)" /><text x="325.0" y="284" font-size="24" text-anchor="middle" font-family="serif" fill="var(--fg)">块1</text><rect x="430" y="255" width="35" height="42" fill="var(--surface)" /><rect x="465" y="255" width="270" height="42" fill="var(--surface-mid)" /><text x="600.0" y="284" font-size="24" text-anchor="middle" font-family="serif" fill="var(--fg)">块2</text><rect x="735" y="255" width="40" height="42" fill="var(--surface)" /><rect x="775" y="255" width="240" height="42" fill="var(--surface-mid)" /><text x="895.0" y="284" font-size="24" text-anchor="middle" font-family="serif" fill="var(--fg)">块3</text><rect x="1015" y="255" width="35" height="42" fill="var(--surface)" /><rect x="1050" y="255" width="175" height="42" fill="var(--surface-mid)" /><text x="1137.5" y="284" font-size="24" text-anchor="middle" font-family="serif" fill="var(--fg)">块4</text><g fill="none" marker-end="url(#a)"><path d="M130 175 V252" /><path d="M630 160 L448 252" /><path d="M705 160 L755 252" /></g></g><text x="130" y="160" font-size="24" text-anchor="middle" font-family="serif" fill="var(--fg)">载入点</text><text x="665" y="145" font-size="24" text-anchor="middle" font-family="serif" fill="var(--fg)">块间间隔</text></svg>

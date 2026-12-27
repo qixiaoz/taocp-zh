@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="12 -4 530 237" width="664" height="297" role="img" aria-label="式 (2) 九结点二叉树的三字段存储表示">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #475569;
+      --shade: #e2e8f0;
+      --shade-soft: #f1f5f9;
+      --shade-strong: #94a3b8;
+      --bg: #ffffff;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #2d3748;
+        --shade-soft: #21262d;
+        --shade-strong: #64748b;
+        --bg: #161b22;
+        --accent: #60a5fa;
+        --accent-soft: #1e3a5f;
+      }
+    }
+    .ink { stroke: var(--ink); fill: none; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.15; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.45; }
+    .bold { stroke: var(--ink); fill: none; stroke-width: 2.0; }
+    .dash { stroke: var(--ink); fill: none; stroke-width: 1.15; stroke-dasharray: 5,3.5; }
+    .muted-line { stroke: var(--muted); fill: none; stroke-width: 1.05; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .sh { stroke: var(--ink); fill: var(--shade); stroke-width: 1.15; }
+    .sh-soft { stroke: var(--ink); fill: var(--shade-soft); stroke-width: 1.15; }
+    .sh-nb { stroke: none; fill: var(--shade); }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .txt-m { fill: var(--muted); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .serif { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .mono { fill: var(--ink); font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Consolas', monospace; }
+    .dot { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-rev" viewBox="0 0 10 10" refX="1.8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9,1.5 L1.5,5 L9,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-solid" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0.5,1.2 L8.8,5 L0.5,8.8 L2.6,5 Z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arr-solid-rev" viewBox="0 0 10 10" refX="2.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,1.2 L1.2,5 L9.5,8.8 L7.4,5 Z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+<text x="360.0" y="14.0" text-anchor="middle" dominant-baseline="central" class="mono" font-size="13.0">T</text>
+<path d="M 350,14 Q 290,14 252.0,40.0" class="thin" marker-end="url(#arr)"/>
+<rect x="222.0" y="42.0" width="16.0" height="22.0" class="box"/>
+<rect x="238.0" y="42.0" width="28.0" height="22.0" class="box"/>
+<rect x="266.0" y="42.0" width="16.0" height="22.0" class="box"/>
+<text x="252.0" y="53.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="12.5">A</text>
+<circle cx="230.0" cy="53.0" r="2.2" class="dot"/>
+<circle cx="274.0" cy="53.0" r="2.2" class="dot"/>
+<rect x="122.0" y="90.0" width="16.0" height="22.0" class="box"/>
+<rect x="138.0" y="90.0" width="28.0" height="22.0" class="box"/>
+<rect x="166.0" y="90.0" width="16.0" height="22.0" class="box"/>
+<text x="152.0" y="101.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="12.5">B</text>
+<circle cx="130.0" cy="101.0" r="2.2" class="dot"/>
+<circle cx="174.0" cy="101.0" r="2.2" class="dot"/>
+<rect x="322.0" y="90.0" width="16.0" height="22.0" class="box"/>
+<rect x="338.0" y="90.0" width="28.0" height="22.0" class="box"/>
+<rect x="366.0" y="90.0" width="16.0" height="22.0" class="box"/>
+<text x="352.0" y="101.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="12.5">C</text>
+<circle cx="330.0" cy="101.0" r="2.2" class="dot"/>
+<circle cx="374.0" cy="101.0" r="2.2" class="dot"/>
+<rect x="22.0" y="138.0" width="16.0" height="22.0" class="box"/>
+<rect x="38.0" y="138.0" width="28.0" height="22.0" class="box"/>
+<rect x="66.0" y="138.0" width="16.0" height="22.0" class="box"/>
+<text x="52.0" y="149.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="12.5">D</text>
+<circle cx="30.0" cy="149.0" r="2.2" class="dot"/>
+<circle cx="74.0" cy="149.0" r="2.2" class="dot"/>
+<rect x="222.0" y="138.0" width="16.0" height="22.0" class="box"/>
+<rect x="238.0" y="138.0" width="28.0" height="22.0" class="box"/>
+<rect x="266.0" y="138.0" width="16.0" height="22.0" class="box"/>
+<text x="252.0" y="149.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="12.5">E</text>
+<circle cx="230.0" cy="149.0" r="2.2" class="dot"/>
+<circle cx="274.0" cy="149.0" r="2.2" class="dot"/>
+<rect x="422.0" y="138.0" width="16.0" height="22.0" class="box"/>
+<rect x="438.0" y="138.0" width="28.0" height="22.0" class="box"/>
+<rect x="466.0" y="138.0" width="16.0" height="22.0" class="box"/>
+<text x="452.0" y="149.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="12.5">F</text>
+<circle cx="430.0" cy="149.0" r="2.2" class="dot"/>
+<circle cx="474.0" cy="149.0" r="2.2" class="dot"/>
+<rect x="272.0" y="186.0" width="16.0" height="22.0" class="box"/>
+<rect x="288.0" y="186.0" width="28.0" height="22.0" class="box"/>
+<rect x="316.0" y="186.0" width="16.0" height="22.0" class="box"/>
+<text x="302.0" y="197.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="12.5">G</text>
+<circle cx="280.0" cy="197.0" r="2.2" class="dot"/>
+<circle cx="324.0" cy="197.0" r="2.2" class="dot"/>
+<rect x="376.0" y="186.0" width="16.0" height="22.0" class="box"/>
+<rect x="392.0" y="186.0" width="28.0" height="22.0" class="box"/>
+<rect x="420.0" y="186.0" width="16.0" height="22.0" class="box"/>
+<text x="406.0" y="197.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="12.5">H</text>
+<circle cx="384.0" cy="197.0" r="2.2" class="dot"/>
+<circle cx="428.0" cy="197.0" r="2.2" class="dot"/>
+<rect x="472.0" y="186.0" width="16.0" height="22.0" class="box"/>
+<rect x="488.0" y="186.0" width="28.0" height="22.0" class="box"/>
+<rect x="516.0" y="186.0" width="16.0" height="22.0" class="box"/>
+<text x="502.0" y="197.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="12.5">J</text>
+<circle cx="480.0" cy="197.0" r="2.2" class="dot"/>
+<circle cx="524.0" cy="197.0" r="2.2" class="dot"/>
+<path d="M 230.0,53.0 Q 152.0,53.0 152.0,88.5" class="thin" marker-end="url(#arr)"/>
+<path d="M 274.0,53.0 Q 352.0,53.0 352.0,88.5" class="thin" marker-end="url(#arr)"/>
+<path d="M 130.0,101.0 Q 52.0,101.0 52.0,136.5" class="thin" marker-end="url(#arr)"/>
+<path d="M 330.0,101.0 Q 252.0,101.0 252.0,136.5" class="thin" marker-end="url(#arr)"/>
+<path d="M 374.0,101.0 Q 452.0,101.0 452.0,136.5" class="thin" marker-end="url(#arr)"/>
+<path d="M 274.0,149.0 Q 302.0,149.0 302.0,184.5" class="thin" marker-end="url(#arr)"/>
+<path d="M 430.0,149.0 Q 406.0,149.0 406.0,184.5" class="thin" marker-end="url(#arr)"/>
+<path d="M 474.0,149.0 Q 502.0,149.0 502.0,184.5" class="thin" marker-end="url(#arr)"/>
+<line x1="174.0" y1="101.0" x2="174.0" y2="120.0" class="thin"/><line x1="167.0" y1="120.0" x2="181.0" y2="120.0" class="thin"/><line x1="169.5" y1="123.5" x2="178.5" y2="123.5" class="thin"/><line x1="172.0" y1="127.0" x2="176.0" y2="127.0" class="thin"/>
+<line x1="30.0" y1="149.0" x2="30.0" y2="168.0" class="thin"/><line x1="23.0" y1="168.0" x2="37.0" y2="168.0" class="thin"/><line x1="25.5" y1="171.5" x2="34.5" y2="171.5" class="thin"/><line x1="28.0" y1="175.0" x2="32.0" y2="175.0" class="thin"/>
+<line x1="74.0" y1="149.0" x2="74.0" y2="168.0" class="thin"/><line x1="67.0" y1="168.0" x2="81.0" y2="168.0" class="thin"/><line x1="69.5" y1="171.5" x2="78.5" y2="171.5" class="thin"/><line x1="72.0" y1="175.0" x2="76.0" y2="175.0" class="thin"/>
+<line x1="230.0" y1="149.0" x2="230.0" y2="168.0" class="thin"/><line x1="223.0" y1="168.0" x2="237.0" y2="168.0" class="thin"/><line x1="225.5" y1="171.5" x2="234.5" y2="171.5" class="thin"/><line x1="228.0" y1="175.0" x2="232.0" y2="175.0" class="thin"/>
+<line x1="280.0" y1="197.0" x2="280.0" y2="216.0" class="thin"/><line x1="273.0" y1="216.0" x2="287.0" y2="216.0" class="thin"/><line x1="275.5" y1="219.5" x2="284.5" y2="219.5" class="thin"/><line x1="278.0" y1="223.0" x2="282.0" y2="223.0" class="thin"/>
+<line x1="324.0" y1="197.0" x2="324.0" y2="216.0" class="thin"/><line x1="317.0" y1="216.0" x2="331.0" y2="216.0" class="thin"/><line x1="319.5" y1="219.5" x2="328.5" y2="219.5" class="thin"/><line x1="322.0" y1="223.0" x2="326.0" y2="223.0" class="thin"/>
+<line x1="384.0" y1="197.0" x2="384.0" y2="216.0" class="thin"/><line x1="377.0" y1="216.0" x2="391.0" y2="216.0" class="thin"/><line x1="379.5" y1="219.5" x2="388.5" y2="219.5" class="thin"/><line x1="382.0" y1="223.0" x2="386.0" y2="223.0" class="thin"/>
+<line x1="428.0" y1="197.0" x2="428.0" y2="216.0" class="thin"/><line x1="421.0" y1="216.0" x2="435.0" y2="216.0" class="thin"/><line x1="423.5" y1="219.5" x2="432.5" y2="219.5" class="thin"/><line x1="426.0" y1="223.0" x2="430.0" y2="223.0" class="thin"/>
+<line x1="480.0" y1="197.0" x2="480.0" y2="216.0" class="thin"/><line x1="473.0" y1="216.0" x2="487.0" y2="216.0" class="thin"/><line x1="475.5" y1="219.5" x2="484.5" y2="219.5" class="thin"/><line x1="478.0" y1="223.0" x2="482.0" y2="223.0" class="thin"/>
+<line x1="524.0" y1="197.0" x2="524.0" y2="216.0" class="thin"/><line x1="517.0" y1="216.0" x2="531.0" y2="216.0" class="thin"/><line x1="519.5" y1="219.5" x2="528.5" y2="219.5" class="thin"/><line x1="522.0" y1="223.0" x2="526.0" y2="223.0" class="thin"/>
+</svg>

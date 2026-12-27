@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 56" width="700" height="56" role="img" aria-label="存储布局：保留可用区域的一部分">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #64748b;
+      --shade: #cbd5e1;
+      --shade-mid: #94a3b8;
+      --dark-blk: #1e293b;
+      --bg: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #3b4656;
+        --shade-mid: #64748b;
+        --dark-blk: #cbd5e1;
+        --bg: #161b22;
+      }
+    }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.4; }
+    .sh { stroke: none; fill: var(--shade); }
+    .sh-mid { stroke: none; fill: var(--shade-mid); }
+    .solid { stroke: none; fill: var(--dark-blk); }
+    .line { stroke: var(--ink); fill: none; stroke-width: 1.4; }
+    .math { fill: var(--ink); font-family: 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .serif { fill: var(--ink); font-family: 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+  </style>
+  <rect x="16" y="12" width="80" height="32" class="solid"/>
+  <rect x="96" y="12" width="152" height="32" fill="var(--bg)"/>
+  <rect x="248" y="12" width="104" height="32" class="solid"/>
+  <rect x="352" y="12" width="252" height="32" class="sh-mid"/>
+  <rect x="604" y="12" width="80" height="32" class="solid"/>
+  <rect x="16" y="12" width="668" height="32" fill="none" stroke="var(--ink)" stroke-width="1.4"/>
+</svg>

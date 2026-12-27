@@ -1,0 +1,142 @@
+/* The five volume contents pages follow the title page's type and rules.
+   Chapter and section headings remain real links and feed the reading outline. */
+.vp-doc .reading-text[data-reading$="/index.md"] {
+  --catalogue-type: Georgia, "Times New Roman", "Songti SC", "Noto Serif CJK SC", "Source Han Serif SC", SimSun, serif;
+  --catalogue-number: #8d432e;
+  --catalogue-leading: calc(var(--book-leading) - .32);
+  --catalogue-indent: 1.45em;
+}
+.dark .vp-doc .reading-text[data-reading$="/index.md"] { --catalogue-number: #eba88b; }
+.vp-doc .reading-text[data-reading$="/index.md"] :is(h1, h2) {
+  font-family: var(--catalogue-type);
+  font-weight: 700;
+  letter-spacing: .025em;
+}
+.vp-doc .reading-text[data-reading$="/index.md"] h1 {
+  margin-bottom: .28em;
+  word-break: keep-all;
+  text-wrap: balance;
+}
+.vp-doc .reading-text[data-reading$="/index.md"] h2 {
+  margin: 1.1em 0 .24em;
+  border-top: 1px solid var(--vp-c-divider);
+  padding-top: .64em;
+  font-size: 1.32em;
+  break-after: avoid;
+}
+.vp-doc .reading-text[data-reading$="/index.md"] h2 .header-anchor { top: .8em; }
+.vp-doc .reading-text[data-reading$="/index.md"] h1 + p + h2 {
+  border-top: 3px double currentColor;
+  margin-top: .65em;
+}
+.vp-doc .reading-text[data-reading$="/index.md"] h3 {
+  margin: .6em 0 .12em;
+  font-family: inherit;
+  font-weight: 620;
+  font-size: 1.05em;
+  break-after: avoid;
+}
+.vp-doc .reading-text[data-reading$="/index.md"] :is(h2, h3) + h3 { margin-top: .14em; }
+.vp-doc .reading-text[data-reading$="/index.md"] p {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .14em 1.5em;
+  margin: 0;
+  font-size: .9em;
+  line-height: var(--catalogue-leading);
+}
+.vp-doc .reading-text[data-reading$="/index.md"] p a {
+  padding-block: .28em;
+  text-decoration: none;
+}
+.vp-doc .reading-text[data-reading$="/index.md"] ul {
+  padding: 0;
+  list-style: none;
+  margin: 0 0 0 var(--catalogue-indent);
+}
+.vp-doc .reading-text[data-reading$="/index.md"] :is(h2, h3, li) {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: baseline;
+  column-gap: .66em;
+  line-height: var(--catalogue-leading);
+}
+.vp-doc .reading-text[data-reading$="/index.md"] li {
+  margin: 0;
+  font-size: inherit;
+  letter-spacing: normal;
+}
+.vp-doc .reading-text[data-reading$="/index.md"] li > ul { grid-column: 1 / -1; }
+.vp-doc .reading-text[data-reading$="/index.md"] :is(h2, h3, li) > a:first-child {
+  display: flex;
+  align-items: baseline;
+  padding-block: .19em;
+  font-weight: inherit;
+  color: inherit;
+  text-decoration: none;
+}
+.vp-doc .reading-text[data-reading$="/index.md"] a > strong {
+  flex: none;
+  min-width: 4.5em;
+  margin-right: .7em;
+  font: 400 1em/1.3 var(--catalogue-type);
+  font-variant-numeric: lining-nums tabular-nums;
+  white-space: nowrap;
+  color: var(--catalogue-number);
+}
+.vp-doc .reading-text[data-reading$="/index.md"] h2 a > strong { min-width: 0; font-size: .9em; }
+.vp-doc .reading-text[data-reading$="/index.md"] li:has(ul) > a:first-child { font-weight: 580; }
+
+/* A leader ties each answer to its own section even on a wide page. */
+.vp-doc .reading-text[data-reading$="/index.md"] :is(h2, h3, li) > a:has(+ a[href*="/answers/"])::after {
+  content: "";
+  flex: 1;
+  align-self: center;
+  margin-inline-start: .7em;
+  border-bottom: 1px dotted color-mix(in srgb, var(--vp-c-text-2) 40%, transparent);
+}
+.vp-doc .reading-text[data-reading$="/index.md"] :is(h2, h3, li) > a[href*="/answers/"] {
+  align-self: center;
+  font: 400 max(14px, calc(var(--taocp-body-size) * .86))/1.45 var(--book-body);
+  padding: .37em .08em .37em .35em;
+  color: var(--vp-c-brand-1);
+  white-space: nowrap;
+  text-decoration: none;
+}
+.vp-doc .reading-text[data-reading$="/index.md"] h2:last-of-type + ul {
+  margin: 0 0 .75em;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(15em, 100%), 1fr));
+  column-gap: 1.35em;
+}
+.vp-doc .reading-text[data-reading$="/index.md"] h2:last-of-type + ul a > strong { min-width: 3.7em; }
+.vp-doc .reading-text[data-reading$="/index.md"] ul + p {
+  padding-block: .49em;
+  border-block: 1px solid var(--vp-c-divider);
+}
+.vp-doc .reading-text[data-reading$="/index.md"] :is(p, h2, h3, li) > a[href]:not(.header-anchor):hover {
+  color: var(--vp-c-brand-1);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.vp-doc .reading-text[data-reading$="/index.md"] a:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 2px;
+}
+@media (max-width: 640px) {
+  .vp-doc .reading-text[data-reading$="/index.md"] { --catalogue-indent: .58em; }
+  .vp-doc .reading-text[data-reading$="/index.md"] h1 { font-size: 1.48em; }
+  .vp-doc .reading-text[data-reading$="/index.md"] h2 { font-size: 1.21em; }
+  .vp-doc .reading-text[data-reading$="/index.md"] p { column-gap: 1em; }
+  .vp-doc .reading-text[data-reading$="/index.md"] a > strong { min-width: min(4em, 20vw); margin-right: .45em; }
+  .vp-doc .reading-text[data-reading$="/index.md"] :is(h2, h3, li) { column-gap: .38em; }
+  .vp-doc .reading-text[data-reading$="/index.md"] :is(h2, h3, li) > a:first-child { padding-block: .31em; }
+  .vp-doc .reading-text[data-reading$="/index.md"] :is(h2, h3, li) > a:has(+ a[href*="/answers/"])::after { margin-inline-start: .38em; }
+}
+@media (max-width: 360px) {
+  .vp-doc .reading-text[data-reading$="/index.md"] p {
+    font-size: max(13px, .83em);
+    column-gap: .8em;
+  }
+}

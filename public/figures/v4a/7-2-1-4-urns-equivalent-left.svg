@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 82 68" width="119" height="99" role="img">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style>
+<title>球2和球1分别在第一桶与第三桶</title>
+<g fill="none" stroke="var(--fg-muted)" stroke-width="1.2" stroke-linejoin="round">
+<path d="M4 10v43h20V10 M8 53v10h12V53" />
+<circle cx="14" cy="45" r="7.4" />
+<path d="M28 10v43h20V10 M32 53v10h12V53" />
+<path d="M52 10v43h20V10 M56 53v10h12V53" />
+<circle cx="62" cy="45" r="7.4" />
+</g>
+<g text-anchor="middle" font-family="Georgia, Times New Roman, serif" font-size="10" fill="var(--fg)">
+<text x="14" y="48.4">2</text>
+<text x="62" y="48.4">1</text>
+</g>
+</svg>

@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 214" width="680" height="197" role="img" aria-label="图 40 检查 COBOL 引用的算法 B">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #475569;
+      --shade: #e2e8f0;
+      --shade-soft: #f1f5f9;
+      --shade-strong: #94a3b8;
+      --bg: #ffffff;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #2d3748;
+        --shade-soft: #21262d;
+        --shade-strong: #64748b;
+        --bg: #161b22;
+        --accent: #60a5fa;
+        --accent-soft: #1e3a5f;
+      }
+    }
+    .ink { stroke: var(--ink); fill: none; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.15; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.45; }
+    .bold { stroke: var(--ink); fill: none; stroke-width: 2.0; }
+    .dash { stroke: var(--ink); fill: none; stroke-width: 1.15; stroke-dasharray: 5,3.5; }
+    .muted-line { stroke: var(--muted); fill: none; stroke-width: 1.05; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .sh { stroke: var(--ink); fill: var(--shade); stroke-width: 1.15; }
+    .sh-soft { stroke: var(--ink); fill: var(--shade-soft); stroke-width: 1.15; }
+    .sh-nb { stroke: none; fill: var(--shade); }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .txt-m { fill: var(--muted); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .serif { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .mono { fill: var(--ink); font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Consolas', monospace; }
+    .dot { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-rev" viewBox="0 0 10 10" refX="1.8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9,1.5 L1.5,5 L9,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-solid" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0.5,1.2 L8.8,5 L0.5,8.8 L2.6,5 Z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arr-solid-rev" viewBox="0 0 10 10" refX="2.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,1.2 L1.2,5 L9.5,8.8 L7.4,5 Z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+<line x1="60.0" y1="16.0" x2="60.0" y2="44.0" class="med" marker-end="url(#arr)"/>
+<rect x="12.0" y="44.0" width="96.0" height="36.0" class="box"/>
+<text x="60.0" y="62.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">B1. 初始化</text>
+<line x1="108.0" y1="62.0" x2="138.0" y2="62.0" class="med" marker-end="url(#arr)"/>
+<rect x="138.0" y="44.0" width="116.0" height="36.0" rx="18.0" class="sh-soft"/>
+<text x="196.0" y="62.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">B2. 完成了吗?</text>
+<line x1="254.0" y1="62.0" x2="290.0" y2="62.0" class="med" marker-end="url(#arr)"/>
+<text x="272.0" y="49.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">否</text>
+<rect x="290.0" y="40.0" width="96.0" height="44.0" rx="22.0" class="sh-soft"/>
+<text x="338.0" y="62.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0"></text>
+<text x="338.0" y="54.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">B3. 匹配</text>
+<text x="338.0" y="71.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">结束?</text>
+<line x1="386.0" y1="62.0" x2="418.0" y2="62.0" class="med" marker-end="url(#arr)"/>
+<text x="402.0" y="49.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">否</text>
+<rect x="418.0" y="44.0" width="112.0" height="36.0" class="box"/>
+<text x="474.0" y="62.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">B4. k 增加 1</text>
+<line x1="530.0" y1="62.0" x2="560.0" y2="62.0" class="med" marker-end="url(#arr)"/>
+<rect x="560.0" y="44.0" width="120.0" height="36.0" class="box"/>
+<text x="620.0" y="62.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">B5. 沿树上移</text>
+<line x1="608.0" y1="80.0" x2="608.0" y2="126.0" class="med" marker-end="url(#arr)"/>
+<rect x="551.0" y="128.0" width="138.0" height="36.0" rx="18.0" class="sh-soft"/>
+<text x="620.0" y="146.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">B6. <tspan class="math">A</tspan><tspan dy="3" font-size="9" class="math">k</tspan><tspan dy="-3"> 匹配吗?</tspan></text>
+<line x1="656.0" y1="128.0" x2="656.0" y2="80.0" class="med" marker-end="url(#arr)"/>
+<text x="670.0" y="104.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">否</text>
+<path d="M 551,146 L 358,146 L 358,84" class="med" marker-end="url(#arr)"/>
+<text x="534.0" y="134.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">是</text>
+<path d="M 620,44 L 620,24 L 196,24 L 196,44" class="med" marker-end="url(#arr)"/>
+<text x="648.0" y="22.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">在栈顶</text>
+<line x1="174.0" y1="80.0" x2="174.0" y2="120.0" class="med" marker-end="url(#arr)"/>
+<text x="162.0" y="98.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">是</text>
+<path d="M 318,83 L 318,108 L 216,108 L 216,80" class="med" marker-end="url(#arr)"/>
+<text x="286.0" y="98.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">是</text>
+<line x1="338.0" y1="84.0" x2="338.0" y2="166.0" class="med" marker-end="url(#arr)"/>
+<text x="312.0" y="144.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">第二次</text>
+<rect x="298.0" y="167.0" width="80.0" height="34.0" class="box"/>
+<text x="338.0" y="184.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">错误</text>
+</svg>

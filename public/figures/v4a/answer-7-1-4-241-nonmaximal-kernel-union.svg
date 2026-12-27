@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 188 92" width="195" height="95" role="img" aria-labelledby="title desc">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style><title id="title">两最小核之并仍可扩展</title><desc id="desc">原例C0与镜像之并，严格包含于右边更大的可二着色诱导子图。</desc><rect width="188" height="92" fill="none" /><defs>
+  <g id="queen-light" stroke="var(--fg)" stroke-width="2.65" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="8" cy="23.5" r="6.6"/>
+    <circle cx="34.5" cy="13" r="6.6"/>
+    <circle cx="64.5" cy="7.6" r="6.6"/>
+    <circle cx="94.5" cy="13" r="6.6"/>
+    <circle cx="121" cy="23.5" r="6.6"/>
+    <path d="M15 77L8.8 29.7 11.6 29.1 30.5 71.3 34 19.4 36.4 19.3 53.5 68.5 63.7 14 65.3 14 75.5 68.5 92.6 19.3 95 19.4 98.5 71.3 117.4 29.1 120.2 29.7 114 77Q104.5 85.5 99 101L103.5 114Q96 119.5 84 119.5H45Q33 119.5 25.5 114L30 101Q24.5 85.5 15 77Z"/>
+    <path d="M15 77Q19 70.5 25.5 72Q33 73 41.5 67Q54 73 64.5 63.5Q75 73 87.5 67Q96 73 103.5 72Q110 70.5 114 77M24 88Q64.5 76 105 88M30 101Q64.5 88 99 101M25.5 114Q64.5 99.5 103.5 114"/>
+  </g>
+  <g id="queen-dark" transform="translate(-1 -1)" fill="var(--fg)">
+    <circle cx="8" cy="23.5" r="6.6"/>
+    <circle cx="34.5" cy="13" r="6.6"/>
+    <circle cx="64.5" cy="7.6" r="6.6"/>
+    <circle cx="94.5" cy="13" r="6.6"/>
+    <circle cx="121" cy="23.5" r="6.6"/>
+    <path d="M15 77L8.8 29.7 11.6 29.1 30.5 71.3 34 19.4 36.4 19.3 53.5 68.5 63.7 14 65.3 14 75.5 68.5 92.6 19.3 95 19.4 98.5 71.3 117.4 29.1 120.2 29.7 114 77Q111 81.5 105.5 86.6Q64.5 72.6 23.5 86.6Q18 81.5 15 77Z
+      M25.5 91.2Q64.5 78.7 103.5 91.2L100 99.8Q64.5 86.3 29 99.8Z
+      M29.5 103.7Q64.5 90.7 99.5 103.7L103 112.4Q64.5 96.9 26 112.4Z
+      M28 116Q64.5 102 101 116Q95 120 82 120H47Q34 120 29 116.5Z"/>
+  </g>
+</defs><g transform="translate(3 4)"><path d="M0 0V80M0 0H80" fill="none" stroke="var(--fg-muted)" stroke-width="0.28" /><path d="M10 0V80M0 10H80" fill="none" stroke="var(--fg-muted)" stroke-width="0.28" /><path d="M20 0V80M0 20H80" fill="none" stroke="var(--fg-muted)" stroke-width="0.28" /><path d="M30 0V80M0 30H80" fill="none" stroke="var(--fg-muted)" stroke-width="0.28" /><path d="M40 0V80M0 40H80" fill="none" stroke="var(--fg-muted)" stroke-width="0.28" /><path d="M50 0V80M0 50H80" fill="none" stroke="var(--fg-muted)" stroke-width="0.28" /><path d="M60 0V80M0 60H80" fill="none" stroke="var(--fg-muted)" stroke-width="0.28" /><path d="M70 0V80M0 70H80" fill="none" stroke="var(--fg-muted)" stroke-width="0.28" /><path d="M80 0V80M0 80H80" fill="none" stroke="var(--fg-muted)" stroke-width="0.28" /><use href="#queen-light" transform="translate(10.14 10.53) scale(0.07518796992481203)" fill="var(--fg)" /><use href="#queen-light" transform="translate(30.14 20.53) scale(0.07518796992481203)" fill="var(--fg)" /><use href="#queen-light" transform="translate(70.14 30.53) scale(0.07518796992481203)" fill="var(--fg)" /><use href="#queen-light" transform="translate(20.14 60.53) scale(0.07518796992481203)" fill="var(--fg)" /><use href="#queen-light" transform="translate(60.14 70.53) scale(0.07518796992481203)" fill="var(--fg)" /><use href="#queen-dark" transform="translate(60.21518796992481 10.605187969924811) scale(0.07518796992481203)" fill="var(--fg)" /><use href="#queen-dark" transform="translate(40.21518796992481 20.605187969924813) scale(0.07518796992481203)" fill="var(--fg)" /><use href="#queen-dark" transform="translate(0.21518796992481204 30.605187969924813) scale(0.07518796992481203)" fill="var(--fg)" /><use href="#queen-dark" transform="translate(50.21518796992481 60.60518796992481) scale(0.07518796992481203)" fill="var(--fg)" /><use href="#queen-dark" transform="translate(10.215187969924813 70.60518796992481) scale(0.07518796992481203)" fill="var(--fg)" /></g><g transform="translate(105 4)"><path d="M0 0V80M0 0H80" fill="none" stroke="var(--fg-muted)" stroke-width="0.28" /><path d="M10 0V80M0 10H80" fill="none" stroke="var(--fg-muted)" stroke-width="0.28" /><path d="M20 0V80M0 20H80" fill="none" stroke="var(--fg-muted)" stroke-width="0.28" /><path d="M30 0V80M0 30H80" fill="none" stroke="var(--fg-muted)" stroke-width="0.28" /><path d="M40 0V80M0 40H80" fill="none" stroke="var(--fg-muted)" stroke-width="0.28" /><path d="M50 0V80M0 50H80" fill="none" stroke="var(--fg-muted)" stroke-width="0.28" /><path d="M60 0V80M0 60H80" fill="none" stroke="var(--fg-muted)" stroke-width="0.28" /><path d="M70 0V80M0 70H80" fill="none" stroke="var(--fg-muted)" stroke-width="0.28" /><path d="M80 0V80M0 80H80" fill="none" stroke="var(--fg-muted)" stroke-width="0.28" /><use href="#queen-light" transform="translate(10.14 10.53) scale(0.07518796992481203)" fill="var(--fg)" /><use href="#queen-light" transform="translate(40.14 20.53) scale(0.07518796992481203)" fill="var(--fg)" /><use href="#queen-light" transform="translate(70.14 30.53) scale(0.07518796992481203)" fill="var(--fg)" /><use href="#queen-light" transform="translate(50.14 40.53) scale(0.07518796992481203)" fill="var(--fg)" /><use href="#queen-light" transform="translate(0.14 50.53) scale(0.07518796992481203)" fill="var(--fg)" /><use href="#queen-light" transform="translate(20.14 60.53) scale(0.07518796992481203)" fill="var(--fg)" /><use href="#queen-light" transform="translate(60.14 70.53) scale(0.07518796992481203)" fill="var(--fg)" /><use href="#queen-dark" transform="translate(60.21518796992481 10.605187969924811) scale(0.07518796992481203)" fill="var(--fg)" /><use href="#queen-dark" transform="translate(30.215187969924813 20.605187969924813) scale(0.07518796992481203)" fill="var(--fg)" /><use href="#queen-dark" transform="translate(0.21518796992481204 30.605187969924813) scale(0.07518796992481203)" fill="var(--fg)" /><use href="#queen-dark" transform="translate(20.215187969924813 40.60518796992481) scale(0.07518796992481203)" fill="var(--fg)" /><use href="#queen-dark" transform="translate(70.21518796992481 50.60518796992481) scale(0.07518796992481203)" fill="var(--fg)" /><use href="#queen-dark" transform="translate(50.21518796992481 60.60518796992481) scale(0.07518796992481203)" fill="var(--fg)" /><use href="#queen-dark" transform="translate(10.215187969924813 70.60518796992481) scale(0.07518796992481203)" fill="var(--fg)" /></g><text x="94" y="50" text-anchor="middle" font-family="serif" font-size="14">⊆</text></svg>

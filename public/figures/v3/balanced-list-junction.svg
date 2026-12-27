@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 205" width="275" height="156" role="img" aria-labelledby="title desc">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style><title id="title">连接两棵平衡树的接合结点</title><desc id="desc">新根J的左子树为原结点P，右子树为L2′；P原有子树的短链接保留。</desc><rect width="360" height="205" fill="none" /><g fill="none" stroke="var(--fg)" stroke-width="1.6"><path d="M150 15L185 45M185 45L100 125M185 45L280 125M100 125L75 170M100 125L125 170" /></g><g fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="1.6"><circle cx="185" cy="45" r="21" /><circle cx="100" cy="125" r="21" /></g><g fill="var(--fg)" font-family="serif" font-style="italic" font-size="28" text-anchor="middle"><text x="185" y="55">J</text><text x="100" y="135">P</text><text x="295" y="145">L<tspan baseline-shift="sub" font-size="19">2</tspan><tspan baseline-shift="super" font-size="19">′</tspan></text></g></svg>

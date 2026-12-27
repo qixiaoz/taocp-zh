@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 510" width="420" height="510" role="img" aria-label="图 8 组合数 C(n+2,3) 的几何解释（n=4）">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #475569;
+      --shade: #e2e8f0;
+      --shade-strong: #94a3b8;
+      --bg: #ffffff;
+      --sph-hi: #ffffff;
+      --sph-lo: #cbd5e1;
+      --yellow: #475569;
+      --red: #cbd5e1;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #2d3748;
+        --shade-strong: #64748b;
+        --bg: #161b22;
+        --sph-hi: #475569;
+        --sph-lo: #1e293b;
+        --yellow: #94a3b8;
+        --red: #334155;
+      }
+    }
+    .ink { stroke: var(--ink); fill: none; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.1; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.4; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .sh { stroke: var(--ink); fill: var(--shade); stroke-width: 1.1; }
+    .sh-nb { stroke: none; fill: var(--shade); }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .serif { fill: var(--ink); font-family: 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .mono { fill: var(--ink); font-family: 'JetBrains Mono', 'Consolas', 'Courier New', monospace; }
+    .dot { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-rev" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9,1.5 L1.5,5 L9,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-solid" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,1 L9,5 L0,9 L2.5,5 Z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arr-solid-rev" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M10,1 L1,5 L10,9 L7.5,5 Z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+  <defs>
+    <radialGradient id="sph" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="var(--sph-hi)"/>
+      <stop offset="100%" stop-color="var(--sph-lo)"/>
+    </radialGradient>
+  </defs>
+<line x1="136.0" y1="144.0" x2="260.0" y2="144.0" class="thin"/>
+<line x1="136.0" y1="144.0" x2="220.0" y2="182.0" class="thin"/>
+<line x1="260.0" y1="144.0" x2="220.0" y2="182.0" class="thin"/>
+<line x1="80.0" y1="252.0" x2="328.0" y2="252.0" class="thin"/>
+<line x1="80.0" y1="252.0" x2="248.0" y2="328.0" class="thin"/>
+<line x1="328.0" y1="252.0" x2="248.0" y2="328.0" class="thin"/>
+<line x1="288.0" y1="290.0" x2="164.0" y2="290.0" class="thin" stroke-dasharray="2.5,5"/>
+<line x1="288.0" y1="290.0" x2="204.0" y2="252.0" class="thin" stroke-dasharray="2.5,5"/>
+<line x1="164.0" y1="290.0" x2="204.0" y2="252.0" class="thin" stroke-dasharray="2.5,5"/>
+<line x1="24.0" y1="360.0" x2="396.0" y2="360.0" class="thin"/>
+<line x1="24.0" y1="360.0" x2="276.0" y2="474.0" class="thin"/>
+<line x1="396.0" y1="360.0" x2="276.0" y2="474.0" class="thin"/>
+<line x1="316.0" y1="436.0" x2="192.0" y2="436.0" class="thin" stroke-dasharray="2.5,5"/>
+<line x1="316.0" y1="436.0" x2="232.0" y2="398.0" class="thin" stroke-dasharray="2.5,5"/>
+<line x1="356.0" y1="398.0" x2="232.0" y2="398.0" class="thin" stroke-dasharray="2.5,5"/>
+<line x1="356.0" y1="398.0" x2="272.0" y2="360.0" class="thin" stroke-dasharray="2.5,5"/>
+<line x1="192.0" y1="436.0" x2="232.0" y2="398.0" class="thin" stroke-dasharray="2.5,5"/>
+<line x1="232.0" y1="398.0" x2="108.0" y2="398.0" class="thin" stroke-dasharray="2.5,5"/>
+<line x1="232.0" y1="398.0" x2="272.0" y2="360.0" class="thin" stroke-dasharray="2.5,5"/>
+<line x1="232.0" y1="398.0" x2="148.0" y2="360.0" class="thin" stroke-dasharray="2.5,5"/>
+<line x1="108.0" y1="398.0" x2="148.0" y2="360.0" class="thin" stroke-dasharray="2.5,5"/>
+<line x1="192.0" y1="36.0" x2="24.0" y2="360.0" class="thin"/>
+<line x1="192.0" y1="36.0" x2="396.0" y2="360.0" class="thin"/>
+<line x1="192.0" y1="36.0" x2="276.0" y2="474.0" stroke="var(--bg)" stroke-width="6"/>
+<line x1="192.0" y1="36.0" x2="276.0" y2="474.0" class="med"/>
+<circle cx="192.0" cy="36.0" r="13" fill="url(#sph)" stroke="var(--ink)" stroke-width="1.25"/>
+<circle cx="260.0" cy="144.0" r="13" fill="url(#sph)" stroke="var(--ink)" stroke-width="1.25"/>
+<circle cx="136.0" cy="144.0" r="13" fill="url(#sph)" stroke="var(--ink)" stroke-width="1.25"/>
+<circle cx="220.0" cy="182.0" r="13" fill="url(#sph)" stroke="var(--ink)" stroke-width="1.25"/>
+<circle cx="328.0" cy="252.0" r="13" fill="url(#sph)" stroke="var(--ink)" stroke-width="1.25"/>
+<circle cx="204.0" cy="252.0" r="13" fill="url(#sph)" stroke="var(--ink)" stroke-width="1.25"/>
+<circle cx="80.0" cy="252.0" r="13" fill="url(#sph)" stroke="var(--ink)" stroke-width="1.25"/>
+<circle cx="288.0" cy="290.0" r="13" fill="url(#sph)" stroke="var(--ink)" stroke-width="1.25"/>
+<circle cx="164.0" cy="290.0" r="13" fill="url(#sph)" stroke="var(--ink)" stroke-width="1.25"/>
+<circle cx="248.0" cy="328.0" r="13" fill="url(#sph)" stroke="var(--ink)" stroke-width="1.25"/>
+<circle cx="396.0" cy="360.0" r="13" fill="url(#sph)" stroke="var(--ink)" stroke-width="1.25"/>
+<circle cx="272.0" cy="360.0" r="13" fill="url(#sph)" stroke="var(--ink)" stroke-width="1.25"/>
+<circle cx="148.0" cy="360.0" r="13" fill="url(#sph)" stroke="var(--ink)" stroke-width="1.25"/>
+<circle cx="24.0" cy="360.0" r="13" fill="url(#sph)" stroke="var(--ink)" stroke-width="1.25"/>
+<circle cx="356.0" cy="398.0" r="13" fill="url(#sph)" stroke="var(--ink)" stroke-width="1.25"/>
+<circle cx="232.0" cy="398.0" r="13" fill="url(#sph)" stroke="var(--ink)" stroke-width="1.25"/>
+<circle cx="108.0" cy="398.0" r="13" fill="url(#sph)" stroke="var(--ink)" stroke-width="1.25"/>
+<circle cx="316.0" cy="436.0" r="13" fill="url(#sph)" stroke="var(--ink)" stroke-width="1.25"/>
+<circle cx="192.0" cy="436.0" r="13" fill="url(#sph)" stroke="var(--ink)" stroke-width="1.25"/>
+<circle cx="276.0" cy="474.0" r="13" fill="url(#sph)" stroke="var(--ink)" stroke-width="1.25"/>
+</svg>

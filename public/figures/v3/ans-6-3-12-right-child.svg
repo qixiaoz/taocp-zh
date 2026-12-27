@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="114" height="126" viewBox="0 0 114 126" role="img" aria-labelledby="title">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style>
+<title id="title">只有右孩子的两结点数字查找树</title>
+<rect width="114" height="126" fill="none" />
+<g stroke="var(--fg)" stroke-width="1.5" fill="var(--bg-surface)">
+<path d="M43 25 L22 58 M43 25 L71 66 M71 66 L50 101 M71 66 L93 101" fill="none" />
+<circle cx="43" cy="25" r="13" /><circle cx="71" cy="66" r="13" />
+</g>
+</svg>

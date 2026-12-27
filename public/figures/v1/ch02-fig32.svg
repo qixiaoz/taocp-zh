@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 754 397" width="754" height="397" role="img" aria-label="图 32 对应于图 31 的图。粗边为自由子树。">
+  <style>
+    :root { --ink: #1e293b; --muted: #475569; --shade: #dbe5f1; --bg: #fff; --highlight: #18537d; }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e6edf3; --muted: #b3c0ce; --shade: #34485e; --bg: #1b1b1f; --highlight: #94cbff; }
+    }
+    text { fill: var(--ink); font-family: "Times New Roman", "Microsoft YaHei", serif; text-anchor: middle; dominant-baseline: central; font-size: 16px; }
+    .word { font-family: "Cascadia Mono", Consolas, monospace; font-size: 14px; }
+    .cn { font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; font-size: 14px; }
+    .root { fill: var(--highlight); font-weight: bold; }
+    .edge { fill: none; stroke: var(--muted); stroke-width: 1.25; stroke-linejoin: round; stroke-linecap: round; }
+    .node { fill: var(--bg); stroke: var(--ink); stroke-width: 1.4; }
+    .pt { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 9 10" markerWidth="9" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.6 8 5 1 8.4" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <!-- e1 s → A -->
+  <path d="M33.0 112.0 L100.0 112.0" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:2.45"/>
+  <!-- e3 A → B -->
+  <path d="M108.0 112.0 L163.0 112.0" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:2.45"/>
+  <!-- e4 B → C -->
+  <path d="M171.0 112.0 L226.0 112.0" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:2.45"/>
+  <!-- e6 C → D -->
+  <path d="M234.0 112.0 L289.0 112.0" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:2.45"/>
+  <!-- e7 D → c -->
+  <path d="M297.0 112.0 L352.0 112.0" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:2.45"/>
+  <!-- e9 c → 1 -->
+  <path d="M360.0 112.0 L415.0 112.0" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:2.45"/>
+  <!-- e10 1 → E -->
+  <path d="M423.0 112.0 L478.0 112.0" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:2.45"/>
+  <!-- e11 E → F -->
+  <path d="M486.0 112.0 L551.0 112.0" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:2.45"/>
+  <!-- e12 F → G -->
+  <path d="M559.0 112.0 L643.0 112.0" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:2.45"/>
+  <!-- e14 G → t -->
+  <path d="M651.0 112.0 L721.0 112.0" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:2.45"/>
+  <!-- e2 A → C -->
+  <path d="M107 108 Q167 28 227 108" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:1.05"/>
+  <!-- e5 C → c -->
+  <path d="M233 108 Q293 28 353 108" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:1.05"/>
+  <!-- e8 c → A -->
+  <path d="M352 116 Q230 206 108 116" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:1.05"/>
+  <!-- e0 t → s -->
+  <path d="M721 108 C646 -7 108 -7 33 108" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:1.05"/>
+  <!-- e13′ G → m -->
+  <path d="M644.5 108.9 L603.5 58.1" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:2.45"/>
+  <!-- e13″ m → F -->
+  <path d="M598.5 58.1 L557.5 108.9" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:1.05"/>
+  <!-- e15 F → H -->
+  <path d="M557.6 115.1 L629.4 200.9" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:2.45"/>
+  <!-- e16 H → J -->
+  <path d="M634.6 207.0 L706.4 291.0" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:2.45"/>
+  <!-- e17 J → L -->
+  <path d="M705 290 Q632 226 559 290" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:1.05"/>
+  <!-- e18 K → L -->
+  <path d="M628.0 294.0 L559.0 294.0" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:2.45"/>
+  <!-- e19′ L → n -->
+  <path d="M557.4 297.2 L591.1 343.8" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:2.45"/>
+  <!-- e19″ n → K -->
+  <path d="M595.9 343.8 L629.6 297.2" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:1.05"/>
+  <!-- e20 Q → K -->
+  <path d="M478 298 C415 402 738 402 636 298" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:1.05"/>
+  <!-- e21 K → J -->
+  <path d="M636.0 294.0 L705.0 294.0" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:1.05"/>
+  <!-- e22 L → P -->
+  <path d="M555.0 290.0 L555.0 208.0" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:2.45"/>
+  <!-- e23 P → Q -->
+  <path d="M552.5 207.1 L484.5 290.9" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:2.45"/>
+  <!-- e24 P → R -->
+  <path d="M551.0 204.0 L486.0 204.0" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:2.45"/>
+  <!-- e25 R → S -->
+  <path d="M478.0 204.0 L406.0 204.0" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:1.05"/>
+  <!-- e26 S → E -->
+  <path d="M404.6 201.0 L479.4 115.0" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:2.45"/>
+  <!-- e27 R → E -->
+  <path d="M482.0 200.0 L482.0 116.0" class="edge" marker-end="url(#arr)" style="stroke:var(--ink);stroke-width:2.45"/>
+  <circle cx="29" cy="112" r="3.35" class="pt"/>
+  <text x="29" y="132" class="cn">开始</text>
+  <circle cx="104" cy="112" r="3.35" class="pt"/>
+  <circle cx="167" cy="112" r="3.35" class="pt"/>
+  <circle cx="230" cy="112" r="3.35" class="pt"/>
+  <circle cx="293" cy="112" r="3.35" class="pt"/>
+  <circle cx="356" cy="112" r="3.35" class="pt"/>
+  <circle cx="419" cy="112" r="3.35" class="pt"/>
+  <circle cx="482" cy="112" r="3.35" class="pt"/>
+  <circle cx="555" cy="112" r="3.35" class="pt"/>
+  <circle cx="647" cy="112" r="3.35" class="pt"/>
+  <circle cx="725" cy="112" r="3.35" class="pt"/>
+  <text x="725" y="132" class="cn">停止</text>
+  <circle cx="402" cy="204" r="3.35" class="pt"/>
+  <circle cx="482" cy="204" r="3.35" class="pt"/>
+  <circle cx="555" cy="204" r="3.35" class="pt"/>
+  <circle cx="632" cy="204" r="3.35" class="pt"/>
+  <circle cx="482" cy="294" r="3.35" class="pt"/>
+  <circle cx="555" cy="294" r="3.35" class="pt"/>
+  <circle cx="632" cy="294" r="3.35" class="pt"/>
+  <circle cx="709" cy="294" r="3.35" class="pt"/>
+  <circle cx="601" cy="55" r="3.35" class="pt"/>
+  <circle cx="593.5" cy="347" r="3.35" class="pt"/>
+  <text x="66.5" y="96"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">1</tspan></text>
+  <text x="135.5" y="96"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">3</tspan></text>
+  <text x="198.5" y="127"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">4</tspan></text>
+  <text x="261.5" y="127"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">6</tspan></text>
+  <text x="324.5" y="96"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">7</tspan></text>
+  <text x="387.5" y="127"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">9</tspan></text>
+  <text x="450.5" y="96"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">10</tspan></text>
+  <text x="518.5" y="127"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">11</tspan></text>
+  <text x="601" y="127"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">12</tspan></text>
+  <text x="686" y="96"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">14</tspan></text>
+  <text x="167" y="53"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">2</tspan></text>
+  <text x="293" y="53"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">5</tspan></text>
+  <text x="230" y="181"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">8</tspan></text>
+  <text x="362" y="39"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">0</tspan></text>
+  <text x="639" y="74.5"><tspan font-style="italic">e</tspan>′<tspan dy="4" font-size="12">13</tspan></text>
+  <text x="562" y="74.5"><tspan font-style="italic">e</tspan>″<tspan dy="4" font-size="12">13</tspan></text>
+  <text x="610.5" y="152"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">15</tspan></text>
+  <text x="687.5" y="243"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">16</tspan></text>
+  <text x="632" y="236"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">17</tspan></text>
+  <text x="593.5" y="279"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">18</tspan></text>
+  <text x="559.25" y="327.5"><tspan font-style="italic">e</tspan>′<tspan dy="4" font-size="12">19</tspan></text>
+  <text x="628.75" y="322.5"><tspan font-style="italic">e</tspan>″<tspan dy="4" font-size="12">19</tspan></text>
+  <text x="510" y="351"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">20</tspan></text>
+  <text x="670.5" y="310"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">21</tspan></text>
+  <text x="573" y="240"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">22</tspan></text>
+  <text x="501.5" y="241"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">23</tspan></text>
+  <text x="518.5" y="188"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">24</tspan></text>
+  <text x="442" y="220"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">25</tspan></text>
+  <text x="425" y="150"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">26</tspan></text>
+  <text x="500" y="159"><tspan font-style="italic">e</tspan><tspan dy="4" font-size="12">27</tspan></text>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -12 1280 470" width="680" height="250" role="img" aria-labelledby="t d">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+  text { font-family: 'Times New Roman', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+</style><title id="t">图32 基数列表排序</title><desc id="d">R1至R6，九条有向关系。外循环k从1到p，R5非末记录回R3、末记录到R6，再回R1。</desc><defs><marker id="a" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M1 1L11 6L1 11L3.5 6Z" fill="var(--fg)" stroke="none" /></marker></defs><rect width="1280" height="480" fill="none" /><g fill="none" stroke="var(--fg)" stroke-width="1.5" marker-end="url(#a)">
+<path data-edge="entry-R1" d="M90 80V177" />
+<path data-edge="R1-R2" d="M230 200L447 150" />
+<path data-edge="R1-exit" d="M90 250V375" />
+<path data-edge="R2-R3" d="M690 150L927 85" />
+<path data-edge="R3-R4" d="M1050 130V182" />
+<path data-edge="R4-R5" d="M1050 245V297" />
+<path data-edge="R5-R3" d="M1050 390C1050 430 1095 436 1130 436C1248 436 1248 305 1248 223C1248 50 1210 8 1120 8C1086 8 1050 10 1050 37" />
+<path data-edge="R5-R6" d="M930 345L693 330" />
+<path data-edge="R6-R1" d="M450 330L233 230" /></g>
+<rect x="20" y="180" width="210" height="70" fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="1.5" /><g font-family="serif" font-size="24" text-anchor="middle">
+<text x="125.0" y="223.0">R1. 对k循环</text></g>
+<rect x="450" y="120" width="240" height="60" fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="1.5" /><g font-family="serif" font-size="24" text-anchor="middle">
+<text x="570.0" y="158.0">R2. 清空各堆</text></g>
+<rect x="930" y="40" width="240" height="90" fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="1.5" /><g font-family="serif" font-size="24" text-anchor="middle">
+<text x="1050.0" y="79.0">R3. 提取键</text>
+<text x="1050.0" y="107.0">的第k位</text></g>
+<rect x="930" y="185" width="240" height="60" fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="1.5" /><g font-family="serif" font-size="24" text-anchor="middle">
+<text x="1050.0" y="223.0">R4. 调整链接</text></g>
+<rect x="930" y="300" width="240" height="90" fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="1.5" /><g font-family="serif" font-size="24" text-anchor="middle">
+<text x="1050.0" y="339.0">R5. 步进至</text>
+<text x="1050.0" y="367.0">下一条记录</text></g>
+<rect x="450" y="300" width="240" height="60" fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="1.5" /><g font-family="serif" font-size="24" text-anchor="middle">
+<text x="570.0" y="338.0">R6. 执行算法H</text></g><g font-family="serif" font-size="23">
+<text x="275" y="146">1 ≤ k ≤ p</text>
+<text x="105" y="330">k &gt; p</text>
+<text x="790" y="380">最后记录</text></g></svg>

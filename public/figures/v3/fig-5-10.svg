@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="16 0 876 245" width="680" height="190" role="img" aria-label="图10 算法S直接插入，五个步骤及条件分支">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+  text { font-family: 'Times New Roman', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+</style>
+<rect width="980" height="245" fill="none" />
+<g fill="none" stroke="var(--fg)" stroke-width="1.5">
+<defs><marker id="arrow" markerUnits="userSpaceOnUse" markerWidth="12" markerHeight="12" refX="11" refY="6" orient="auto"><path d="M1 1L11 6L1 11L3.5 6Z" fill="var(--fg)" stroke="none" /></marker></defs>
+<path d="M145 10V83" marker-end="url(#arrow)" />
+<path d="M250 105L365 53" marker-end="url(#arrow)" />
+<path d="M545 45H665" marker-end="url(#arrow)" />
+<path d="M738 68V132" marker-end="url(#arrow)" />
+<path d="M699 64L547 145" marker-end="url(#arrow)" />
+<path d="M665 168H547" marker-end="url(#arrow)" />
+<path d="M796 135V67" marker-end="url(#arrow)" />
+<path d="M365 165L250 117" marker-end="url(#arrow)" />
+<path d="M145 127V225" marker-end="url(#arrow)" />
+<rect x="40" y="83" width="210" height="44" fill="var(--bg-surface)" />
+<rect x="365" y="23" width="180" height="44" fill="var(--bg-surface)" />
+<rect x="665" y="135" width="180" height="44" fill="var(--bg-surface)" />
+<rect x="365" y="143" width="180" height="44" fill="var(--bg-surface)" />
+<ellipse cx="745" cy="45" rx="80" ry="23" fill="var(--bg-surface)" /></g>
+<g fill="var(--fg)" font-family="serif" font-size="20" text-anchor="middle" dominant-baseline="central">
+<text x="145" y="105">S1. 对 j 循环</text>
+<text x="455" y="45">S2. 设定 i, K, R</text>
+<text x="745" y="45">S3. 比较 K : Kᵢ</text>
+<text x="755" y="157">S4. 移动 Rᵢ, 减小 i</text>
+<text x="455" y="165">S5. R 放入 Rᵢ₊₁</text>
+<text x="291" y="43">2 ≤ j ≤ N</text>
+<text x="180" y="193">j &gt; N</text>
+<text x="760" y="99">&lt;</text>
+<text x="602" y="92">≥</text>
+<text x="832" y="106">i &gt; 0</text>
+<text x="604" y="187">i = 0</text>
+</g></svg>

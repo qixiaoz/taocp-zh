@@ -1,26 +1,20 @@
 {
-  "name": "taocp-zh",
-  "version": "1.0.0",
+  "name": "taocp-zh-reading-edition",
   "private": true,
   "type": "module",
-  "description": "《计算机程序设计艺术》卷一、卷二、卷三、卷4A及卷4B中文阅读网站",
-  "engines": {
-    "node": ">=22.0.0"
-  },
   "scripts": {
-    "book:toc": "node scripts/book-toc.mjs",
-    "book:prepare": "node scripts/prepare-book.mjs",
-    "docs:dev": "npm run book:prepare && vitepress dev docs --host 127.0.0.1",
-    "docs:build": "npm run book:prepare && node --max-old-space-size=12288 node_modules/vitepress/bin/vitepress.js build docs && npm run site:check",
-    "docs:preview": "vitepress preview docs --host 127.0.0.1",
-    "site:check": "node scripts/check-site.mjs"
+    "dev": "vitepress dev .",
+    "build": "node --max-old-space-size=8192 .vitepress/build.mjs",
+    "preview": "vitepress preview .",
+    "test": "node --test .vitepress/reader.test.mjs"
   },
   "devDependencies": {
-    "cheerio": "1.0.0",
-    "fflate": "0.8.2",
-    "katex": "0.19.1",
+    "@mdit/plugin-katex": "^1.2.1",
+    "htmlparser2": "10.0.0",
+    "katex": "^0.19.1",
     "markdown-it-footnote": "4.0.0",
-    "markdown-it-mathjax3": "4.3.2",
-    "vitepress": "1.6.4"
+    "vitepress": "1.6.4",
+    "vitepress-theme-teek": "1.6.3",
+    "vue": "3.5.45"
   }
 }

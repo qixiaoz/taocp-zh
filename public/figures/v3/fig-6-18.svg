@@ -1,0 +1,272 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 661" width="760" height="546" role="img" aria-labelledby="title desc">
+<title id="title">图 6-18　合并字母频率得到的树</title>
+<desc id="desc">圆内是合并权值，方框内是原始权值，旁边的小数字表示深度。折线交叉处不相连。</desc>
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg: #ffffff;
+    --surface: #f1f5f9;
+    --surface-2: #e2e8f0;
+    --snow: #f8fafc;
+    --snow-dot: #94a3b8;
+    --accent: #2563eb;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fg: #e6edf3;
+      --fg-muted: #9da7b3;
+      --bg: #1b1f24;
+      --surface: #252c35;
+      --surface-2: #334155;
+      --snow: #222933;
+      --snow-dot: #64748b;
+      --accent: #60a5fa;
+    }
+  }
+  .lbl { font-family: 'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif; fill: var(--fg); }
+  .math { font-family: 'CMU Serif', 'Times New Roman', Georgia, serif; fill: var(--fg); }
+  .mono { font-family: 'DejaVu Sans Mono', 'Consolas', monospace; fill: var(--fg); }
+  .italic { font-style: italic; }
+</style>
+<g fill="none" stroke="var(--fg)" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M116,561 L100,597"/>
+  <path d="M116,561 L132,597"/>
+  <path d="M141.6,525 L116,561"/>
+  <path d="M141.6,525 L164,597"/>
+  <path d="M93.6,486 L112.8,505 L68,527 L68,597"/>
+  <path d="M93.6,486 L68,505 L141.6,525"/>
+  <path d="M244,561 L228,597"/>
+  <path d="M244,561 L260,597"/>
+  <path d="M269.6,525 L244,561"/>
+  <path d="M269.6,525 L292,597"/>
+  <path d="M372,561 L356,597"/>
+  <path d="M372,561 L388,597"/>
+  <path d="M397.6,525 L372,561"/>
+  <path d="M397.6,525 L420,597"/>
+  <path d="M426.4,486 L397.6,525"/>
+  <path d="M426.4,486 L452,597"/>
+  <path d="M564,561 L548,597"/>
+  <path d="M564,561 L580,597"/>
+  <path d="M589.6,525 L564,561"/>
+  <path d="M589.6,525 L612,597"/>
+  <path d="M756,561 L740,597"/>
+  <path d="M756,561 L772,597"/>
+  <path d="M820,561 L804,597"/>
+  <path d="M820,561 L836,597"/>
+  <path d="M845.6,525 L820,561"/>
+  <path d="M845.6,525 L868,597"/>
+  <path d="M756,486 L708,553 L708,597"/>
+  <path d="M756,486 L845.6,525"/>
+  <path d="M730.4,403.2 L756,441.6 L708,486 L708,525 L756,561"/>
+  <path d="M730.4,403.2 L708,441.6 L756,486"/>
+  <path d="M676,321.6 L676,597"/>
+  <path d="M676,321.6 L730.4,403.2"/>
+  <path d="M404,441.6 L324,493 L324,597"/>
+  <path d="M404,441.6 L484,493 L484,597"/>
+  <path d="M564,403.2 L564,487 L516,525 L516,597"/>
+  <path d="M564,403.2 L644,451.2 L644,597"/>
+  <path d="M404,362.4 L426.4,405.6 L324,441.6 L324,463.2 L426.4,486"/>
+  <path d="M404,362.4 L378.4,405.6 L516,451.2 L516,493 L589.6,525"/>
+  <path d="M356,278.4 L196,441.6 L196,597"/>
+  <path d="M356,278.4 L380,298.8 L269.6,441.6 L269.6,525"/>
+  <path d="M304.8,235.2 L134,382.8 L134,403.2 L404,441.6"/>
+  <path d="M304.8,235.2 L330,256.8 L184,382.8 L564,403.2"/>
+  <path d="M253.6,192 L85,340.8 L93.6,486"/>
+  <path d="M253.6,192 L278.4,213.6 L134,340.8 L404,362.4"/>
+  <path d="M205.6,148.8 L85,256.8 L356,278.4"/>
+  <path d="M205.6,148.8 L229.6,170.4 L85,298.8 L676,321.6"/>
+  <path d="M157.6,105.6 L181.6,127.2 L36,256.8 L36,597"/>
+  <path d="M157.6,105.6 L36,212.4 L304.8,235.2"/>
+  <path d="M109.6,67.2 L36,126 L205.6,148.8"/>
+  <path d="M109.6,67.2 L133.6,86.4 L36,170.4 L253.6,192"/>
+  <path d="M61.6,31.2 L36,49.2 L109.6,67.2"/>
+  <path d="M61.6,31.2 L85.6,49.2 L36,86.4 L157.6,105.6"/>
+</g>
+<circle cx="116.0" cy="561" r="13.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="116.0" y="561" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">35</text>
+<text x="133.5" y="561" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">5</text>
+<circle cx="141.6" cy="525" r="13.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="141.6" y="525" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">67</text>
+<text x="159.1" y="525" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">4</text>
+<circle cx="93.6" cy="486" r="14.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="93.6" y="486" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">131</text>
+<text x="112.1" y="486" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">3</text>
+<circle cx="244.0" cy="561" r="13.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="244.0" y="561" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">36</text>
+<text x="261.5" y="561" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">5</text>
+<circle cx="269.6" cy="525" r="13.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="269.6" y="525" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">83</text>
+<text x="287.1" y="525" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">4</text>
+<circle cx="372.0" cy="561" r="13.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="372.0" y="561" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">6</text>
+<text x="389.0" y="561" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">6</text>
+<circle cx="397.6" cy="525" r="13.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="397.6" y="525" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">38</text>
+<text x="415.1" y="525" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">5</text>
+<circle cx="426.4" cy="486" r="13.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="426.4" y="486" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">58</text>
+<text x="443.9" y="486" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">4</text>
+<circle cx="564.0" cy="561" r="13.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="564.0" y="561" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">16</text>
+<text x="581.5" y="561" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">5</text>
+<circle cx="589.6" cy="525" r="13.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="589.6" y="525" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">64</text>
+<text x="607.1" y="525" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">4</text>
+<circle cx="756.0" cy="561" r="13.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="756.0" y="561" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">26</text>
+<text x="773.5" y="561" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">5</text>
+<circle cx="820.0" cy="561" r="13.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="820.0" y="561" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">17</text>
+<text x="837.5" y="561" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">7</text>
+<circle cx="845.6" cy="525" r="13.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="845.6" y="525" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">18</text>
+<text x="863.1" y="525" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">6</text>
+<circle cx="756.0" cy="486" r="13.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="756.0" y="486" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">41</text>
+<text x="773.5" y="486" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">5</text>
+<circle cx="730.4" cy="403.2" r="13.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="730.4" y="403.2" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">67</text>
+<text x="747.9" y="403.2" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">4</text>
+<circle cx="676.0" cy="321.6" r="14.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="676.0" y="321.6" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">147</text>
+<text x="694.5" y="321.6" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">3</text>
+<circle cx="404.0" cy="441.6" r="14.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="404.0" y="441.6" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">114</text>
+<text x="422.5" y="441.6" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">3</text>
+<circle cx="564.0" cy="403.2" r="14.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="564.0" y="403.2" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">114</text>
+<text x="582.5" y="403.2" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">3</text>
+<circle cx="404.0" cy="362.4" r="14.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="404.0" y="362.4" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">122</text>
+<text x="422.5" y="362.4" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">3</text>
+<circle cx="356.0" cy="278.4" r="14.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="356.0" y="278.4" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">186</text>
+<text x="374.5" y="278.4" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">3</text>
+<circle cx="304.8" cy="235.2" r="14.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="304.8" y="235.2" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">228</text>
+<text x="323.3" y="235.2" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">2</text>
+<circle cx="253.6" cy="192" r="14.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="253.6" y="192" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">253</text>
+<text x="272.1" y="192" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">2</text>
+<circle cx="205.6" cy="148.8" r="14.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="205.6" y="148.8" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">333</text>
+<text x="224.1" y="148.8" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">2</text>
+<circle cx="157.6" cy="105.6" r="14.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="157.6" y="105.6" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">414</text>
+<text x="176.1" y="105.6" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">1</text>
+<circle cx="109.6" cy="67.2" r="14.5" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="109.6" y="67.2" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">586</text>
+<text x="128.1" y="67.2" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">1</text>
+<circle cx="61.6" cy="31.2" r="16.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="61.6" y="31.2" text-anchor="middle" dominant-baseline="central" font-size="11.3" class="math">1000</text>
+<text x="81.6" y="31.2" dominant-baseline="central" font-size="11.3" class="math" fill="var(--fg-muted)">0</text>
+<rect x="24.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="36.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="11.3" class="math">186</text>
+<polyline points="31.5,630 31.5,634 40.5,634 40.5,630" fill="none" stroke="var(--fg)" stroke-width="1.2"/>
+<text x="50.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">2</text>
+<rect x="56.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="68.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">64</text>
+<text x="68.0" y="633" text-anchor="middle" font-size="12.3" class="math">A</text>
+<text x="82.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">4</text>
+<rect x="88.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="100.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">13</text>
+<text x="100.0" y="633" text-anchor="middle" font-size="12.3" class="math">B</text>
+<text x="114.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">6</text>
+<rect x="120.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="132.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">22</text>
+<text x="132.0" y="633" text-anchor="middle" font-size="12.3" class="math">C</text>
+<text x="146.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">6</text>
+<rect x="152.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="164.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">32</text>
+<text x="164.0" y="633" text-anchor="middle" font-size="12.3" class="math">D</text>
+<text x="178.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">5</text>
+<rect x="184.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="196.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="11.3" class="math">103</text>
+<text x="196.0" y="633" text-anchor="middle" font-size="12.3" class="math">E</text>
+<text x="210.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">4</text>
+<rect x="216.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="228.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">21</text>
+<text x="228.0" y="633" text-anchor="middle" font-size="12.3" class="math">F</text>
+<text x="242.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">6</text>
+<rect x="248.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="260.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">15</text>
+<text x="260.0" y="633" text-anchor="middle" font-size="12.3" class="math">G</text>
+<text x="274.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">6</text>
+<rect x="280.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="292.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">47</text>
+<text x="292.0" y="633" text-anchor="middle" font-size="12.3" class="math">H</text>
+<text x="306.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">5</text>
+<rect x="312.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="324.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">57</text>
+<text x="324.0" y="633" text-anchor="middle" font-size="12.3" class="math">I</text>
+<text x="338.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">4</text>
+<rect x="344.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="356.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">1</text>
+<text x="356.0" y="633" text-anchor="middle" font-size="12.3" class="math">J</text>
+<text x="370.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">7</text>
+<rect x="376.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="388.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">5</text>
+<text x="388.0" y="633" text-anchor="middle" font-size="12.3" class="math">K</text>
+<text x="402.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">7</text>
+<rect x="408.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="420.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">32</text>
+<text x="420.0" y="633" text-anchor="middle" font-size="12.3" class="math">L</text>
+<text x="434.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">6</text>
+<rect x="440.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="452.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">20</text>
+<text x="452.0" y="633" text-anchor="middle" font-size="12.3" class="math">M</text>
+<text x="466.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">5</text>
+<rect x="472.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="484.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">57</text>
+<text x="484.0" y="633" text-anchor="middle" font-size="12.3" class="math">N</text>
+<text x="498.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">4</text>
+<rect x="504.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="516.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">63</text>
+<text x="516.0" y="633" text-anchor="middle" font-size="12.3" class="math">O</text>
+<text x="530.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">4</text>
+<rect x="536.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="548.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">15</text>
+<text x="548.0" y="633" text-anchor="middle" font-size="12.3" class="math">P</text>
+<text x="562.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">6</text>
+<rect x="568.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="580.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">1</text>
+<text x="580.0" y="633" text-anchor="middle" font-size="12.3" class="math">Q</text>
+<text x="594.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">6</text>
+<rect x="600.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="612.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">48</text>
+<text x="612.0" y="633" text-anchor="middle" font-size="12.3" class="math">R</text>
+<text x="626.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">5</text>
+<rect x="632.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="644.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">51</text>
+<text x="644.0" y="633" text-anchor="middle" font-size="12.3" class="math">S</text>
+<text x="658.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">4</text>
+<rect x="664.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="676.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">80</text>
+<text x="676.0" y="633" text-anchor="middle" font-size="12.3" class="math">T</text>
+<text x="690.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">4</text>
+<rect x="696.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="708.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">23</text>
+<text x="708.0" y="633" text-anchor="middle" font-size="12.3" class="math">U</text>
+<text x="722.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">6</text>
+<rect x="728.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="740.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">8</text>
+<text x="740.0" y="633" text-anchor="middle" font-size="12.3" class="math">V</text>
+<text x="754.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">6</text>
+<rect x="760.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="772.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">18</text>
+<text x="772.0" y="633" text-anchor="middle" font-size="12.3" class="math">W</text>
+<text x="786.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">6</text>
+<rect x="792.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="804.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">1</text>
+<text x="804.0" y="633" text-anchor="middle" font-size="12.3" class="math">X</text>
+<text x="818.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">8</text>
+<rect x="824.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="836.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">16</text>
+<text x="836.0" y="633" text-anchor="middle" font-size="12.3" class="math">Y</text>
+<text x="850.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">8</text>
+<rect x="856.0" y="597" width="24.0" height="24.0" fill="var(--bg)" stroke="var(--fg)" stroke-width="1.25"/>
+<text x="868.0" y="609" text-anchor="middle" dominant-baseline="central" font-size="12.3" class="math">1</text>
+<text x="868.0" y="633" text-anchor="middle" font-size="12.3" class="math">Z</text>
+<text x="882.5" y="625" font-size="11" class="math" fill="var(--fg-muted)">7</text>
+</svg>

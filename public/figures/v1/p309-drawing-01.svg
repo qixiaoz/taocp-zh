@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 174" width="605" height="202" role="img" aria-label="流程图归约示例（原图）">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #475569;
+      --shade: #e2e8f0;
+      --shade-soft: #f1f5f9;
+      --shade-strong: #94a3b8;
+      --bg: #ffffff;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #2d3748;
+        --shade-soft: #21262d;
+        --shade-strong: #64748b;
+        --bg: #161b22;
+        --accent: #60a5fa;
+        --accent-soft: #1e3a5f;
+      }
+    }
+    .ink { stroke: var(--ink); fill: none; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.15; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.45; }
+    .bold { stroke: var(--ink); fill: none; stroke-width: 2.0; }
+    .dash { stroke: var(--ink); fill: none; stroke-width: 1.15; stroke-dasharray: 5,3.5; }
+    .muted-line { stroke: var(--muted); fill: none; stroke-width: 1.05; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .sh { stroke: var(--ink); fill: var(--shade); stroke-width: 1.15; }
+    .sh-soft { stroke: var(--ink); fill: var(--shade-soft); stroke-width: 1.15; }
+    .sh-nb { stroke: none; fill: var(--shade); }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .txt-m { fill: var(--muted); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .serif { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .mono { fill: var(--ink); font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Consolas', monospace; }
+    .dot { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-rev" viewBox="0 0 10 10" refX="1.8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9,1.5 L1.5,5 L9,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-solid" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0.5,1.2 L8.8,5 L0.5,8.8 L2.6,5 Z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arr-solid-rev" viewBox="0 0 10 10" refX="2.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,1.2 L1.2,5 L9.5,8.8 L7.4,5 Z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+<circle cx="44.0" cy="88.0" r="24.0" class="sh-soft"/>
+<text x="44.0" y="88.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="13.0">开始</text>
+<circle cx="472.0" cy="88.0" r="24.0" class="sh-soft"/>
+<text x="472.0" y="88.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="13.0">停止</text>
+<rect x="126.0" y="76.0" width="24.0" height="24.0" class="box"/>
+<text x="138.0" y="88.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="13.5">A</text>
+<rect x="224.0" y="76.0" width="24.0" height="24.0" class="box"/>
+<text x="236.0" y="88.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="13.5">B</text>
+<rect x="324.0" y="24.0" width="24.0" height="24.0" class="box"/>
+<text x="336.0" y="36.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="13.5">C</text>
+<rect x="324.0" y="128.0" width="24.0" height="24.0" class="box"/>
+<text x="336.0" y="140.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="13.5">D</text>
+<line x1="68.0" y1="88.0" x2="124.0" y2="88.0" class="thin" marker-end="url(#arr)"/>
+<text x="96.0" y="76.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5"><tspan class="math">e</tspan><tspan class="serif" dy="3" font-size="9">1</tspan></text>
+<line x1="150.0" y1="88.0" x2="222.0" y2="88.0" class="thin" marker-end="url(#arr)"/>
+<text x="186.0" y="76.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5"><tspan class="math">e</tspan><tspan class="serif" dy="3" font-size="9">2</tspan></text>
+<path d="M 323,35 Q 222,22 149,74" class="thin" marker-end="url(#arr)"/>
+<text x="226.0" y="23.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5"><tspan class="math">e</tspan><tspan class="serif" dy="3" font-size="9">3</tspan></text>
+<path d="M 148,100 Q 222,154 322,141" class="thin" marker-end="url(#arr)"/>
+<text x="226.0" y="153.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5"><tspan class="math">e</tspan><tspan class="serif" dy="3" font-size="9">4</tspan></text>
+<line x1="248.0" y1="81.0" x2="322.0" y2="43.0" class="thin" marker-end="url(#arr)"/>
+<text x="274.0" y="54.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5"><tspan class="math">e</tspan><tspan class="serif" dy="3" font-size="9">5</tspan></text>
+<line x1="323.0" y1="133.0" x2="250.0" y2="95.0" class="thin" marker-end="url(#arr)"/>
+<text x="274.0" y="122.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5"><tspan class="math">e</tspan><tspan class="serif" dy="3" font-size="9">6</tspan></text>
+<line x1="336.0" y1="48.0" x2="336.0" y2="126.0" class="thin" marker-end="url(#arr)"/>
+<text x="350.0" y="88.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5"><tspan class="math">e</tspan><tspan class="serif" dy="3" font-size="9">7</tspan></text>
+<path d="M 348,36 Q 416,38 452,70" class="thin" marker-end="url(#arr)"/>
+<text x="406.0" y="38.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5"><tspan class="math">e</tspan><tspan class="serif" dy="3" font-size="9">8</tspan></text>
+<path d="M 348,140 Q 416,138 452,106" class="thin" marker-end="url(#arr)"/>
+<text x="406.0" y="138.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="12.5"><tspan class="math">e</tspan><tspan class="serif" dy="3" font-size="9">9</tspan></text>
+</svg>

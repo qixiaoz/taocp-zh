@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 145" width="560" height="145" role="img" aria-label="递增高度矩形块分组 k1, k2, k3">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #475569;
+      --shade: #e2e8f0;
+      --shade-soft: #f1f5f9;
+      --shade-strong: #94a3b8;
+      --bg: #ffffff;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #2d3748;
+        --shade-soft: #21262d;
+        --shade-strong: #64748b;
+        --bg: #161b22;
+        --accent: #60a5fa;
+        --accent-soft: #1e3a5f;
+      }
+    }
+    .ink { stroke: var(--ink); fill: none; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.15; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.45; }
+    .bold { stroke: var(--ink); fill: none; stroke-width: 2.0; }
+    .dash { stroke: var(--ink); fill: none; stroke-width: 1.15; stroke-dasharray: 5,3.5; }
+    .muted-line { stroke: var(--muted); fill: none; stroke-width: 1.05; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .sh { stroke: var(--ink); fill: var(--shade); stroke-width: 1.15; }
+    .sh-soft { stroke: var(--ink); fill: var(--shade-soft); stroke-width: 1.15; }
+    .sh-nb { stroke: none; fill: var(--shade); }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .txt-m { fill: var(--muted); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .serif { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .mono { fill: var(--ink); font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Consolas', monospace; }
+    .dot { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-rev" viewBox="0 0 10 10" refX="1.8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9,1.5 L1.5,5 L9,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-solid" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0.5,1.2 L8.8,5 L0.5,8.8 L2.6,5 Z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arr-solid-rev" viewBox="0 0 10 10" refX="2.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,1.2 L1.2,5 L9.5,8.8 L7.4,5 Z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+<rect x="20" y="102.0" width="28.0" height="26" class="box"/>
+<rect x="56" y="102.0" width="28.0" height="26" class="box"/>
+<rect x="122" y="102.0" width="28.0" height="26" class="box"/>
+<text x="103.0" y="123.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="18.0">…</text>
+<path d="M 20.0,94.0 Q 20.0,89.6 25.0,89.6 L 80.0,89.6 Q 85.0,89.6 85.0,86.0 Q 85.0,89.6 90.0,89.6 L 145.0,89.6 Q 150.0,89.6 150.0,94.0" class="thin"/>
+<text x="85.0" y="76.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="math">k</tspan><tspan class="serif" dy="3" font-size="10">1</tspan></text>
+<rect x="164" y="74.0" width="28.0" height="54" class="box"/>
+<rect x="200" y="74.0" width="28.0" height="54" class="box"/>
+<rect x="266" y="74.0" width="28.0" height="54" class="box"/>
+<text x="247.0" y="123.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="18.0">…</text>
+<path d="M 164.0,66.0 Q 164.0,61.6 169.0,61.6 L 224.0,61.6 Q 229.0,61.6 229.0,58.0 Q 229.0,61.6 234.0,61.6 L 289.0,61.6 Q 294.0,61.6 294.0,66.0" class="thin"/>
+<text x="229.0" y="48.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="math">k</tspan><tspan class="serif" dy="3" font-size="10">2</tspan></text>
+<rect x="308" y="46.0" width="28.0" height="82" class="box"/>
+<rect x="344" y="46.0" width="28.0" height="82" class="box"/>
+<rect x="410" y="46.0" width="28.0" height="82" class="box"/>
+<text x="391.0" y="123.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="18.0">…</text>
+<path d="M 308.0,38.0 Q 308.0,33.6 313.0,33.6 L 368.0,33.6 Q 373.0,33.6 373.0,30.0 Q 373.0,33.6 378.0,33.6 L 433.0,33.6 Q 438.0,33.6 438.0,38.0" class="thin"/>
+<text x="373.0" y="20.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="math">k</tspan><tspan class="serif" dy="3" font-size="10">3</tspan></text>
+<rect x="452" y="18.0" width="28.0" height="110" class="box"/>
+<text x="502.0" y="123.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="18.0">…</text>
+</svg>

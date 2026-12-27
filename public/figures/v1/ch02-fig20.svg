@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 215" width="680" height="192" role="img" aria-label="图 20 表示树结构的其他方法：(a) 嵌套集；(b) 嵌套括号；(c) 缩排">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #475569;
+      --shade: #e2e8f0;
+      --shade-strong: #94a3b8;
+      --bg: #ffffff;
+      --yellow: #475569;
+      --red: #cbd5e1;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #2d3748;
+        --shade-strong: #64748b;
+        --bg: #161b22;
+        --yellow: #94a3b8;
+        --red: #334155;
+      }
+    }
+    .ink { stroke: var(--ink); fill: none; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.1; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.4; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .sh { stroke: var(--ink); fill: var(--shade); stroke-width: 1.1; }
+    .sh-nb { stroke: none; fill: var(--shade); }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .serif { fill: var(--ink); font-family: 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .mono { fill: var(--ink); font-family: 'JetBrains Mono', 'Consolas', 'Courier New', monospace; }
+    .dot { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-rev" viewBox="0 0 10 10" refX="2" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9,1.5 L1.5,5 L9,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-solid" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,1 L9,5 L0,9 L2.5,5 Z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arr-solid-rev" viewBox="0 0 10 10" refX="3" refY="5" markerWidth="8" markerHeight="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M10,1 L1,5 L10,9 L7.5,5 Z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+
+<ellipse cx="110" cy="108" rx="95" ry="62" class="box"/>
+<text x="106" y="156" class="math" font-size="17" text-anchor="middle">A</text>
+<ellipse cx="62" cy="106" rx="40" ry="34" class="sh"/>
+<text x="62" y="128" class="math" font-size="16" text-anchor="middle">B</text>
+<circle cx="44" cy="95" r="12" class="box"/>
+<text x="44" y="100" class="math" font-size="14" text-anchor="middle">H</text>
+<circle cx="80" cy="95" r="12" class="box"/>
+<text x="80" y="100" class="math" font-size="14" text-anchor="middle">J</text>
+<ellipse cx="152" cy="104" rx="46" ry="40" class="sh"/>
+<text x="122" y="128" class="math" font-size="16" text-anchor="middle">C</text>
+<circle cx="134" cy="88" r="12" class="box"/>
+<text x="134" y="93" class="math" font-size="14" text-anchor="middle">D</text>
+<circle cx="168" cy="88" r="12" class="box"/>
+<text x="168" y="93" class="math" font-size="14" text-anchor="middle">F</text>
+<ellipse cx="164" cy="120" rx="26" ry="15" class="box"/>
+<text x="150" y="125" class="math" font-size="14" text-anchor="middle">E</text>
+<circle cx="175" cy="120" r="11" class="sh"/>
+<text x="175" y="125" class="math" font-size="13" text-anchor="middle">G</text>
+<text x="110" y="198" class="serif" font-size="15" text-anchor="middle">(a)</text>
+<text x="392" y="156" class="serif" font-size="17" text-anchor="middle">(<tspan font-style="italic">A</tspan>(<tspan font-style="italic">B</tspan>(<tspan font-style="italic">H</tspan>)(<tspan font-style="italic">J</tspan>))(<tspan font-style="italic">C</tspan>(<tspan font-style="italic">D</tspan>)(<tspan font-style="italic">E</tspan>(<tspan font-style="italic">G</tspan>))(<tspan font-style="italic">F</tspan>)))</text>
+<text x="392" y="198" class="serif" font-size="15" text-anchor="middle">(b)</text>
+<rect x="576" y="12" width="168" height="160" class="box"/>
+<text x="594" y="34.0" class="math" font-size="14">A</text>
+<rect x="609" y="24.0" width="123.0" height="8.5" class="sh-nb"/>
+<text x="610" y="50.5" class="math" font-size="14">B</text>
+<rect x="625" y="40.5" width="107.0" height="8.5" class="sh-nb"/>
+<text x="626" y="67.0" class="math" font-size="14">H</text>
+<rect x="641" y="57.0" width="91.0" height="8.5" class="sh-nb"/>
+<text x="626" y="83.5" class="math" font-size="14">J</text>
+<rect x="641" y="73.5" width="91.0" height="8.5" class="sh-nb"/>
+<text x="610" y="100.0" class="math" font-size="14">C</text>
+<rect x="625" y="90.0" width="107.0" height="8.5" class="sh-nb"/>
+<text x="626" y="116.5" class="math" font-size="14">D</text>
+<rect x="641" y="106.5" width="91.0" height="8.5" class="sh-nb"/>
+<text x="626" y="133.0" class="math" font-size="14">E</text>
+<rect x="641" y="123.0" width="91.0" height="8.5" class="sh-nb"/>
+<text x="642" y="149.5" class="math" font-size="14">G</text>
+<rect x="657" y="139.5" width="75.0" height="8.5" class="sh-nb"/>
+<text x="626" y="166.0" class="math" font-size="14">F</text>
+<rect x="641" y="156.0" width="91.0" height="8.5" class="sh-nb"/>
+<text x="660.0" y="198" class="serif" font-size="15" text-anchor="middle">(c)</text>
+</svg>

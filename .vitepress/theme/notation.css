@@ -1,0 +1,45 @@
+/* Consecutive records are lines, not code. Wrapping a line must never
+   introduce whitespace into the copied alphabet or a packed word. */
+.vp-doc .book-notation {
+  container-type: inline-size;
+  margin: 1em auto;
+  font: max(.9375rem, calc(var(--taocp-body-size) * .95))/1.6 var(--vp-font-family-mono);
+  font-variant-ligatures: none;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: normal;
+  word-spacing: normal;
+}
+.vp-doc .book-notation > div {
+  break-inside: avoid;
+  padding: .18em 0;
+  text-wrap: balance;
+  overflow-wrap: normal;
+}
+.vp-doc .book-notation > div + div { border-top: 1px solid var(--book-hairline) }
+.vp-doc .book-notation span { white-space: nowrap }
+.vp-doc .notation-decode { margin-bottom: .25em }
+.vp-doc .notation-bits > div {
+  padding-inline-start: 5ch;
+  text-indent: -5ch;
+  white-space: nowrap;
+}
+.vp-doc .notation-bits span { color: var(--book-accent) }
+.vp-doc .notation-grammar {
+  font: inherit;
+  line-height: 1.75;
+}
+.vp-doc .notation-grammar > div {
+  padding-inline-start: 6.75em;
+  text-indent: -6.75em;
+}
+.vp-doc .notation-grammar span:first-child {
+  display: inline-block;
+  width: 6.5em;
+  text-indent: 0;
+  text-align: right;
+  color: var(--book-accent);
+}
+@container (max-width: 20em) {
+  .vp-doc .notation-grammar > div { padding-inline-start: 1.35em; text-indent: -1.35em }
+  .vp-doc .notation-grammar span:first-child { width: auto }
+}

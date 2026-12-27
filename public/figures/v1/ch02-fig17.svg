@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 178" width="680" height="178" role="img" aria-label="图 17 树的三种绘制方向">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #475569;
+      --shade: #e2e8f0;
+      --shade-soft: #f1f5f9;
+      --shade-strong: #94a3b8;
+      --bg: #ffffff;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #2d3748;
+        --shade-soft: #21262d;
+        --shade-strong: #64748b;
+        --bg: #161b22;
+        --accent: #60a5fa;
+        --accent-soft: #1e3a5f;
+      }
+    }
+    .ink { stroke: var(--ink); fill: none; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.15; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.45; }
+    .bold { stroke: var(--ink); fill: none; stroke-width: 2.0; }
+    .dash { stroke: var(--ink); fill: none; stroke-width: 1.15; stroke-dasharray: 5,3.5; }
+    .muted-line { stroke: var(--muted); fill: none; stroke-width: 1.05; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .sh { stroke: var(--ink); fill: var(--shade); stroke-width: 1.15; }
+    .sh-soft { stroke: var(--ink); fill: var(--shade-soft); stroke-width: 1.15; }
+    .sh-nb { stroke: none; fill: var(--shade); }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .txt-m { fill: var(--muted); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .serif { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .mono { fill: var(--ink); font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Consolas', monospace; }
+    .dot { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-rev" viewBox="0 0 10 10" refX="1.8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9,1.5 L1.5,5 L9,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-solid" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0.5,1.2 L8.8,5 L0.5,8.8 L2.6,5 Z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arr-solid-rev" viewBox="0 0 10 10" refX="2.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,1.2 L1.2,5 L9.5,8.8 L7.4,5 Z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+<line x1="43.5" y1="53.8" x2="68.5" y2="32.2" class="thin"/>
+<line x1="43.5" y1="70.2" x2="68.5" y2="91.8" class="thin"/>
+<line x1="87.5" y1="91.8" x2="112.5" y2="70.2" class="thin"/>
+<line x1="90.5" y1="100.0" x2="109.5" y2="100.0" class="thin"/>
+<line x1="87.5" y1="108.2" x2="112.5" y2="129.8" class="thin"/>
+<line x1="134.5" y1="138.0" x2="153.5" y2="138.0" class="thin"/>
+<circle cx="34.0" cy="62.0" r="12.5" class="box"/>
+<text x="34.0" y="62.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.0">A</text>
+<circle cx="78.0" cy="24.0" r="12.5" class="box"/>
+<text x="78.0" y="24.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.0">B</text>
+<circle cx="78.0" cy="100.0" r="12.5" class="box"/>
+<text x="78.0" y="100.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.0">C</text>
+<circle cx="122.0" cy="62.0" r="12.5" class="box"/>
+<text x="122.0" y="62.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.0">D</text>
+<circle cx="122.0" cy="100.0" r="12.5" class="box"/>
+<text x="122.0" y="100.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.0">E</text>
+<circle cx="122.0" cy="138.0" r="12.5" class="box"/>
+<text x="122.0" y="138.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.0">F</text>
+<circle cx="166.0" cy="138.0" r="12.5" class="box"/>
+<text x="166.0" y="138.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.0">G</text>
+<text x="66.0" y="162.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="13.0">(a)</text>
+<line x1="304.7" y1="32.4" x2="281.3" y2="53.6" class="thin"/>
+<line x1="323.3" y1="32.4" x2="346.7" y2="53.6" class="thin"/>
+<line x1="346.7" y1="70.4" x2="323.3" y2="91.6" class="thin"/>
+<line x1="356.0" y1="74.5" x2="356.0" y2="87.5" class="thin"/>
+<line x1="365.3" y1="70.4" x2="388.7" y2="91.6" class="thin"/>
+<line x1="398.0" y1="112.5" x2="398.0" y2="125.5" class="thin"/>
+<circle cx="314.0" cy="24.0" r="12.5" class="box"/>
+<text x="314.0" y="24.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.0">A</text>
+<circle cx="272.0" cy="62.0" r="12.5" class="box"/>
+<text x="272.0" y="62.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.0">B</text>
+<circle cx="356.0" cy="62.0" r="12.5" class="box"/>
+<text x="356.0" y="62.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.0">C</text>
+<circle cx="314.0" cy="100.0" r="12.5" class="box"/>
+<text x="314.0" y="100.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.0">D</text>
+<circle cx="356.0" cy="100.0" r="12.5" class="box"/>
+<text x="356.0" y="100.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.0">E</text>
+<circle cx="398.0" cy="100.0" r="12.5" class="box"/>
+<text x="398.0" y="100.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.0">F</text>
+<circle cx="398.0" cy="138.0" r="12.5" class="box"/>
+<text x="398.0" y="138.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.0">G</text>
+<text x="336.0" y="162.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="13.0">(b)</text>
+<line x1="636.5" y1="53.8" x2="611.5" y2="32.2" class="thin"/>
+<line x1="636.5" y1="70.2" x2="611.5" y2="91.8" class="thin"/>
+<line x1="592.5" y1="91.8" x2="567.5" y2="70.2" class="thin"/>
+<line x1="589.5" y1="100.0" x2="570.5" y2="100.0" class="thin"/>
+<line x1="592.5" y1="108.2" x2="567.5" y2="129.8" class="thin"/>
+<line x1="545.5" y1="138.0" x2="526.5" y2="138.0" class="thin"/>
+<circle cx="646.0" cy="62.0" r="12.5" class="box"/>
+<text x="646.0" y="62.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.0">A</text>
+<circle cx="602.0" cy="24.0" r="12.5" class="box"/>
+<text x="602.0" y="24.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.0">B</text>
+<circle cx="602.0" cy="100.0" r="12.5" class="box"/>
+<text x="602.0" y="100.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.0">C</text>
+<circle cx="558.0" cy="62.0" r="12.5" class="box"/>
+<text x="558.0" y="62.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.0">D</text>
+<circle cx="558.0" cy="100.0" r="12.5" class="box"/>
+<text x="558.0" y="100.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.0">E</text>
+<circle cx="558.0" cy="138.0" r="12.5" class="box"/>
+<text x="558.0" y="138.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.0">F</text>
+<circle cx="514.0" cy="138.0" r="12.5" class="box"/>
+<text x="514.0" y="138.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.0">G</text>
+<text x="614.0" y="162.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="13.0">(c)</text>
+</svg>

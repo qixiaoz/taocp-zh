@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="162 390 110 68" width="266" height="164" role="img" aria-labelledby="t">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style>
+  <title id="t">四皇后问题的回溯树</title>
+  <g stroke="var(--fg)" stroke-width=".48" stroke-linecap="round">
+    <line x1="177.07" y1="408.65" x2="167.11" y2="423.59" />
+    <line x1="187.03" y1="423.59" x2="187.03" y2="438.53" />
+    <line x1="177.07" y1="408.65" x2="187.03" y2="423.59" />
+    <line x1="216.91" y1="393.71" x2="177.07" y2="408.65" />
+    <line x1="206.95" y1="438.53" x2="206.95" y2="453.47" />
+    <line x1="206.95" y1="423.59" x2="206.95" y2="438.53" />
+    <line x1="206.95" y1="408.65" x2="206.95" y2="423.59" />
+    <line x1="216.91" y1="393.71" x2="206.95" y2="408.65" />
+    <line x1="226.87" y1="438.53" x2="226.87" y2="453.47" />
+    <line x1="226.87" y1="423.59" x2="226.87" y2="438.53" />
+    <line x1="226.87" y1="408.65" x2="226.87" y2="423.59" />
+    <line x1="216.91" y1="393.71" x2="226.87" y2="408.65" />
+    <line x1="246.79" y1="423.59" x2="246.79" y2="438.53" />
+    <line x1="256.75" y1="408.65" x2="246.79" y2="423.59" />
+    <line x1="256.75" y1="408.65" x2="266.71" y2="423.59" />
+    <line x1="216.91" y1="393.71" x2="256.75" y2="408.65" />
+  </g>
+  <g fill="var(--fg)">
+    <circle cx="216.91" cy="393.71" r="1.71" />
+    <circle cx="177.07" cy="408.65" r="1.71" />
+    <circle cx="167.11" cy="423.59" r="1.71" />
+    <circle cx="187.03" cy="423.59" r="1.71" />
+    <circle cx="187.03" cy="438.53" r="1.71" />
+    <circle cx="206.95" cy="408.65" r="1.71" />
+    <circle cx="206.95" cy="423.59" r="1.71" />
+    <circle cx="206.95" cy="438.53" r="1.71" />
+    <circle cx="226.87" cy="408.65" r="1.71" />
+    <circle cx="226.87" cy="423.59" r="1.71" />
+    <circle cx="226.87" cy="438.53" r="1.71" />
+    <circle cx="256.75" cy="408.65" r="1.71" />
+    <circle cx="246.79" cy="423.59" r="1.71" />
+    <circle cx="246.79" cy="438.53" r="1.71" />
+    <circle cx="266.71" cy="423.59" r="1.71" />
+    <rect x="205.21" y="451.73" width="3.49" height="3.49" />
+    <rect x="225.13" y="451.73" width="3.49" height="3.49" />
+  </g>
+  <g font-family="serif" font-size="6" fill="var(--fg)">
+    <text x="187.954" y="401.274">1</text>
+    <text x="204.390" y="403.518">2</text>
+    <text x="225.782" y="403.518">3</text>
+    <text x="242.216" y="401.274">4</text>
+    <text x="166.041" y="416.217">3</text>
+    <text x="184.445" y="416.217">4</text>
+    <text x="189.028" y="434.482">2</text>
+    <text x="201.295" y="419.540">4</text>
+    <text x="201.295" y="434.482">1</text>
+    <text x="201.295" y="449.424">3</text>
+    <text x="228.866" y="449.424">2</text>
+    <text x="228.864" y="434.482">4</text>
+    <text x="228.864" y="419.540">1</text>
+    <text x="241.131" y="434.482">3</text>
+    <text x="245.713" y="416.217">1</text>
+    <text x="264.117" y="416.217">2</text>
+  </g>
+</svg>

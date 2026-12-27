@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 260" width="680" height="260" role="img" aria-label="式 (7) 边界标记方法的保留块与自由块格式">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #475569;
+      --shade: #e2e8f0;
+      --shade-soft: #f1f5f9;
+      --shade-strong: #94a3b8;
+      --bg: #ffffff;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #2d3748;
+        --shade-soft: #21262d;
+        --shade-strong: #64748b;
+        --bg: #161b22;
+        --accent: #60a5fa;
+        --accent-soft: #1e3a5f;
+      }
+    }
+    .ink { stroke: var(--ink); fill: none; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.15; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.45; }
+    .bold { stroke: var(--ink); fill: none; stroke-width: 2.0; }
+    .dash { stroke: var(--ink); fill: none; stroke-width: 1.15; stroke-dasharray: 5,3.5; }
+    .muted-line { stroke: var(--muted); fill: none; stroke-width: 1.05; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .sh { stroke: var(--ink); fill: var(--shade); stroke-width: 1.15; }
+    .sh-soft { stroke: var(--ink); fill: var(--shade-soft); stroke-width: 1.15; }
+    .sh-nb { stroke: none; fill: var(--shade); }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .txt-m { fill: var(--muted); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .serif { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .mono { fill: var(--ink); font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Consolas', monospace; }
+    .dot { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-rev" viewBox="0 0 10 10" refX="1.8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9,1.5 L1.5,5 L9,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-solid" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0.5,1.2 L8.8,5 L0.5,8.8 L2.6,5 Z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arr-solid-rev" viewBox="0 0 10 10" refX="2.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,1.2 L1.2,5 L9.5,8.8 L7.4,5 Z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+<text x="138.0" y="22.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="14.0">保留块 ( TAG = "+" )</text>
+<text x="534.0" y="22.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="14.0">自由块 ( TAG = "−" )</text>
+<rect x="26.0" y="44.0" width="34.0" height="40.0" class="box"/>
+<text x="43.0" y="64.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="13.5">+</text>
+<rect x="60.0" y="44.0" width="76.0" height="40.0" class="box"/>
+<text x="98.0" y="64.0" text-anchor="middle" dominant-baseline="central" class="mono" font-size="13.5">SIZE</text>
+<rect x="136.0" y="44.0" width="114.0" height="40.0" class="box"/>
+<rect x="26" y="84" width="224.0" height="40.0" class="box"/>
+<rect x="26" y="124" width="224.0" height="82" class="box"/>
+<circle cx="138.0" cy="155.0" r="1.5" class="dot"/>
+<circle cx="138.0" cy="165.0" r="1.5" class="dot"/>
+<circle cx="138.0" cy="175.0" r="1.5" class="dot"/>
+<rect x="26.0" y="206.0" width="34.0" height="40.0" class="box"/>
+<text x="43.0" y="226.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="13.5">+</text>
+<rect x="60.0" y="206.0" width="190.0" height="40.0" class="box"/>
+<line x1="98.0" y1="79.0" x2="98.0" y2="84.0" class="thin"/>
+<line x1="136.0" y1="79.0" x2="136.0" y2="84.0" class="thin"/>
+<line x1="174.0" y1="79.0" x2="174.0" y2="84.0" class="thin"/>
+<line x1="212.0" y1="79.0" x2="212.0" y2="84.0" class="thin"/>
+<line x1="98.0" y1="119.0" x2="98.0" y2="124.0" class="thin"/>
+<line x1="136.0" y1="119.0" x2="136.0" y2="124.0" class="thin"/>
+<line x1="174.0" y1="119.0" x2="174.0" y2="124.0" class="thin"/>
+<line x1="212.0" y1="119.0" x2="212.0" y2="124.0" class="thin"/>
+<line x1="98.0" y1="241.0" x2="98.0" y2="246.0" class="thin"/>
+<line x1="136.0" y1="241.0" x2="136.0" y2="246.0" class="thin"/>
+<line x1="174.0" y1="241.0" x2="174.0" y2="246.0" class="thin"/>
+<line x1="212.0" y1="241.0" x2="212.0" y2="246.0" class="thin"/>
+<line x1="98.0" y1="84" x2="98.0" y2="89" class="thin"/>
+<line x1="136.0" y1="84" x2="136.0" y2="89" class="thin"/>
+<line x1="174.0" y1="84" x2="174.0" y2="89" class="thin"/>
+<line x1="212.0" y1="84" x2="212.0" y2="89" class="thin"/>
+<line x1="98.0" y1="124" x2="98.0" y2="129" class="thin"/>
+<line x1="136.0" y1="124" x2="136.0" y2="129" class="thin"/>
+<line x1="174.0" y1="124" x2="174.0" y2="129" class="thin"/>
+<line x1="212.0" y1="124" x2="212.0" y2="129" class="thin"/>
+<rect x="424.0" y="44.0" width="34.0" height="40.0" class="box"/>
+<text x="441.0" y="64.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="13.5">−</text>
+<rect x="458.0" y="44.0" width="76.0" height="40.0" class="box"/>
+<text x="496.0" y="64.0" text-anchor="middle" dominant-baseline="central" class="mono" font-size="13.5">SIZE</text>
+<rect x="534.0" y="44.0" width="38.0" height="40.0" class="box"/>
+<rect x="572.0" y="44.0" width="76.0" height="40.0" class="box"/>
+<text x="610.0" y="64.0" text-anchor="middle" dominant-baseline="central" class="mono" font-size="13.5">LINK</text>
+<rect x="424.0" y="84.0" width="148.0" height="40.0" class="box"/>
+<rect x="572.0" y="84.0" width="76.0" height="40.0" class="box"/>
+<text x="610.0" y="104.0" text-anchor="middle" dominant-baseline="central" class="mono" font-size="13.5">LINK</text>
+<rect x="424" y="124" width="224.0" height="82" class="box"/>
+<circle cx="536.0" cy="155.0" r="1.5" class="dot"/>
+<circle cx="536.0" cy="165.0" r="1.5" class="dot"/>
+<circle cx="536.0" cy="175.0" r="1.5" class="dot"/>
+<rect x="424.0" y="206.0" width="34.0" height="40.0" class="box"/>
+<text x="441.0" y="226.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="13.5">−</text>
+<rect x="458.0" y="206.0" width="76.0" height="40.0" class="box"/>
+<text x="496.0" y="226.0" text-anchor="middle" dominant-baseline="central" class="mono" font-size="13.5">SIZE</text>
+<rect x="534.0" y="206.0" width="114.0" height="40.0" class="box"/>
+<line x1="496.0" y1="79.0" x2="496.0" y2="84.0" class="thin"/>
+<line x1="534.0" y1="79.0" x2="534.0" y2="84.0" class="thin"/>
+<line x1="572.0" y1="79.0" x2="572.0" y2="84.0" class="thin"/>
+<line x1="610.0" y1="79.0" x2="610.0" y2="84.0" class="thin"/>
+<line x1="496.0" y1="119.0" x2="496.0" y2="124.0" class="thin"/>
+<line x1="534.0" y1="119.0" x2="534.0" y2="124.0" class="thin"/>
+<line x1="572.0" y1="119.0" x2="572.0" y2="124.0" class="thin"/>
+<line x1="610.0" y1="119.0" x2="610.0" y2="124.0" class="thin"/>
+<line x1="496.0" y1="241.0" x2="496.0" y2="246.0" class="thin"/>
+<line x1="534.0" y1="241.0" x2="534.0" y2="246.0" class="thin"/>
+<line x1="572.0" y1="241.0" x2="572.0" y2="246.0" class="thin"/>
+<line x1="610.0" y1="241.0" x2="610.0" y2="246.0" class="thin"/>
+<line x1="496.0" y1="84" x2="496.0" y2="89" class="thin"/>
+<line x1="534.0" y1="84" x2="534.0" y2="89" class="thin"/>
+<line x1="572.0" y1="84" x2="572.0" y2="89" class="thin"/>
+<line x1="610.0" y1="84" x2="610.0" y2="89" class="thin"/>
+<line x1="496.0" y1="124" x2="496.0" y2="129" class="thin"/>
+<line x1="534.0" y1="124" x2="534.0" y2="129" class="thin"/>
+<line x1="572.0" y1="124" x2="572.0" y2="129" class="thin"/>
+<line x1="610.0" y1="124" x2="610.0" y2="129" class="thin"/>
+<text x="337.0" y="64.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="13.5">头一个字</text>
+<text x="337.0" y="104.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="13.5">第二个字</text>
+<text x="337.0" y="165.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="13.5"><tspan class="mono">SIZE</tspan><tspan class="serif"> − 2 </tspan><tspan class="txt">个字</tspan></text>
+<text x="337.0" y="226.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="13.5">最后一个字</text>
+<path d="M 260,86 Q 268,86 268,98 L 268,133 Q 268,145 276,145 Q 268,145 268,157 L 268,192 Q 268,204 260,204" class="thin"/>
+<path d="M 414,86 Q 406,86 406,98 L 406,133 Q 406,145 398,145 Q 406,145 406,157 L 406,192 Q 406,204 414,204" class="thin"/>
+</svg>

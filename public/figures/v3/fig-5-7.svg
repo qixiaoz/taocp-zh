@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 380" width="428" height="250" role="img" aria-labelledby="title desc">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style><title id="title">图7 列表排序</title><desc id="desc">记录内容不动。表头指向R2；R2指向R3，R3指向R1，R1链接为空。</desc><defs><marker id="a" markerWidth="13" markerHeight="12" refX="11" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L11 6L1 11" fill="none" stroke="var(--fg)" stroke-width="1.8" stroke-linejoin="round" /></marker></defs><rect width="100%" height="100%" fill="none" />
+<text x="103" y="31" font-size="22" text-anchor="middle" font-family="serif" font-style="italic">R<tspan dy="5" font-size="16" font-style="normal">1</tspan></text>
+<rect x="70" y="45" width="66" height="38" fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="1.4" />
+<text x="103" y="71" font-size="22" text-anchor="middle" font-family="serif">89</text>
+<rect x="70" y="83" width="66" height="38" fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="1.4" />
+<text x="103" y="109" font-size="22" text-anchor="middle" font-family="serif">R</text>
+<rect x="70" y="121" width="66" height="38" fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="1.4" />
+<text x="103" y="147" font-size="22" text-anchor="middle" font-family="serif">D</text>
+<rect x="70" y="159" width="66" height="38" fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="1.4" />
+<circle cx="103" cy="178" r="3.4" fill="var(--fg)" />
+<text x="238" y="31" font-size="22" text-anchor="middle" font-family="serif" font-style="italic">R<tspan dy="5" font-size="16" font-style="normal">2</tspan></text>
+<rect x="205" y="45" width="66" height="38" fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="1.4" />
+<text x="238" y="71" font-size="22" text-anchor="middle" font-family="serif">37</text>
+<rect x="205" y="83" width="66" height="38" fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="1.4" />
+<text x="238" y="109" font-size="22" text-anchor="middle" font-family="serif">S</text>
+<rect x="205" y="121" width="66" height="38" fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="1.4" />
+<text x="238" y="147" font-size="22" text-anchor="middle" font-family="serif">T</text>
+<rect x="205" y="159" width="66" height="38" fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="1.4" />
+<circle cx="238" cy="178" r="3.4" fill="var(--fg)" />
+<text x="373" y="31" font-size="22" text-anchor="middle" font-family="serif" font-style="italic">R<tspan dy="5" font-size="16" font-style="normal">3</tspan></text>
+<rect x="340" y="45" width="66" height="38" fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="1.4" />
+<text x="373" y="71" font-size="22" text-anchor="middle" font-family="serif">41</text>
+<rect x="340" y="83" width="66" height="38" fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="1.4" />
+<text x="373" y="109" font-size="22" text-anchor="middle" font-family="serif">O</text>
+<rect x="340" y="121" width="66" height="38" fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="1.4" />
+<text x="373" y="147" font-size="22" text-anchor="middle" font-family="serif">E</text>
+<rect x="340" y="159" width="66" height="38" fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="1.4" />
+<circle cx="373" cy="178" r="3.4" fill="var(--fg)" />
+<path d="M238,178 L339,178" fill="none" stroke="var(--fg)" stroke-width="1.8" marker-end="url(#a)" />
+<path d="M373,178 Q285,320 118,198" fill="none" stroke="var(--fg)" stroke-width="1.8" marker-end="url(#a)" />
+<rect x="440" y="305" width="60" height="36" fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="1.4" />
+<circle cx="470" cy="323" r="3.4" fill="var(--fg)" />
+<text x="519" y="330" font-size="20" text-anchor="start" font-family="serif">表头</text>
+<path d="M103,178 V222" fill="none" stroke="var(--fg)" stroke-width="1.5" />
+<path d="M90,222 H116 M94,228 H112 M98,234 H108" fill="none" stroke="var(--fg)" stroke-width="1.5" />
+<text x="430" y="70" font-size="20" text-anchor="start" font-family="serif">键</text>
+<text x="430" y="126" font-size="20" text-anchor="start" font-family="serif">附属信息</text>
+<path d="M420,85 Q430,85 420,120 Q430,155 420,155" fill="none" stroke="var(--fg)" stroke-width="1.5" />
+<text x="430" y="194" font-size="18" text-anchor="start" font-family="serif">链接字段（排序后）</text>
+<path d="M470,323 Q280,319 238,198" fill="none" stroke="var(--fg)" stroke-width="1.8" marker-end="url(#a)" />
+</svg>

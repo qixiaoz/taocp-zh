@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 476 254" width="476" height="254" role="img" aria-labelledby="title desc">
+  <title id="title">图 3(a)：随机二进制位的分布函数</title>
+  <desc id="desc">横轴标出 0、二分之一和 1。分布函数在 0 和 1 各跳升二分之一，实心点表示该处的函数值。</desc>
+  <style>
+    :root { --ink: #1e293b; --grid: #8997ab; --curve: #355f8e; }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e6edf3; --grid: #66768d; --curve: #9bc5fd; }
+    }
+    text { fill: var(--ink); font: 16px 'Times New Roman','PingFang SC','Microsoft YaHei','Noto Sans CJK SC',serif; text-anchor: middle; }
+    .axis, .grid, .curve { fill: none; stroke: var(--ink); stroke-width: 1.2; }
+    .grid { stroke: var(--grid); stroke-width: 1; }
+    .curve { stroke-width: 2.4; stroke-linejoin: round; }
+  </style>
+  <path class="grid" d="M54 16V200M132 16V200M288 16V200M366 16V200M444 16V200M18 44H144M198 44H458M18 116H144M198 116H458"/>
+  <path class="axis" d="M18 188H458M210 16V200"/>
+  <path class="curve" d="M18 188H210M210 116H366M366 44H458"/>
+  <g fill="var(--ink)"><circle cx="210" cy="116" r="3.6"/><circle cx="366" cy="44" r="3.6"/></g>
+  <text x="171" y="49"><tspan font-style="italic">y</tspan> = 1</text>
+  <text x="163" y="121"><tspan font-style="italic">y</tspan> =</text>
+  <text x="182" y="113" style="font-size:13px">1</text>
+  <path class="axis" d="M175 117h14"/>
+  <text x="182" y="130" style="font-size:13px">2</text>
+  <text x="210" y="225"><tspan font-style="italic">x</tspan> = 0</text>
+  <text x="280" y="225"><tspan font-style="italic">x</tspan> =</text>
+  <text x="299" y="217" style="font-size:13px">1</text>
+  <path class="axis" d="M292 221h14"/>
+  <text x="299" y="234" style="font-size:13px">2</text>
+  <text x="366" y="225"><tspan font-style="italic">x</tspan> = 1</text>
+</svg>

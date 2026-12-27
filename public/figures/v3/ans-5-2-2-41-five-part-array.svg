@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 88" width="403" height="55" role="img" aria-labelledby="title">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style>
+<title id="title">五部分数组：等于K、小于K、未定、大于K、等于K；边界l、a、b、c、d、r。</title>
+<rect width="640" height="88" fill="none" />
+<g fill="none" stroke="var(--fg)" stroke-width="1.4">
+<rect x="20" y="12" width="600" height="34" />
+<path d="M140 12V46M260 12V46M380 12V46M500 12V46" />
+</g>
+<g fill="var(--fg)" font-family="Times New Roman,serif" font-size="23" text-anchor="middle">
+<text x="80" y="37">= K</text><text x="200" y="37">&lt; K</text><text x="320" y="37">?</text><text x="440" y="37">&gt; K</text><text x="560" y="37">= K</text>
+<g font-style="italic"><text x="20" y="73">l</text><text x="140" y="73">a</text><text x="260" y="73">b</text><text x="380" y="73">c</text><text x="500" y="73">d</text><text x="620" y="73">r</text></g>
+</g>
+</svg>

@@ -1,0 +1,45 @@
+/* 卷三的键序列和布尔查询，按原始数据的词界折行。 */
+.vp-doc .reading-text .v3-sequence {
+  width: fit-content;
+  max-width: 100%;
+  margin: 1em auto;
+  font: 1em/1.7 var(--vp-font-family-mono);
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: normal;
+  text-wrap: balance;
+  text-align: center;
+}
+
+.vp-doc .reading-text :is(.v3-words, .v3-runs, .v3-query) {
+  text-align: left;
+}
+
+.vp-doc .reading-text .v3-query {
+  text-wrap: pretty;
+}
+
+/* 斜线分隔游程，续行缩进以区别于下一游程。 */
+.vp-doc .v3-runs > div {
+  padding-inline-start: 2ch;
+  text-indent: -2ch;
+}
+
+.vp-doc .v3-sequence > span {
+  white-space: nowrap;
+}
+
+/* 原键和转换后的键共用九字符格，保持每一对日期在相同位置。 */
+.vp-doc .v3-dates {
+  word-spacing: 1ch;
+}
+.vp-doc .v3-dates > span {
+  display: inline-block;
+  width: 9ch;
+}
+
+/* 优先在谓词之间折行。读者放大字号时允许在谓词内部按词折行。 */
+.vp-doc .v3-query span {
+  display: inline-block;
+  max-width: 100%;
+  text-wrap: balance;
+}

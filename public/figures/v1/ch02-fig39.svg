@@ -1,0 +1,307 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 700" width="756" height="715" role="img" aria-label="图 39 算法 E 标记的结构与执行跟踪表">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #475569;
+      --shade: #e2e8f0;
+      --shade-soft: #f1f5f9;
+      --shade-strong: #94a3b8;
+      --bg: #ffffff;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #2d3748;
+        --shade-soft: #21262d;
+        --shade-strong: #64748b;
+        --bg: #161b22;
+        --accent: #60a5fa;
+        --accent-soft: #1e3a5f;
+      }
+    }
+    .ink { stroke: var(--ink); fill: none; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.15; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.45; }
+    .bold { stroke: var(--ink); fill: none; stroke-width: 2.0; }
+    .dash { stroke: var(--ink); fill: none; stroke-width: 1.15; stroke-dasharray: 5,3.5; }
+    .muted-line { stroke: var(--muted); fill: none; stroke-width: 1.05; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .sh { stroke: var(--ink); fill: var(--shade); stroke-width: 1.15; }
+    .sh-soft { stroke: var(--ink); fill: var(--shade-soft); stroke-width: 1.15; }
+    .sh-nb { stroke: none; fill: var(--shade); }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .txt-m { fill: var(--muted); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .serif { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .mono { fill: var(--ink); font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Consolas', monospace; }
+    .dot { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-rev" viewBox="0 0 10 10" refX="1.8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9,1.5 L1.5,5 L9,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-solid" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0.5,1.2 L8.8,5 L0.5,8.8 L2.6,5 Z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arr-solid-rev" viewBox="0 0 10 10" refX="2.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,1.2 L1.2,5 L9.5,8.8 L7.4,5 Z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+<line x1="404.8" y1="41.1" x2="383.8" y2="103.0" class="thin" marker-end="url(#arr-solid)"/>
+<line x1="416.6" y1="40.6" x2="432.6" y2="75.6" class="thin" marker-end="url(#arr-solid)"/>
+<line x1="425.4" y1="98.6" x2="394.4" y2="112.6" class="thin" marker-end="url(#arr-solid)"/>
+<line x1="447.2" y1="106.3" x2="464.0" y2="139.9" class="thin" marker-end="url(#arr-solid)"/>
+<line x1="465.0" y1="170.4" x2="449.8" y2="201.8" class="thin" marker-end="url(#arr-solid)"/>
+<path d="M 480,170 C 492,208 526,192 504,166 C 498,160 492,158 489,158" class="thin" marker-end="url(#arr)"/>
+<path d="M 456,226 C 534,242 560,130 458,95" class="thin" marker-end="url(#arr)"/>
+<circle cx="410.0" cy="26.0" r="16.0" class="box"/>
+<text x="410.0" y="26.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">a</text>
+<circle cx="378.0" cy="120.0" r="16.0" class="box"/>
+<text x="378.0" y="120.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">b</text>
+<circle cx="440.0" cy="92.0" r="16.0" class="box"/>
+<text x="440.0" y="92.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">c</text>
+<circle cx="472.0" cy="156.0" r="16.0" class="box"/>
+<text x="472.0" y="156.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">d</text>
+<circle cx="442.0" cy="218.0" r="16.0" class="box"/>
+<text x="442.0" y="218.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">e</text>
+<text x="378.0" y="150.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="14.5">( 原子 )</text>
+<text x="20.0" y="277.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">a</text>
+<text x="38.0" y="266.0" text-anchor="start" dominant-baseline="central" class="mono" font-size="14.5">ALINK[MARK]</text>
+<text x="180.0" y="266.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="math">b</tspan><tspan class="serif">[0]</tspan></text>
+<circle cx="218" cy="268" r="1.15" class="dot"/>
+<text x="256.0" y="266.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="serif">Λ[1]</tspan></text>
+<circle cx="294" cy="268" r="1.15" class="dot"/>
+<text x="332.0" y="266.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">b</text>
+<circle cx="370" cy="268" r="1.15" class="dot"/>
+<circle cx="408" cy="268" r="1.15" class="dot"/>
+<circle cx="446" cy="268" r="1.15" class="dot"/>
+<circle cx="484" cy="268" r="1.15" class="dot"/>
+<circle cx="522" cy="268" r="1.15" class="dot"/>
+<circle cx="560" cy="268" r="1.15" class="dot"/>
+<circle cx="598" cy="268" r="1.15" class="dot"/>
+<circle cx="636" cy="268" r="1.15" class="dot"/>
+<circle cx="674" cy="268" r="1.15" class="dot"/>
+<circle cx="712" cy="268" r="1.15" class="dot"/>
+<text x="38.0" y="289.0" text-anchor="start" dominant-baseline="central" class="mono" font-size="14.5">BLINK[ATOM]</text>
+<text x="180.0" y="289.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="math">c</tspan><tspan class="serif">[0]</tspan></text>
+<circle cx="218" cy="291" r="1.15" class="dot"/>
+<text x="256.0" y="289.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="serif">[1]</tspan></text>
+<circle cx="294" cy="291" r="1.15" class="dot"/>
+<text x="332.0" y="289.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="serif">[0]</tspan></text>
+<text x="370.0" y="289.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.5">Λ</text>
+<circle cx="408" cy="291" r="1.15" class="dot"/>
+<circle cx="446" cy="291" r="1.15" class="dot"/>
+<circle cx="484" cy="291" r="1.15" class="dot"/>
+<circle cx="522" cy="291" r="1.15" class="dot"/>
+<circle cx="560" cy="291" r="1.15" class="dot"/>
+<circle cx="598" cy="291" r="1.15" class="dot"/>
+<circle cx="636" cy="291" r="1.15" class="dot"/>
+<circle cx="674" cy="291" r="1.15" class="dot"/>
+<text x="712.0" y="289.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">c</text>
+<text x="20.0" y="331.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">b</text>
+<text x="38.0" y="320.0" text-anchor="start" dominant-baseline="central" class="mono" font-size="14.5">ALINK[MARK]</text>
+<text x="180.0" y="320.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="serif">−[0]</tspan></text>
+<circle cx="218" cy="322" r="1.15" class="dot"/>
+<circle cx="256" cy="322" r="1.15" class="dot"/>
+<text x="294.0" y="320.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="serif">[1]</tspan></text>
+<circle cx="332" cy="322" r="1.15" class="dot"/>
+<circle cx="370" cy="322" r="1.15" class="dot"/>
+<circle cx="408" cy="322" r="1.15" class="dot"/>
+<circle cx="446" cy="322" r="1.15" class="dot"/>
+<circle cx="484" cy="322" r="1.15" class="dot"/>
+<circle cx="522" cy="322" r="1.15" class="dot"/>
+<circle cx="560" cy="322" r="1.15" class="dot"/>
+<circle cx="598" cy="322" r="1.15" class="dot"/>
+<circle cx="636" cy="322" r="1.15" class="dot"/>
+<circle cx="674" cy="322" r="1.15" class="dot"/>
+<circle cx="712" cy="322" r="1.15" class="dot"/>
+<text x="38.0" y="343.0" text-anchor="start" dominant-baseline="central" class="mono" font-size="14.5">BLINK[ATOM]</text>
+<text x="180.0" y="343.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="serif">−[1]</tspan></text>
+<circle cx="218" cy="345" r="1.15" class="dot"/>
+<circle cx="256" cy="345" r="1.15" class="dot"/>
+<circle cx="294" cy="345" r="1.15" class="dot"/>
+<circle cx="332" cy="345" r="1.15" class="dot"/>
+<circle cx="370" cy="345" r="1.15" class="dot"/>
+<circle cx="408" cy="345" r="1.15" class="dot"/>
+<circle cx="446" cy="345" r="1.15" class="dot"/>
+<circle cx="484" cy="345" r="1.15" class="dot"/>
+<circle cx="522" cy="345" r="1.15" class="dot"/>
+<circle cx="560" cy="345" r="1.15" class="dot"/>
+<circle cx="598" cy="345" r="1.15" class="dot"/>
+<circle cx="636" cy="345" r="1.15" class="dot"/>
+<circle cx="674" cy="345" r="1.15" class="dot"/>
+<circle cx="712" cy="345" r="1.15" class="dot"/>
+<text x="20.0" y="385.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">c</text>
+<text x="38.0" y="374.0" text-anchor="start" dominant-baseline="central" class="mono" font-size="14.5">ALINK[MARK]</text>
+<text x="180.0" y="374.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="math">b</tspan><tspan class="serif">[0]</tspan></text>
+<circle cx="218" cy="376" r="1.15" class="dot"/>
+<circle cx="256" cy="376" r="1.15" class="dot"/>
+<circle cx="294" cy="376" r="1.15" class="dot"/>
+<circle cx="332" cy="376" r="1.15" class="dot"/>
+<circle cx="370" cy="376" r="1.15" class="dot"/>
+<text x="408.0" y="374.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="serif">[1]</tspan></text>
+<circle cx="446" cy="376" r="1.15" class="dot"/>
+<circle cx="484" cy="376" r="1.15" class="dot"/>
+<circle cx="522" cy="376" r="1.15" class="dot"/>
+<circle cx="560" cy="376" r="1.15" class="dot"/>
+<circle cx="598" cy="376" r="1.15" class="dot"/>
+<circle cx="636" cy="376" r="1.15" class="dot"/>
+<circle cx="674" cy="376" r="1.15" class="dot"/>
+<circle cx="712" cy="376" r="1.15" class="dot"/>
+<text x="38.0" y="397.0" text-anchor="start" dominant-baseline="central" class="mono" font-size="14.5">BLINK[ATOM]</text>
+<text x="180.0" y="397.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="math">d</tspan><tspan class="serif">[0]</tspan></text>
+<circle cx="218" cy="399" r="1.15" class="dot"/>
+<circle cx="256" cy="399" r="1.15" class="dot"/>
+<circle cx="294" cy="399" r="1.15" class="dot"/>
+<circle cx="332" cy="399" r="1.15" class="dot"/>
+<circle cx="370" cy="399" r="1.15" class="dot"/>
+<circle cx="408" cy="399" r="1.15" class="dot"/>
+<text x="446.0" y="397.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">a</text>
+<circle cx="484" cy="399" r="1.15" class="dot"/>
+<circle cx="522" cy="399" r="1.15" class="dot"/>
+<circle cx="560" cy="399" r="1.15" class="dot"/>
+<circle cx="598" cy="399" r="1.15" class="dot"/>
+<circle cx="636" cy="399" r="1.15" class="dot"/>
+<text x="674.0" y="397.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">d</text>
+<circle cx="712" cy="399" r="1.15" class="dot"/>
+<text x="20.0" y="439.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">d</text>
+<text x="38.0" y="428.0" text-anchor="start" dominant-baseline="central" class="mono" font-size="14.5">ALINK[MARK]</text>
+<text x="180.0" y="428.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="math">e</tspan><tspan class="serif">[0]</tspan></text>
+<circle cx="218" cy="430" r="1.15" class="dot"/>
+<circle cx="256" cy="430" r="1.15" class="dot"/>
+<circle cx="294" cy="430" r="1.15" class="dot"/>
+<circle cx="332" cy="430" r="1.15" class="dot"/>
+<circle cx="370" cy="430" r="1.15" class="dot"/>
+<circle cx="408" cy="430" r="1.15" class="dot"/>
+<circle cx="446" cy="430" r="1.15" class="dot"/>
+<text x="484.0" y="428.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="math">c</tspan><tspan class="serif">[1]</tspan></text>
+<circle cx="522" cy="430" r="1.15" class="dot"/>
+<circle cx="560" cy="430" r="1.15" class="dot"/>
+<text x="598.0" y="428.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">e</text>
+<circle cx="636" cy="430" r="1.15" class="dot"/>
+<circle cx="674" cy="430" r="1.15" class="dot"/>
+<circle cx="712" cy="430" r="1.15" class="dot"/>
+<text x="38.0" y="451.0" text-anchor="start" dominant-baseline="central" class="mono" font-size="14.5">BLINK[ATOM]</text>
+<text x="180.0" y="451.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="math">d</tspan><tspan class="serif">[0]</tspan></text>
+<circle cx="218" cy="453" r="1.15" class="dot"/>
+<circle cx="256" cy="453" r="1.15" class="dot"/>
+<circle cx="294" cy="453" r="1.15" class="dot"/>
+<circle cx="332" cy="453" r="1.15" class="dot"/>
+<circle cx="370" cy="453" r="1.15" class="dot"/>
+<circle cx="408" cy="453" r="1.15" class="dot"/>
+<circle cx="446" cy="453" r="1.15" class="dot"/>
+<text x="484.0" y="451.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="serif">[1]</tspan></text>
+<circle cx="522" cy="453" r="1.15" class="dot"/>
+<circle cx="560" cy="453" r="1.15" class="dot"/>
+<text x="598.0" y="451.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="serif">[0]</tspan></text>
+<circle cx="636" cy="453" r="1.15" class="dot"/>
+<circle cx="674" cy="453" r="1.15" class="dot"/>
+<circle cx="712" cy="453" r="1.15" class="dot"/>
+<text x="20.0" y="493.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">e</text>
+<text x="38.0" y="482.0" text-anchor="start" dominant-baseline="central" class="mono" font-size="14.5">ALINK[MARK]</text>
+<text x="180.0" y="482.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="serif">Λ[0]</tspan></text>
+<circle cx="218" cy="484" r="1.15" class="dot"/>
+<circle cx="256" cy="484" r="1.15" class="dot"/>
+<circle cx="294" cy="484" r="1.15" class="dot"/>
+<circle cx="332" cy="484" r="1.15" class="dot"/>
+<circle cx="370" cy="484" r="1.15" class="dot"/>
+<circle cx="408" cy="484" r="1.15" class="dot"/>
+<circle cx="446" cy="484" r="1.15" class="dot"/>
+<circle cx="484" cy="484" r="1.15" class="dot"/>
+<text x="522.0" y="482.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="serif">[1]</tspan></text>
+<circle cx="560" cy="484" r="1.15" class="dot"/>
+<circle cx="598" cy="484" r="1.15" class="dot"/>
+<circle cx="636" cy="484" r="1.15" class="dot"/>
+<circle cx="674" cy="484" r="1.15" class="dot"/>
+<circle cx="712" cy="484" r="1.15" class="dot"/>
+<text x="38.0" y="505.0" text-anchor="start" dominant-baseline="central" class="mono" font-size="14.5">BLINK[ATOM]</text>
+<text x="180.0" y="505.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0"><tspan class="math">c</tspan><tspan class="serif">[0]</tspan></text>
+<circle cx="218" cy="507" r="1.15" class="dot"/>
+<circle cx="256" cy="507" r="1.15" class="dot"/>
+<circle cx="294" cy="507" r="1.15" class="dot"/>
+<circle cx="332" cy="507" r="1.15" class="dot"/>
+<circle cx="370" cy="507" r="1.15" class="dot"/>
+<circle cx="408" cy="507" r="1.15" class="dot"/>
+<circle cx="446" cy="507" r="1.15" class="dot"/>
+<circle cx="484" cy="507" r="1.15" class="dot"/>
+<circle cx="522" cy="507" r="1.15" class="dot"/>
+<circle cx="560" cy="507" r="1.15" class="dot"/>
+<circle cx="598" cy="507" r="1.15" class="dot"/>
+<circle cx="636" cy="507" r="1.15" class="dot"/>
+<circle cx="674" cy="507" r="1.15" class="dot"/>
+<circle cx="712" cy="507" r="1.15" class="dot"/>
+<text x="150.0" y="562.0" text-anchor="end" dominant-baseline="central" class="serif" font-size="14.5">T</text>
+<text x="150.0" y="594.0" text-anchor="end" dominant-baseline="central" class="serif" font-size="14.5">P</text>
+<text x="150.0" y="626.0" text-anchor="end" dominant-baseline="central" class="txt" font-size="14.5">下一步</text>
+<text x="150.0" y="666.0" text-anchor="end" dominant-baseline="central" class="txt" font-size="14.5">嵌套</text>
+<text x="180.0" y="562.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.5">—</text>
+<text x="180.0" y="594.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.5">—</text>
+<text x="180.0" y="626.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">E1</text>
+<text x="218.0" y="562.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.5">Λ</text>
+<text x="218.0" y="594.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">a</text>
+<text x="218.0" y="626.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">E2</text>
+<text x="256.0" y="562.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">a</text>
+<text x="256.0" y="594.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">b</text>
+<text x="256.0" y="626.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">E2</text>
+<text x="294.0" y="562.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">a</text>
+<text x="294.0" y="594.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">b</text>
+<text x="294.0" y="626.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">E6</text>
+<text x="332.0" y="562.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.5">Λ</text>
+<text x="332.0" y="594.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">a</text>
+<text x="332.0" y="626.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">E5</text>
+<text x="370.0" y="562.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">a</text>
+<text x="370.0" y="594.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">c</text>
+<text x="370.0" y="626.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">E2</text>
+<text x="408.0" y="562.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">a</text>
+<text x="408.0" y="594.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">c</text>
+<text x="408.0" y="626.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">E5</text>
+<text x="446.0" y="562.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">c</text>
+<text x="446.0" y="594.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">d</text>
+<text x="446.0" y="626.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">E2</text>
+<text x="484.0" y="562.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">d</text>
+<text x="484.0" y="594.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">e</text>
+<text x="484.0" y="626.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">E2</text>
+<text x="522.0" y="562.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">d</text>
+<text x="522.0" y="594.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">e</text>
+<text x="522.0" y="626.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">E5</text>
+<text x="560.0" y="562.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">d</text>
+<text x="560.0" y="594.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">e</text>
+<text x="560.0" y="626.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">E6</text>
+<text x="598.0" y="562.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">c</text>
+<text x="598.0" y="594.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">d</text>
+<text x="598.0" y="626.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">E5</text>
+<text x="636.0" y="562.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">c</text>
+<text x="636.0" y="594.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">d</text>
+<text x="636.0" y="626.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">E6</text>
+<text x="674.0" y="562.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">a</text>
+<text x="674.0" y="594.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">c</text>
+<text x="674.0" y="626.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">E6</text>
+<text x="712.0" y="562.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.5">Λ</text>
+<text x="712.0" y="594.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="14.5">a</text>
+<text x="712.0" y="626.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="14.0">E6</text>
+<line x1="256" y1="650" x2="294" y2="650" class="thin"/>
+<line x1="256" y1="640" x2="256" y2="650" class="thin"/>
+<line x1="294" y1="640" x2="294" y2="650" class="thin"/>
+<line x1="484" y1="650" x2="560" y2="650" class="thin"/>
+<line x1="484" y1="640" x2="484" y2="650" class="thin"/>
+<line x1="522" y1="640" x2="522" y2="650" class="thin"/>
+<line x1="560" y1="640" x2="560" y2="650" class="thin"/>
+<line x1="446" y1="662" x2="636" y2="662" class="thin"/>
+<line x1="446" y1="640" x2="446" y2="662" class="thin"/>
+<line x1="598" y1="640" x2="598" y2="662" class="thin"/>
+<line x1="636" y1="640" x2="636" y2="662" class="thin"/>
+<line x1="370" y1="674" x2="674" y2="674" class="thin"/>
+<line x1="370" y1="640" x2="370" y2="674" class="thin"/>
+<line x1="408" y1="640" x2="408" y2="674" class="thin"/>
+<line x1="674" y1="640" x2="674" y2="674" class="thin"/>
+<line x1="218" y1="686" x2="712" y2="686" class="thin"/>
+<line x1="218" y1="640" x2="218" y2="686" class="thin"/>
+<line x1="332" y1="640" x2="332" y2="686" class="thin"/>
+<line x1="712" y1="640" x2="712" y2="686" class="thin"/>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 48" width="136" height="109">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg: #ffffff;
+    --grid: #b8c0cc;
+    --red: #e01b24;
+    --cell-dark: #1f2328;
+    --cell-dark-txt: #8b949e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fg: #e6edf3;
+      --fg-muted: #9da7b3;
+      --bg: #1b1f24;
+      --grid: #4b5563;
+      --red: #ff5555;
+      --cell-dark: #0d1117;
+      --cell-dark-txt: #6e7681;
+    }
+  }
+</style>
+<g fill="none" stroke="var(--fg)" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+  <polyline points="17,22 30,8 43,22"/>
+  <line x1="17" y1="22" x2="9" y2="40"/>
+  <line x1="17" y1="22" x2="17" y2="40"/>
+  <line x1="17" y1="22" x2="25" y2="40"/>
+  <line x1="43" y1="22" x2="35" y2="40"/>
+  <line x1="43" y1="22" x2="43" y2="40"/>
+  <line x1="43" y1="22" x2="51" y2="40"/>
+</g>
+</svg>

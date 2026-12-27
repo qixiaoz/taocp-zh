@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 96" width="448" height="63" role="img" aria-label="队列内存区段 A–B 与 C–D 为有效数据，B–C 为空">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #64748b;
+      --shade: #cbd5e1;
+      --shade-mid: #94a3b8;
+      --dark-blk: #1e293b;
+      --bg: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #3b4656;
+        --shade-mid: #64748b;
+        --dark-blk: #cbd5e1;
+        --bg: #161b22;
+      }
+    }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.4; }
+    .sh { stroke: none; fill: var(--shade); }
+    .sh-mid { stroke: none; fill: var(--shade-mid); }
+    .solid { stroke: none; fill: var(--dark-blk); }
+    .line { stroke: var(--ink); fill: none; stroke-width: 1.4; }
+    .math { fill: var(--ink); font-family: 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .serif { fill: var(--ink); font-family: 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+  </style>
+  <rect x="24" y="42" width="632" height="38" fill="var(--bg)"/>
+  <rect x="24.0" y="42" width="151.7" height="38" class="sh"/>
+  <rect x="428.5" y="42" width="227.5" height="38" class="sh"/>
+  <rect x="24" y="42" width="632" height="38" fill="none" stroke="var(--ink)" stroke-width="1.4"/>
+  <text x="24.0" y="30" class="math" font-size="22" text-anchor="middle">A</text>
+  <text x="175.7" y="30" class="math" font-size="22" text-anchor="middle">B</text>
+  <text x="428.5" y="30" class="math" font-size="22" text-anchor="middle">C</text>
+  <text x="656.0" y="30" class="math" font-size="22" text-anchor="middle">D</text>
+</svg>

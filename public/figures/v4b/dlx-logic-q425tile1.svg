@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="68" height="68" viewBox="0 0 68 68">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg: #ffffff;
+    --grid: #b8c0cc;
+    --red: #e01b24;
+    --cell-dark: #1f2328;
+    --cell-dark-txt: #8b949e;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --fg: #e6edf3;
+      --fg-muted: #9da7b3;
+      --bg: #1b1f24;
+      --grid: #4b5563;
+      --red: #ff5555;
+      --cell-dark: #0d1117;
+      --cell-dark-txt: #6e7681;
+    }
+  }
+</style>
+<rect x="8" y="8" width="52" height="52" fill="none" stroke="var(--fg)" stroke-width="2.4" stroke-dasharray="9,5"/>
+<circle cx="34" cy="34" r="21" fill="none" stroke="var(--fg)" stroke-width="2.0"/>
+<line x1="8" y1="34" x2="60" y2="34" stroke="var(--red)" stroke-width="3.4"/>
+</svg>

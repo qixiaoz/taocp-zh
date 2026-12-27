@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-3.5 -3.5 37 37" width="104" height="104" role="img" aria-labelledby="title">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style>
+<title id="title">位串 011010 对应的网格路径</title>
+<g transform="scale(10)"><path d="M0 3L0 0 M0 3L3 3 M1 3L1 0 M0 2L3 2 M2 3L2 0 M0 1L3 1 M3 3L3 0 M0 0L3 0" stroke="var(--fg-muted)" stroke-width=".135" fill="none" />
+<path d="M0 3L0 2 M0 2L2 2 M2 2L2 1 M2 1L3 1 M3 1L3 0" stroke="var(--fg)" stroke-width=".34" stroke-linecap="square" fill="none" />
+</g></svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 160" width="180" height="160" role="img" aria-labelledby="title desc">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style>
+<title id="title">习题6.2.1—3的查找树</title>
+<desc id="desc">三个圆结点组成向右的链。每个圆有一个左侧外部方结点，最后一个圆另有一个右侧外部方结点。</desc>
+<rect width="180" height="160" fill="none" />
+<g stroke="var(--fg)" stroke-width="1.6" fill="none">
+<path d="M48 23L24 65M48 23L90 65M90 65L66 107M90 65L132 107M132 107L108 147M132 107L156 147" />
+</g>
+<g fill="var(--bg-surface)" stroke="var(--fg)" stroke-width="1.6">
+<circle cx="48" cy="23" r="12" /><circle cx="90" cy="65" r="12" /><circle cx="132" cy="107" r="12" />
+<rect x="16" y="57" width="16" height="16" /><rect x="58" y="99" width="16" height="16" /><rect x="100" y="139" width="16" height="16" /><rect x="148" y="139" width="16" height="16" />
+</g>
+</svg>

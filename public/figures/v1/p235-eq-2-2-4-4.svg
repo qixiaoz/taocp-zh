@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="6 0 578 88" width="724" height="110" role="img" aria-label="式 (4) 带表头的循环链表">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #475569;
+      --shade: #e2e8f0;
+      --shade-soft: #f1f5f9;
+      --shade-strong: #94a3b8;
+      --bg: #ffffff;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #2d3748;
+        --shade-soft: #21262d;
+        --shade-strong: #64748b;
+        --bg: #161b22;
+        --accent: #60a5fa;
+        --accent-soft: #1e3a5f;
+      }
+    }
+    .ink { stroke: var(--ink); fill: none; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.15; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.45; }
+    .bold { stroke: var(--ink); fill: none; stroke-width: 2.0; }
+    .dash { stroke: var(--ink); fill: none; stroke-width: 1.15; stroke-dasharray: 5,3.5; }
+    .muted-line { stroke: var(--muted); fill: none; stroke-width: 1.05; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .sh { stroke: var(--ink); fill: var(--shade); stroke-width: 1.15; }
+    .sh-soft { stroke: var(--ink); fill: var(--shade-soft); stroke-width: 1.15; }
+    .sh-nb { stroke: none; fill: var(--shade); }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .txt-m { fill: var(--muted); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .serif { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .mono { fill: var(--ink); font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Consolas', monospace; }
+    .dot { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-rev" viewBox="0 0 10 10" refX="1.8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9,1.5 L1.5,5 L9,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-solid" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0.5,1.2 L8.8,5 L0.5,8.8 L2.6,5 Z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arr-solid-rev" viewBox="0 0 10 10" refX="2.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,1.2 L1.2,5 L9.5,8.8 L7.4,5 Z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+<text x="69.0" y="18.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">表头</text>
+<rect x="34.0" y="34.0" width="48.0" height="26.0" class="sh"/>
+<rect x="82.0" y="34.0" width="22.0" height="26.0" class="box"/>
+<circle cx="93.0" cy="47.0" r="2.6" class="dot"/>
+<rect x="128.0" y="34.0" width="48.0" height="26.0" class="box"/>
+<rect x="176.0" y="34.0" width="22.0" height="26.0" class="box"/>
+<circle cx="187.0" cy="47.0" r="2.6" class="dot"/>
+<rect x="222.0" y="34.0" width="48.0" height="26.0" class="box"/>
+<rect x="270.0" y="34.0" width="22.0" height="26.0" class="box"/>
+<circle cx="281.0" cy="47.0" r="2.6" class="dot"/>
+<rect x="316.0" y="34.0" width="48.0" height="26.0" class="box"/>
+<rect x="364.0" y="34.0" width="22.0" height="26.0" class="box"/>
+<circle cx="375.0" cy="47.0" r="2.6" class="dot"/>
+<rect x="410.0" y="34.0" width="48.0" height="26.0" class="box"/>
+<rect x="458.0" y="34.0" width="22.0" height="26.0" class="box"/>
+<circle cx="469.0" cy="47.0" r="2.6" class="dot"/>
+<rect x="504.0" y="34.0" width="48.0" height="26.0" class="box"/>
+<rect x="552.0" y="34.0" width="22.0" height="26.0" class="box"/>
+<circle cx="563.0" cy="47.0" r="2.6" class="dot"/>
+<line x1="93.0" y1="47.0" x2="127.0" y2="47.0" class="thin" marker-end="url(#arr)"/>
+<line x1="187.0" y1="47.0" x2="221.0" y2="47.0" class="thin" marker-end="url(#arr)"/>
+<line x1="281.0" y1="47.0" x2="315.0" y2="47.0" class="thin" marker-end="url(#arr)"/>
+<line x1="375.0" y1="47.0" x2="409.0" y2="47.0" class="thin" marker-end="url(#arr)"/>
+<line x1="469.0" y1="47.0" x2="503.0" y2="47.0" class="thin" marker-end="url(#arr)"/>
+<path d="M 563.0,47.0 L 563.0,78 L 16,78 L 16,47.0 L 33.0,47.0" class="thin" marker-end="url(#arr)"/>
+</svg>

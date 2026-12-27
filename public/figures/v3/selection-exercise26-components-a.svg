@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="144" height="51" viewBox="0 0 140 50" role="img">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style><title>题26(a)的已知顺序分量</title><rect width="140" height="50" fill="none" />
+<circle cx="20" cy="25" r="3.5" fill="var(--fg)" />
+<path d="M70 25 L120 25" stroke="var(--fg)" stroke-width="1.5" />
+<circle cx="70" cy="25" r="3.5" fill="var(--fg)" />
+<circle cx="120" cy="25" r="3.5" fill="var(--fg)" />
+</svg>

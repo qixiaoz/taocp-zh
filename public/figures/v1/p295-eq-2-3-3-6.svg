@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="26 8 559 106" width="559" height="106" role="img" aria-label="式（6）前置星号的顺序表示">
+  <style>
+    :root { --ink: #1e293b; --muted: #475569; --shade: #dbe5f1; --bg: #fff; --highlight: #18537d; }
+    @media (prefers-color-scheme: dark) {
+      :root { --ink: #e6edf3; --muted: #b3c0ce; --shade: #34485e; --bg: #1b1b1f; --highlight: #94cbff; }
+    }
+    text { fill: var(--ink); font-family: "Times New Roman", "Microsoft YaHei", serif; text-anchor: middle; dominant-baseline: central; font-size: 16px; }
+    .word { font-family: "Cascadia Mono", Consolas, monospace; font-size: 14px; }
+    .cn { font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; font-size: 14px; }
+    .root { fill: var(--highlight); font-weight: bold; }
+    .edge { fill: none; stroke: var(--muted); stroke-width: 1.25; stroke-linejoin: round; stroke-linecap: round; }
+    .node { fill: var(--bg); stroke: var(--ink); stroke-width: 1.4; }
+    .pt { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 9 10" markerWidth="9" markerHeight="10" refX="8" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.6 8 5 1 8.4" fill="none" stroke="var(--ink)" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <text x="53" y="70" class="word">INFO</text>
+  <text x="53" y="96" class="word">LTAG</text>
+  <text x="108" y="70" style="font-size:18px" font-style="italic">∗</text>
+  <text x="143" y="70" style="font-size:18px" font-style="italic">A</text>
+  <text x="178" y="70" style="font-size:18px" font-style="italic">∗</text>
+  <text x="213" y="70" style="font-size:18px" font-style="italic">B</text>
+  <path d="M225 71 v25 h-9" class="edge"/>
+  <text x="248" y="70" style="font-size:18px" font-style="italic">C</text>
+  <text x="283" y="70" style="font-size:18px" font-style="italic">K</text>
+  <path d="M295 71 v25 h-9" class="edge"/>
+  <text x="318" y="70" style="font-size:18px" font-style="italic">D</text>
+  <text x="353" y="70" style="font-size:18px" font-style="italic">∗</text>
+  <text x="388" y="70" style="font-size:18px" font-style="italic">E</text>
+  <text x="423" y="70" style="font-size:18px" font-style="italic">H</text>
+  <path d="M435 71 v25 h-9" class="edge"/>
+  <text x="458" y="70" style="font-size:18px" font-style="italic">∗</text>
+  <text x="493" y="70" style="font-size:18px" font-style="italic">F</text>
+  <text x="528" y="70" style="font-size:18px" font-style="italic">J</text>
+  <path d="M540 71 v25 h-9" class="edge"/>
+  <text x="563" y="70" style="font-size:18px" font-style="italic">G</text>
+  <path d="M575 71 v25 h-9" class="edge"/>
+  <!-- 1 → D -->
+  <path d="M108 56 V22 q0 -4 4 -4 H314 q4 0 4 4 V56" class="edge" marker-end="url(#arr)"/>
+  <!-- 2 → C -->
+  <path d="M178 56 V46 q0 -4 4 -4 H244 q4 0 4 4 V56" class="edge" marker-end="url(#arr)"/>
+  <!-- 3 → 4 -->
+  <path d="M353 56 V46 q0 -4 4 -4 H450 q4 0 4 4 V56" class="edge" marker-end="url(#arr)"/>
+  <!-- 4 → G -->
+  <path d="M462 56 V46 q0 -4 4 -4 H559 q4 0 4 4 V56" class="edge" marker-end="url(#arr)"/>
+</svg>

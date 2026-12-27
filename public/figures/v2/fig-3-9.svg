@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 390" width="680" height="390" role="img" aria-label="图 9 密度函数的矩形、楔形与尾部划分">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #64748b;
+      --grid: #94a3b8;
+      --shade: #cbd5e1;
+      --shade-mid: #94a3b8;
+      --shade-dark: #475569;
+      --bg: #ffffff;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --grid: #475569;
+        --shade: #334155;
+        --shade-mid: #64748b;
+        --shade-dark: #cbd5e1;
+        --bg: #161b22;
+      }
+    }
+    .axis { stroke: var(--ink); fill: none; stroke-width: 1.2; }
+    .grid { stroke: var(--grid); fill: none; stroke-width: 0.9; }
+    .curve { stroke: var(--ink); fill: none; stroke-width: 2.1; stroke-linecap: round; stroke-linejoin: round; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.1; stroke-linecap: round; stroke-linejoin: round; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.45; stroke-linecap: round; stroke-linejoin: round; }
+    .dotted { stroke: var(--ink); fill: none; stroke-width: 1.25; stroke-dasharray: 2, 4; stroke-linecap: round; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .dot { fill: var(--ink); }
+    .serif { fill: var(--ink); font-family: 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', system-ui, sans-serif; }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-sm" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="6" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1.5,2 L8,5 L1.5,8" fill="none" stroke="var(--ink)" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <line x1="54" y1="344" x2="668" y2="344" class="axis"/>
+  <line x1="64" y1="18" x2="64" y2="344" class="axis"/>
+  <line x1="56" y1="344.0" x2="64" y2="344.0" class="axis"/>
+  <text x="50" y="349.0" class="serif" font-size="15" text-anchor="end">0.0</text>
+  <line x1="56" y1="311.0" x2="64" y2="311.0" class="axis"/>
+  <text x="50" y="316.0" class="serif" font-size="15" text-anchor="end">0.1</text>
+  <line x1="56" y1="278.0" x2="64" y2="278.0" class="axis"/>
+  <text x="50" y="283.0" class="serif" font-size="15" text-anchor="end">0.2</text>
+  <line x1="56" y1="245.0" x2="64" y2="245.0" class="axis"/>
+  <text x="50" y="250.0" class="serif" font-size="15" text-anchor="end">0.3</text>
+  <line x1="56" y1="212.0" x2="64" y2="212.0" class="axis"/>
+  <text x="50" y="217.0" class="serif" font-size="15" text-anchor="end">0.4</text>
+  <line x1="56" y1="179.0" x2="64" y2="179.0" class="axis"/>
+  <text x="50" y="184.0" class="serif" font-size="15" text-anchor="end">0.5</text>
+  <line x1="56" y1="146.0" x2="64" y2="146.0" class="axis"/>
+  <text x="50" y="151.0" class="serif" font-size="15" text-anchor="end">0.6</text>
+  <line x1="56" y1="113.0" x2="64" y2="113.0" class="axis"/>
+  <text x="50" y="118.0" class="serif" font-size="15" text-anchor="end">0.7</text>
+  <line x1="56" y1="80.0" x2="64" y2="80.0" class="axis"/>
+  <text x="50" y="85.0" class="serif" font-size="15" text-anchor="end">0.8</text>
+  <line x1="56" y1="47.0" x2="64" y2="47.0" class="axis"/>
+  <text x="50" y="52.0" class="serif" font-size="15" text-anchor="end">0.9</text>
+  <line x1="64.0" y1="344" x2="64.0" y2="344" class="axis"/>
+  <text x="64.0" y="368" class="serif" font-size="16" text-anchor="middle">0</text>
+  <line x1="208.0" y1="344" x2="208.0" y2="344" class="axis"/>
+  <text x="208.0" y="368" class="serif" font-size="16" text-anchor="middle">1</text>
+  <line x1="352.0" y1="344" x2="352.0" y2="344" class="axis"/>
+  <text x="352.0" y="368" class="serif" font-size="16" text-anchor="middle">2</text>
+  <line x1="496.0" y1="344" x2="496.0" y2="344" class="axis"/>
+  <text x="496.0" y="368" class="serif" font-size="16" text-anchor="middle">3</text>
+  <line x1="640.0" y1="344" x2="640.0" y2="334" class="axis"/>
+  <text x="640.0" y="368" class="serif" font-size="16" text-anchor="middle">4</text>
+  <rect x="64.0" y="85.9" width="28.8" height="258.1" fill="none" stroke="var(--ink)" stroke-width="1.05"/>
+  <text x="78.4" y="334" class="math" font-size="16" text-anchor="middle">f<tspan dy="4" font-size="11" font-style="normal">1</tspan></text>
+  <rect x="92.8" y="100.9" width="28.8" height="243.1" fill="none" stroke="var(--ink)" stroke-width="1.05"/>
+  <text x="107.2" y="334" class="math" font-size="16" text-anchor="middle">f<tspan dy="4" font-size="11" font-style="normal">2</tspan></text>
+  <rect x="121.6" y="124.1" width="28.8" height="219.9" fill="none" stroke="var(--ink)" stroke-width="1.05"/>
+  <text x="136.0" y="334" class="math" font-size="16" text-anchor="middle">f<tspan dy="4" font-size="11" font-style="normal">3</tspan></text>
+  <rect x="150.4" y="152.8" width="28.8" height="191.2" fill="none" stroke="var(--ink)" stroke-width="1.05"/>
+  <text x="164.8" y="334" class="math" font-size="16" text-anchor="middle">f<tspan dy="4" font-size="11" font-style="normal">4</tspan></text>
+  <rect x="179.2" y="184.3" width="28.8" height="159.7" fill="none" stroke="var(--ink)" stroke-width="1.05"/>
+  <text x="193.6" y="334" class="math" font-size="16" text-anchor="middle">f<tspan dy="4" font-size="11" font-style="normal">5</tspan></text>
+  <rect x="208.0" y="215.8" width="28.8" height="128.2" fill="none" stroke="var(--ink)" stroke-width="1.05"/>
+  <text x="222.4" y="334" class="math" font-size="16" text-anchor="middle">f<tspan dy="4" font-size="11" font-style="normal">6</tspan></text>
+  <rect x="236.8" y="245.2" width="28.8" height="98.8" fill="none" stroke="var(--ink)" stroke-width="1.05"/>
+  <text x="251.2" y="334" class="math" font-size="16" text-anchor="middle">f<tspan dy="4" font-size="11" font-style="normal">7</tspan></text>
+  <rect x="265.6" y="270.8" width="28.8" height="73.2" fill="none" stroke="var(--ink)" stroke-width="1.05"/>
+  <rect x="294.4" y="291.9" width="28.8" height="52.1" fill="none" stroke="var(--ink)" stroke-width="1.05"/>
+  <rect x="323.2" y="308.4" width="28.8" height="35.6" fill="none" stroke="var(--ink)" stroke-width="1.05"/>
+  <rect x="352.0" y="320.6" width="28.8" height="23.4" fill="none" stroke="var(--ink)" stroke-width="1.05"/>
+  <rect x="380.8" y="329.2" width="28.8" height="14.8" fill="none" stroke="var(--ink)" stroke-width="1.05"/>
+  <rect x="409.6" y="335.0" width="28.8" height="9.0" fill="none" stroke="var(--ink)" stroke-width="1.05"/>
+  <rect x="438.4" y="338.8" width="28.8" height="5.2" fill="none" stroke="var(--ink)" stroke-width="1.05"/>
+  <rect x="467.2" y="341.1" width="28.8" height="2.9" fill="none" stroke="var(--ink)" stroke-width="1.05"/>
+  <polyline points="64.0,80.7 66.9,80.8 69.8,80.9 72.6,81.2 75.5,81.5 78.4,82.0 81.3,82.6 84.2,83.3 87.0,84.0 89.9,84.9 92.8,85.9 95.7,87.0 98.6,88.2 101.4,89.4 104.3,90.8 107.2,92.3 110.1,93.8 113.0,95.5 115.8,97.2 118.7,99.0 121.6,100.9 124.5,102.9 127.4,105.0 130.2,107.1 133.1,109.3 136.0,111.6 138.9,114.0 141.8,116.4 144.6,118.9 147.5,121.5 150.4,124.1 153.3,126.7 156.2,129.5 159.0,132.2 161.9,135.0 164.8,137.9 167.7,140.8 170.6,143.8 173.4,146.7 176.3,149.8 179.2,152.8 182.1,155.9 185.0,159.0 187.8,162.1 190.7,165.2 193.6,168.4 196.5,171.6 199.4,174.7 202.2,177.9 205.1,181.1 208.0,184.3 210.9,187.5 213.8,190.7 216.6,193.9 219.5,197.0 222.4,200.2 225.3,203.4 228.2,206.5 231.0,209.6 233.9,212.8 236.8,215.8 239.7,218.9 242.6,221.9 245.4,225.0 248.3,227.9 251.2,230.9 254.1,233.8 257.0,236.7 259.8,239.6 262.7,242.4 265.6,245.2 268.5,247.9 271.4,250.6 274.2,253.3 277.1,255.9 280.0,258.5 282.9,261.1 285.8,263.6 288.6,266.0 291.5,268.4 294.4,270.8 297.3,273.1 300.2,275.4 303.0,277.6 305.9,279.8 308.8,281.9 311.7,284.0 314.6,286.1 317.4,288.0 320.3,290.0 323.2,291.9 326.1,293.7 329.0,295.6 331.8,297.3 334.7,299.0 337.6,300.7 340.5,302.3 343.4,303.9 346.2,305.4 349.1,306.9 352.0,308.4 354.9,309.8 357.8,311.1 360.6,312.5 363.5,313.7 366.4,315.0 369.3,316.2 372.2,317.3 375.0,318.5 377.9,319.5 380.8,320.6 383.7,321.6 386.6,322.6 389.4,323.5 392.3,324.4 395.2,325.3 398.1,326.1 401.0,327.0 403.8,327.7 406.7,328.5 409.6,329.2 412.5,329.9 415.4,330.6 418.2,331.2 421.1,331.8 424.0,332.4 426.9,333.0 429.8,333.5 432.6,334.1 435.5,334.6 438.4,335.0 441.3,335.5 444.2,335.9 447.0,336.3 449.9,336.7 452.8,337.1 455.7,337.5 458.6,337.8 461.4,338.2 464.3,338.5 467.2,338.8 470.1,339.1 473.0,339.3 475.8,339.6 478.7,339.8 481.6,340.1 484.5,340.3 487.4,340.5 490.2,340.7 493.1,340.9 496.0,341.1 498.9,341.2 501.8,341.4 504.6,341.6 507.5,341.7 510.4,341.8 513.3,342.0 516.2,342.1 519.0,342.2 521.9,342.3 524.8,342.4 527.7,342.5 530.6,342.6 533.4,342.7 536.3,342.8 539.2,342.9 542.1,342.9 545.0,343.0 547.8,343.1 550.7,343.1 553.6,343.2 556.5,343.2 559.4,343.3 562.2,343.3 565.1,343.4 568.0,343.4 570.9,343.5 573.8,343.5 576.6,343.5 579.5,343.6 582.4,343.6 585.3,343.6 588.2,343.7 591.0,343.7 593.9,343.7 596.8,343.7 599.7,343.7 602.6,343.8 605.4,343.8 608.3,343.8 611.2,343.8 614.1,343.8 617.0,343.8 619.8,343.8 622.7,343.9 625.6,343.9 628.5,343.9 631.4,343.9 634.2,343.9 637.1,343.9 640.0,343.9 642.9,343.9 645.8,343.9 648.6,343.9 651.5,343.9 654.4,343.9 657.3,343.9 660.2,344.0 663.0,344.0 665.9,344.0 668.8,344.0" class="curve"/>
+  <line x1="78.4" y1="46.0" x2="78.4" y2="80.0" class="thin" marker-end="url(#arr-sm)"/>
+  <text x="78.4" y="39.0" class="math" font-size="15" text-anchor="middle">f<tspan dy="4" font-size="10.5" font-style="normal">16</tspan></text>
+  <line x1="107.2" y1="56.3" x2="107.2" y2="90.3" class="thin" marker-end="url(#arr-sm)"/>
+  <text x="107.2" y="49.3" class="math" font-size="15" text-anchor="middle">f<tspan dy="4" font-size="10.5" font-style="normal">17</tspan></text>
+  <line x1="136.0" y1="75.6" x2="136.0" y2="109.6" class="thin" marker-end="url(#arr-sm)"/>
+  <text x="136.0" y="68.6" class="math" font-size="15" text-anchor="middle">f<tspan dy="4" font-size="10.5" font-style="normal">18</tspan></text>
+  <line x1="164.8" y1="101.9" x2="164.8" y2="135.9" class="thin" marker-end="url(#arr-sm)"/>
+  <text x="164.8" y="94.9" class="math" font-size="15" text-anchor="middle">f<tspan dy="4" font-size="10.5" font-style="normal">19</tspan></text>
+  <line x1="193.6" y1="132.4" x2="193.6" y2="166.4" class="thin" marker-end="url(#arr-sm)"/>
+  <text x="193.6" y="125.4" class="math" font-size="15" text-anchor="middle">f<tspan dy="4" font-size="10.5" font-style="normal">20</tspan></text>
+  <line x1="222.4" y1="164.2" x2="222.4" y2="198.2" class="thin" marker-end="url(#arr-sm)"/>
+  <text x="222.4" y="157.2" class="math" font-size="15" text-anchor="middle">f<tspan dy="4" font-size="10.5" font-style="normal">21</tspan></text>
+  <line x1="251.2" y1="194.9" x2="251.2" y2="228.9" class="thin" marker-end="url(#arr-sm)"/>
+  <text x="251.2" y="187.9" class="math" font-size="15" text-anchor="middle">f<tspan dy="4" font-size="10.5" font-style="normal">22</tspan></text>
+  <line x1="280.0" y1="222.5" x2="280.0" y2="256.5" class="thin" marker-end="url(#arr-sm)"/>
+  <text x="280.0" y="215.5" class="math" font-size="15" text-anchor="middle">f<tspan dy="4" font-size="10.5" font-style="normal">23</tspan></text>
+  <line x1="308.8" y1="245.9" x2="308.8" y2="279.9" class="thin" marker-end="url(#arr-sm)"/>
+  <text x="308.8" y="238.9" class="math" font-size="15" text-anchor="middle">f<tspan dy="4" font-size="10.5" font-style="normal">24</tspan></text>
+  <line x1="337.6" y1="264.7" x2="337.6" y2="298.7" class="thin" marker-end="url(#arr-sm)"/>
+  <text x="337.6" y="257.7" class="math" font-size="15" text-anchor="middle">f<tspan dy="4" font-size="10.5" font-style="normal">25</tspan></text>
+  <line x1="366.4" y1="279.0" x2="366.4" y2="313.0" class="thin" marker-end="url(#arr-sm)"/>
+  <text x="366.4" y="272.0" class="math" font-size="15" text-anchor="middle">f<tspan dy="4" font-size="10.5" font-style="normal">26</tspan></text>
+  <line x1="395.2" y1="289.3" x2="395.2" y2="323.3" class="thin" marker-end="url(#arr-sm)"/>
+  <text x="395.2" y="282.3" class="math" font-size="15" text-anchor="middle">f<tspan dy="4" font-size="10.5" font-style="normal">27</tspan></text>
+  <line x1="424.0" y1="296.4" x2="424.0" y2="330.4" class="thin" marker-end="url(#arr-sm)"/>
+  <text x="424.0" y="289.4" class="math" font-size="15" text-anchor="middle">f<tspan dy="4" font-size="10.5" font-style="normal">28</tspan></text>
+  <line x1="452.8" y1="301.1" x2="452.8" y2="335.1" class="thin" marker-end="url(#arr-sm)"/>
+  <text x="452.8" y="294.1" class="math" font-size="15" text-anchor="middle">f<tspan dy="4" font-size="10.5" font-style="normal">29</tspan></text>
+  <line x1="481.6" y1="304.1" x2="481.6" y2="338.1" class="thin" marker-end="url(#arr-sm)"/>
+  <text x="481.6" y="297.1" class="math" font-size="15" text-anchor="middle">f<tspan dy="4" font-size="10.5" font-style="normal">30</tspan></text>
+  <line x1="510.4" y1="297.8" x2="510.4" y2="339.8" class="thin" marker-end="url(#arr-sm)"/>
+  <text x="510.4" y="290.8" class="math" font-size="15" text-anchor="middle">f<tspan dy="4" font-size="10.5" font-style="normal">31</tspan></text>
+</svg>

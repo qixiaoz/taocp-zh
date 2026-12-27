@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 470 62" width="401" height="53" role="img" aria-labelledby="title">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style>
+<title id="title">多重集 {1,1,2,2} 通过邻接交换得到的六个排列与六条边</title>
+<g stroke="var(--fg)" stroke-width="1.5">
+<path d="M 63 31 L 109 31" />
+<path d="M 161 31 L 209 13" />
+<path d="M 161 31 L 209 49" />
+<path d="M 261 13 L 309 31" />
+<path d="M 261 49 L 309 31" />
+<path d="M 361 31 L 407 31" />
+</g>
+<g font-family="serif" font-size="17" text-anchor="middle" dominant-baseline="central" fill="var(--fg)">
+<text x="37" y="31">1122</text>
+<text x="135" y="31">1212</text>
+<text x="235" y="13">2112</text>
+<text x="235" y="49">1221</text>
+<text x="335" y="31">2121</text>
+<text x="433" y="31">2211</text>
+</g>
+</svg>

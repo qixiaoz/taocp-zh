@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 60" width="48" height="48" role="img" aria-labelledby="title desc">
+<style>
+  :root {
+    --fg: #1f2328;
+    --fg-muted: #57606a;
+    --bg-surface: #ffffff;
+    --surface: #f6f8fa;
+    --surface-mid: #d0d7de;
+    --stroke-mid: #8c959f;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+    --fg: #e6edf3;
+    --fg-muted: #9da7b3;
+    --bg-surface: #1b1f24;
+    --surface: #21262d;
+    --surface-mid: #2f363f;
+    --stroke-mid: #7d8590;
+    }
+  }
+  svg { color: var(--fg); fill: var(--fg); }
+</style><title id="title">题66九宫局面</title><desc id="desc">XXO/OX /O  </desc><rect width="60" height="60" fill="none" /><path d="M20 1V59M40 1V59M1 20H59M1 40H59" fill="none" stroke="var(--fg)" stroke-width="1.5" /><text x="10" y="16" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="var(--fg)">X</text><text x="30" y="16" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="var(--fg)">X</text><text x="50" y="16" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="var(--fg)">O</text><text x="10" y="36" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="var(--fg)">O</text><text x="30" y="36" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="var(--fg)">X</text><text x="10" y="56" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="var(--fg)">O</text></svg>

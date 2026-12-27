@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 144" width="380" height="144" role="img" aria-label="分支边 e_i 与 e_j 的图缩并示意">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #475569;
+      --shade: #e2e8f0;
+      --shade-soft: #f1f5f9;
+      --shade-strong: #94a3b8;
+      --bg: #ffffff;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #2d3748;
+        --shade-soft: #21262d;
+        --shade-strong: #64748b;
+        --bg: #161b22;
+        --accent: #60a5fa;
+        --accent-soft: #1e3a5f;
+      }
+    }
+    .ink { stroke: var(--ink); fill: none; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.15; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.45; }
+    .bold { stroke: var(--ink); fill: none; stroke-width: 2.0; }
+    .dash { stroke: var(--ink); fill: none; stroke-width: 1.15; stroke-dasharray: 5,3.5; }
+    .muted-line { stroke: var(--muted); fill: none; stroke-width: 1.05; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .sh { stroke: var(--ink); fill: var(--shade); stroke-width: 1.15; }
+    .sh-soft { stroke: var(--ink); fill: var(--shade-soft); stroke-width: 1.15; }
+    .sh-nb { stroke: none; fill: var(--shade); }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .txt-m { fill: var(--muted); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .serif { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .mono { fill: var(--ink); font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Consolas', monospace; }
+    .dot { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-rev" viewBox="0 0 10 10" refX="1.8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9,1.5 L1.5,5 L9,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-solid" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0.5,1.2 L8.8,5 L0.5,8.8 L2.6,5 Z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arr-solid-rev" viewBox="0 0 10 10" refX="2.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,1.2 L1.2,5 L9.5,8.8 L7.4,5 Z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+<line x1="46.0" y1="52.0" x2="114.0" y2="66.0" class="med" marker-end="url(#arr)"/>
+<line x1="114.0" y1="78.0" x2="46.0" y2="92.0" class="med" marker-end="url(#arr)"/>
+<text x="34.0" y="52.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="16.0">α</text>
+<text x="34.0" y="92.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="16.0">β</text>
+<rect x="115.0" y="56.0" width="34" height="32" class="box"/><text x="132.0" y="72.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="16.0">A</text>
+<line x1="149.0" y1="62.0" x2="222.0" y2="42.0" class="med" marker-end="url(#arr)"/>
+<line x1="149.0" y1="82.0" x2="222.0" y2="102.0" class="med" marker-end="url(#arr)"/>
+<text x="184.0" y="38.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.0"><tspan class="math">e</tspan><tspan dy="3" font-size="10.5" class="math">i</tspan></text>
+<text x="184.0" y="108.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.0"><tspan class="math">e</tspan><tspan dy="3" font-size="10.5" class="math">j</tspan></text>
+<rect x="223.0" y="25.0" width="34" height="30" class="box"/><text x="240.0" y="40.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="16.0">B</text>
+<rect x="223.0" y="89.0" width="34" height="30" class="box"/><text x="240.0" y="104.0" text-anchor="middle" dominant-baseline="central" class="math" font-size="16.0">C</text>
+<line x1="324.0" y1="22.0" x2="258.0" y2="34.0" class="med" marker-end="url(#arr)"/>
+<line x1="258.0" y1="46.0" x2="324.0" y2="58.0" class="med" marker-end="url(#arr)"/>
+<line x1="324.0" y1="86.0" x2="258.0" y2="98.0" class="med" marker-end="url(#arr)"/>
+<line x1="258.0" y1="110.0" x2="324.0" y2="122.0" class="med" marker-end="url(#arr)"/>
+<text x="340.0" y="22.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">α</tspan><tspan class="serif">′</tspan></text>
+<text x="340.0" y="58.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">β</tspan><tspan class="serif">′</tspan></text>
+<text x="342.0" y="86.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">α</tspan><tspan class="serif">″</tspan></text>
+<text x="342.0" y="122.0" text-anchor="middle" dominant-baseline="central" class="serif" font-size="15.5"><tspan class="math">β</tspan><tspan class="serif">″</tspan></text>
+</svg>

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 278" width="640" height="278" role="img" aria-label="图 22 4 遍算法与 1 遍协同程序算法">
+  <style>
+    :root {
+      --ink: #1e293b;
+      --muted: #475569;
+      --shade: #e2e8f0;
+      --shade-soft: #f1f5f9;
+      --shade-strong: #94a3b8;
+      --bg: #ffffff;
+      --accent: #2563eb;
+      --accent-soft: #dbeafe;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #e6edf3;
+        --muted: #9da7b3;
+        --shade: #2d3748;
+        --shade-soft: #21262d;
+        --shade-strong: #64748b;
+        --bg: #161b22;
+        --accent: #60a5fa;
+        --accent-soft: #1e3a5f;
+      }
+    }
+    .ink { stroke: var(--ink); fill: none; }
+    .thin { stroke: var(--ink); fill: none; stroke-width: 1.15; }
+    .med { stroke: var(--ink); fill: none; stroke-width: 1.45; }
+    .bold { stroke: var(--ink); fill: none; stroke-width: 2.0; }
+    .dash { stroke: var(--ink); fill: none; stroke-width: 1.15; stroke-dasharray: 5,3.5; }
+    .muted-line { stroke: var(--muted); fill: none; stroke-width: 1.05; }
+    .box { stroke: var(--ink); fill: var(--bg); stroke-width: 1.25; }
+    .sh { stroke: var(--ink); fill: var(--shade); stroke-width: 1.15; }
+    .sh-soft { stroke: var(--ink); fill: var(--shade-soft); stroke-width: 1.15; }
+    .sh-nb { stroke: none; fill: var(--shade); }
+    .txt { fill: var(--ink); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .txt-m { fill: var(--muted); font-family: 'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Noto Sans SC', system-ui, sans-serif; }
+    .serif { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Main', 'Times New Roman', Georgia, serif; }
+    .math { fill: var(--ink); font-family: 'CMU Serif', 'KaTeX_Math', 'Times New Roman', Georgia, serif; font-style: italic; }
+    .mono { fill: var(--ink); font-family: 'JetBrains Mono', 'DejaVu Sans Mono', 'Consolas', monospace; }
+    .dot { fill: var(--ink); }
+  </style>
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="8.2" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1,1.5 L8.5,5 L1,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-rev" viewBox="0 0 10 10" refX="1.8" refY="5" markerWidth="7" markerHeight="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9,1.5 L1.5,5 L9,8.5" fill="none" stroke="var(--ink)" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arr-solid" viewBox="0 0 10 10" refX="7.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0.5,1.2 L8.8,5 L0.5,8.8 L2.6,5 Z" fill="var(--ink)"/>
+    </marker>
+    <marker id="arr-solid-rev" viewBox="0 0 10 10" refX="2.5" refY="5" markerWidth="7.5" markerHeight="7.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,1.2 L1.2,5 L9.5,8.8 L7.4,5 Z" fill="var(--ink)"/>
+    </marker>
+  </defs>
+<rect x="20.0" y="18.0" width="76.0" height="32.0" rx="16.0" class="sh-soft"/>
+<text x="58.0" y="34.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">输入</text>
+<line x1="96.0" y1="34.0" x2="134.0" y2="34.0" class="thin" marker-end="url(#arr-solid)"/>
+<rect x="135.0" y="18.0" width="74.0" height="32.0" rx="16.0" class="sh-soft"/>
+<text x="172.0" y="34.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">A 遍</text>
+<line x1="209.0" y1="34.0" x2="248.0" y2="34.0" class="thin" marker-end="url(#arr-solid)"/>
+<rect x="248.0" y="18.0" width="76.0" height="32.0" rx="16.0" class="sh-soft"/>
+<text x="286.0" y="34.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">磁带 1</text>
+<rect x="20.0" y="82.0" width="76.0" height="32.0" rx="16.0" class="sh-soft"/>
+<text x="58.0" y="98.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">磁带 1</text>
+<line x1="96.0" y1="98.0" x2="134.0" y2="98.0" class="thin" marker-end="url(#arr-solid)"/>
+<rect x="135.0" y="82.0" width="74.0" height="32.0" rx="16.0" class="sh-soft"/>
+<text x="172.0" y="98.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">B 遍</text>
+<line x1="209.0" y1="98.0" x2="248.0" y2="98.0" class="thin" marker-end="url(#arr-solid)"/>
+<rect x="248.0" y="82.0" width="76.0" height="32.0" rx="16.0" class="sh-soft"/>
+<text x="286.0" y="98.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">磁带 2</text>
+<rect x="20.0" y="146.0" width="76.0" height="32.0" rx="16.0" class="sh-soft"/>
+<text x="58.0" y="162.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">磁带 2</text>
+<line x1="96.0" y1="162.0" x2="134.0" y2="162.0" class="thin" marker-end="url(#arr-solid)"/>
+<rect x="135.0" y="146.0" width="74.0" height="32.0" rx="16.0" class="sh-soft"/>
+<text x="172.0" y="162.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">C 遍</text>
+<line x1="209.0" y1="162.0" x2="248.0" y2="162.0" class="thin" marker-end="url(#arr-solid)"/>
+<rect x="248.0" y="146.0" width="76.0" height="32.0" rx="16.0" class="sh-soft"/>
+<text x="286.0" y="162.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">磁带 3</text>
+<rect x="20.0" y="210.0" width="76.0" height="32.0" rx="16.0" class="sh-soft"/>
+<text x="58.0" y="226.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">磁带 3</text>
+<line x1="96.0" y1="226.0" x2="134.0" y2="226.0" class="thin" marker-end="url(#arr-solid)"/>
+<rect x="135.0" y="210.0" width="74.0" height="32.0" rx="16.0" class="sh-soft"/>
+<text x="172.0" y="226.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">D 遍</text>
+<line x1="209.0" y1="226.0" x2="248.0" y2="226.0" class="thin" marker-end="url(#arr-solid)"/>
+<rect x="248.0" y="210.0" width="76.0" height="32.0" rx="16.0" class="sh-soft"/>
+<text x="286.0" y="226.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">输出</text>
+<text x="172.0" y="260.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="13.0">(a) 4 遍算法</text>
+<rect x="379.0" y="18.0" width="66.0" height="32.0" rx="16.0" class="sh-soft"/>
+<text x="412.0" y="34.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">输入</text>
+<line x1="445.0" y1="34.0" x2="472.0" y2="34.0" class="thin" marker-end="url(#arr-solid)"/>
+<rect x="473.0" y="18.0" width="86.0" height="32.0" rx="16.0" class="sh-soft"/>
+<text x="516.0" y="34.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">协同程序 A</text>
+<line x1="516.0" y1="50.0" x2="516.0" y2="81.0" class="thin" marker-end="url(#arr-solid)"/>
+<rect x="473.0" y="82.0" width="86.0" height="32.0" rx="16.0" class="sh-soft"/>
+<text x="516.0" y="98.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">协同程序 B</text>
+<line x1="516.0" y1="114.0" x2="516.0" y2="145.0" class="thin" marker-end="url(#arr-solid)"/>
+<rect x="473.0" y="146.0" width="86.0" height="32.0" rx="16.0" class="sh-soft"/>
+<text x="516.0" y="162.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">协同程序 C</text>
+<line x1="516.0" y1="178.0" x2="516.0" y2="209.0" class="thin" marker-end="url(#arr-solid)"/>
+<rect x="473.0" y="210.0" width="86.0" height="32.0" rx="16.0" class="sh-soft"/>
+<text x="516.0" y="226.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.0">协同程序 D</text>
+<line x1="559.0" y1="226.0" x2="582.0" y2="226.0" class="thin" marker-end="url(#arr-solid)"/>
+<rect x="582.0" y="210.0" width="52.0" height="32.0" rx="16.0" class="sh-soft"/>
+<text x="608.0" y="226.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="12.5">输出</text>
+<text x="516.0" y="260.0" text-anchor="middle" dominant-baseline="central" class="txt" font-size="13.0">(b) 1 遍算法</text>
+</svg>
